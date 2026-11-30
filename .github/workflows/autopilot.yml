@@ -5,8 +5,13 @@
 name: Autopilot
 
 on:
-  # Started by Vercel Cron (dashboard/vercel.json -> api/trigger.js): GitHub's own
-  # schedule trigger dropped most runs, so it is not used.
+  # Started by Vercel Cron (dashboard/vercel.json -> api/trigger.js). GitHub's own timer is a backup
+  # (it drops runs sometimes, and Vercel was switched off on Nov 27); the guard step below makes
+  # sure a slot never posts twice when both fire. Times match dashboard/vercel.json (UTC).
+  schedule:
+    - cron: "30 16 * * *"   # 12:30 pm ET Short
+    - cron: "0 0 * * *"     # 8 pm ET series Short
+    - cron: "29 15 * * 5"   # Friday long video
   workflow_dispatch:
     inputs:
       upload:
@@ -33,6 +38,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # the duplicate guard cancels its own run
 
 concurrency:
   group: autopilot
@@ -98,8 +104,23 @@ jobs:
       YOUTUBE_PLAYLIST: "Black's Money Lessons"
 
     steps:
+      - name: Skip if this slot already ran (Vercel and the GitHub backup timer can both fire)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The earliest run in a 75-minute window keeps the slot; any later one cancels itself
+          me=$(gh run view ${{ github.run_id }} -R "${{ github.repository }}" --json createdAt --jq .createdAt)
+          since=$(date -u -d "$me - 75 minutes" +%Y-%m-%dT%H:%M:%SZ)
+          older=$(gh run list -R "${{ github.repository }}" --workflow "${{ github.workflow }}" --limit 15             --json databaseId,createdAt,event,conclusion             --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.createdAt >= \"$since\" and .createdAt < \"$me\") | select(.conclusion != \"cancelled\") | select(.event == \"schedule\" or .event == \"workflow_dispatch\")] | length")
+          if [ "${older:-0}" -gt 0 ]; then
+            echo "This slot already has a run; cancelling this duplicate."
+            gh run cancel ${{ github.run_id }} -R "${{ github.repository }}"
+            sleep 120
+          fi
+
       - name: Random delay (0-3 hours)
-        if: github.event_name == 'schedule' || inputs.random_delay
+        if: inputs.random_delay
         run: |
           delay=$((RANDOM % 10800))
           echo "Sleeping ${delay}s before posting"
@@ -179,9 +200,9 @@ jobs:
             [ "${{ inputs.upload }}" = "false" ] && args="$args --no-upload"
             [ "${{ inputs.format }}" = "long" ] && args="$args --long"
             [ "${{ inputs.series }}" = "true" ] && args="$args --series"
-          elif [ "${{ github.event.schedule }}" = "29 11 * * 5" ]; then
+          elif [ "${{ github.event.schedule }}" = "29 15 * * 5" ]; then
             args="--long"
-          elif [ "${{ github.event.schedule }}" = "43 14 * * *" ]; then
+          elif [ "${{ github.event.schedule }}" = "0 0 * * *" ]; then
             args="--series"
           fi
           # Shorts only (owner's call: long videos got almost no views). The Friday long-video run is

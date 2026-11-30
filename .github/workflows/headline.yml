@@ -7,8 +7,12 @@
 name: Headline Tales
 
 on:
-  # Started by Vercel Cron (dashboard/vercel.json -> api/trigger.js): GitHub's own
-  # schedule trigger dropped most runs, so it is not used.
+  # Started by Vercel Cron (dashboard/vercel.json -> api/trigger.js). GitHub's own timer is a backup;
+  # the guard step skips a slot that already ran. Times match dashboard/vercel.json (UTC).
+  schedule:
+    - cron: "41 15 * * *"   # morning Short
+    - cron: "17 20 * * *"   # afternoon slot (a Short while long videos are off)
+    - cron: "23 23 * * *"   # evening Short
   workflow_dispatch:
     inputs:
       long:
@@ -34,6 +38,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # the duplicate guard cancels its own run
 
 concurrency:
   # Elite Mind story renders (profile elite_suspense) get their own queue, so they never wait behind Headline Tales
@@ -56,6 +61,21 @@ jobs:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       TIKTOK_SESSION_ID: ${{ secrets.TIKTOK_SESSION_ID }}
     steps:
+      - name: Skip if this slot already ran (Vercel and the GitHub backup timer can both fire)
+        if: inputs.long == '' || inputs.long == null
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The earliest run in a 75-minute window keeps the slot; any later one cancels itself
+          me=$(gh run view ${{ github.run_id }} -R "${{ github.repository }}" --json createdAt --jq .createdAt)
+          since=$(date -u -d "$me - 75 minutes" +%Y-%m-%dT%H:%M:%SZ)
+          older=$(gh run list -R "${{ github.repository }}" --workflow "${{ github.workflow }}" --limit 15             --json databaseId,createdAt,event,conclusion             --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.createdAt >= \"$since\" and .createdAt < \"$me\") | select(.conclusion != \"cancelled\") | select(.event == \"schedule\" or .event == \"workflow_dispatch\")] | length")
+          if [ "${older:-0}" -gt 0 ]; then
+            echo "This slot already has a run; cancelling this duplicate."
+            gh run cancel ${{ github.run_id }} -R "${{ github.repository }}"
+            sleep 120
+          fi
+
       - uses: actions/checkout@v4
 
       - name: Remember the script queue
@@ -124,7 +144,7 @@ jobs:
             uv run python Backend/channel.py ${{ inputs.profile || 'headline_tales' }} publish "${{ inputs.long }}" "${{ inputs.short }}" ${{ inputs.dry_run && '--dry-run' || '' }}
           else
             mode=auto
-            if [ "${{ github.event.schedule }}" = "41 7 * * *" ] || [ "${{ github.event.schedule }}" = "23 17 * * *" ] || [ "${{ inputs.mode }}" = "short" ]; then
+            if [ "${{ github.event.schedule }}" = "41 15 * * *" ] || [ "${{ github.event.schedule }}" = "23 23 * * *" ] || [ "${{ inputs.mode }}" = "short" ]; then
               mode=auto-short
             fi
             [ "${{ inputs.mode }}" = "plan" ] && mode=plan
