@@ -2,7 +2,6 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-The Max Headroom TV signal hijacking: someone took over two Chicago TV stations in 1987 and was never caught || wiki: Max Headroom signal hijacking
 Victor Lustig, the con man who "sold" the Eiffel Tower to a scrap dealer || wiki: Victor Lustig
 The Great Brink's Robbery: eleven men stole millions from a Boston vault in 1950 || wiki: Great Brink's Robbery
 Anna Sorokin, the fake heiress who fooled New York's elite || wiki: Anna Sorokin
