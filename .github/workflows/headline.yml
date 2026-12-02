@@ -7,12 +7,8 @@
 name: Headline Tales
 
 on:
-  # Started by Vercel Cron (dashboard/vercel.json -> api/trigger.js). GitHub's own timer is a backup;
-  # the guard step skips a slot that already ran. Times match dashboard/vercel.json (UTC).
-  schedule:
-    - cron: "41 15 * * *"   # morning Short
-    - cron: "17 20 * * *"   # afternoon slot (a Short while long videos are off)
-    - cron: "23 23 * * *"   # evening Short
+  # Started by the Cloudflare scheduler (scheduler/worker.js, a 15-minute tick) since Vercel was
+  # switched off on Nov 27 2026. GitHub's own timer fired late and skipped slots, so it is not used.
   workflow_dispatch:
     inputs:
       long:
@@ -61,14 +57,14 @@ jobs:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       TIKTOK_SESSION_ID: ${{ secrets.TIKTOK_SESSION_ID }}
     steps:
-      - name: Skip if this slot already ran (Vercel and the GitHub backup timer can both fire)
+      - name: Skip if this slot already ran (double start)
         if: inputs.long == '' || inputs.long == null
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # The earliest run in a 75-minute window keeps the slot; any later one cancels itself
+          # Safety net against a double start: the earliest run in a 50-minute window keeps the slot
           me=$(gh run view ${{ github.run_id }} -R "${{ github.repository }}" --json createdAt --jq .createdAt)
-          since=$(date -u -d "$me - 75 minutes" +%Y-%m-%dT%H:%M:%SZ)
+          since=$(date -u -d "$me - 50 minutes" +%Y-%m-%dT%H:%M:%SZ)
           older=$(gh run list -R "${{ github.repository }}" --workflow "${{ github.workflow }}" --limit 15             --json databaseId,createdAt,event,conclusion             --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.createdAt >= \"$since\" and .createdAt < \"$me\") | select(.conclusion != \"cancelled\") | select(.event == \"schedule\" or .event == \"workflow_dispatch\")] | length")
           if [ "${older:-0}" -gt 0 ]; then
             echo "This slot already has a run; cancelling this duplicate."
