@@ -382,7 +382,7 @@ def prepare_short() -> Path:
         _checked(draft["short_script"], sources, "news short"),
         ASK_NEXT + " And tap the subscribe button right below this video. We explain one big story every single day.",
     )
-    if len(draft["short_script"].split()) < 60:
+    if len(draft["short_script"].split()) < 105:  # ~45 s including the ~30-word ending; shorter Shorts flopped
         raise RuntimeError("Short too short after fact-check; not posting")
     SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
     path = SCRIPTS_DIR / f"{_slug(story['subject'])}_news.txt"
@@ -476,7 +476,7 @@ paragraphs separated by blank lines. Return only the narration.
 
 {body}""").strip()
     print(f"[*] Shortened the Short from {len(body.split())} to {len(reply.split())} words", flush=True)
-    return reply if 60 <= len(reply.split()) < len(body.split()) else text
+    return reply if 80 <= len(reply.split()) < len(body.split()) else text
 
 
 def prepare_case_short() -> Optional[Path]:
@@ -511,7 +511,7 @@ def prepare_case_short() -> Optional[Path]:
             ASK_NEXT + " And tap the subscribe button right below this video. We explain one big story every single day.",
         )
         draft["short_script"] = _family_friendly(draft["short_script"])
-        if len(draft["short_script"].split()) < 60:
+        if len(draft["short_script"].split()) < 105:  # ~45 s including the ~30-word ending; shorter Shorts flopped
             print(f"[-] Case {subject!r} too short after the fact-check; trying the next", flush=True)
             continue
         SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
