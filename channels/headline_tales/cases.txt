@@ -2,7 +2,6 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-The Mary Celeste: the ship found sailing with nobody on board || wiki: Mary Celeste
 Charles Ponzi, the man whose name became a fraud || wiki: Charles Ponzi
 The 1966 World Cup trophy theft, solved by a dog named Pickles || wiki: Pickles (dog)
 Ferdinand Waldo Demara, "The Great Impostor" who posed as a Navy surgeon || wiki: Ferdinand Waldo Demara
