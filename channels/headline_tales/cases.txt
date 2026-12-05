@@ -2,7 +2,6 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-The lost colony of Roanoke and the word carved on a post || wiki: Roanoke Colony
 Elizabeth Holmes and Theranos: the blood test that never worked || wiki: Theranos
 The disappearance of Amelia Earhart over the Pacific in 1937 || wiki: Amelia Earhart
 Fyre Festival: the luxury island festival that turned into a disaster || wiki: Fyre Festival
