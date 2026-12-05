@@ -1,0 +1,19 @@
+FORMAT: short
+SUBJECT: The Bitfinex hack: a New York couple and 3.6 billion dollars in stolen bitcoin
+TITLE: BIG BITCOIN HEIST
+YT_TITLE: Bitcoin Heist Worth $3.6 Billion: The Bitfinex Hack Unmasked
+TAGS: Bitfinex,Bitcoin hack,cryptocurrency,crypto crime,money laundering,US justice,crypto theft
+DESCRIPTION: A 2016 exchange hack stole 119,756 bitcoins, later traced to a New York couple who laundered billions before being sentenced.
+SOURCE: Wikipedia, 2016 Bitfinex hack - https://en.wikipedia.org/wiki/2016_Bitfinex_hack
+
+I bet you didn't know this.
+
+In August 2016, hackers stole 119,756 bitcoins from Bitfinex, worth about seventy-two million dollars.
+
+The breach sent Bitcoin's price tumbling twenty percent and forced the exchange to halt withdrawals, giving every customer a BFX token.
+
+Years later, couple Ilya Lichtenstein and Heather Morgan were linked to the loot when a decrypted file revealed wallet passwords, showing they moved the coins to dark-web markets and bought gold and a PlayStation.
+
+In February 2022 the government seized part of the stash, valued at 3.6 billion dollars, and pleaded guilty; Lichtenstein got five years, Morgan eighteen months.
+
+Which story should we explain next? Tell us in the comments. And tap the subscribe button right below this video. We explain one big story every single day.
