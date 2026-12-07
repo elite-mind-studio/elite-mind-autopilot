@@ -2,7 +2,6 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-The Dancing Plague of 1518: when hundreds of people could not stop dancing || wiki: Dancing plague of 1518
 Steven Jay Russell, the con man who escaped prison four times || wiki: Steven Jay Russell
 Forrest Fenn's hidden treasure and the decade-long hunt to find it || wiki: Forrest Fenn
 The Great Train Robbery of 1963: the gang that stopped a mail train in England || wiki: Great Train Robbery (1963)
