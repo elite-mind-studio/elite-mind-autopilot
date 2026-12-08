@@ -2,6 +2,5 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-The Oak Island money pit: two centuries of digging for treasure || wiki: Oak Island mystery
 The Somerton Man: the unknown man found on an Australian beach, identified 74 years later || wiki: Tamam Shud case
 The Pink Panthers: the jewel thieves behind hundreds of robberies worldwide || wiki: Pink Panthers
