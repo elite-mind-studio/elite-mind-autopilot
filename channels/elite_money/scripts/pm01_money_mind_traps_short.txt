@@ -9,7 +9,7 @@ CUE: The second group | GROUP 2
 CUE: The third group | GROUP 3
 CUE: Your paycheck is your hen | YOUR HEN = YOUR PAYCHECK
 MUSIC: Why do the rich | Investigations
-PUBLISH_AT: 2026-12-09T22:00:00Z
+PUBLISH_AT: 2026-12-10T01:00:00Z
 YT_TITLE: Why the Rich Get Richer, Explained With One Hen
 THUMB_WORD: ONE HEN
 TAGS: why the rich get richer, money parable, psychology of money, delayed gratification, saving money, investing mindset, money habits, elite mind decoder

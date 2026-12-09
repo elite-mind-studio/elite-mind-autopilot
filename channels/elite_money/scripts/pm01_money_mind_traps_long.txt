@@ -8,7 +8,7 @@ TONE: tense
 CAST: Black is a faceless glowing white 3D figure in a black suit with a gold tie; every scene is a minimal 3D infographic on pure black with glowing gold and red neon objects: wallets, credit cards, price tags, a glowing brain, a calendar, a house with a for-sale sign, a lottery ticket, a stock chart, a piggy bank, shopping bags; no real people, no brand logos
 MUSIC: Your paycheck | Investigations
 MUSIC: So how do you protect | Touching Moments Two - Higher
-PUBLISH_AT: 2026-12-09T21:30:00Z
+PUBLISH_AT: 2026-12-10T00:30:00Z
 GRAPHIC: 0 | {"type": "title", "kicker": "ELITE MIND DECODER", "title": "The Psychology<br>of Money", "stamp": "8 TRAPS"}
 GRAPHIC: 2 | {"type": "title", "kicker": "TRAP 1", "title": "Mental<br>Accounting"}
 GRAPHIC: 4 | {"type": "title", "kicker": "TRAP 2", "title": "The Pain<br>You Don't Feel"}
