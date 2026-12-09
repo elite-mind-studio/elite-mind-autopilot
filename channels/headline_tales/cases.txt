@@ -2,7 +2,6 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-The 1911 Mona Lisa theft: the handyman who walked out of the Louvre with it || wiki: Vincenzo Peruggia
 The 2025 Louvre jewel heist: thieves used a furniture lift in broad daylight || wiki: 2025 Louvre robbery
 The Dresden Green Vault burglary: priceless royal jewels taken in minutes || wiki: Green Vault burglary
 The Brink's-Mat robbery: thieves expected cash and found three tons of gold || wiki: Brink's-Mat robbery
