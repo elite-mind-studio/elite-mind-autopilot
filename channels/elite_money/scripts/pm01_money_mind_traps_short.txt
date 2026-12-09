@@ -1,0 +1,32 @@
+FORMAT: short
+SUBJECT: The hen parable: a village where everyone gets a hen, three choices, three different lives; a simple story about letting money grow, linking to the full Psychology of Money video
+TITLE: THE HEN STORY
+VOICE: calm
+TONE: tense
+CAST: a storybook village rendered as glowing gold wireframe on black: small houses, a dirt road, wooden fences; villagers are simple faceless glowing figures; group one sits around a campfire cooking, group two holds a hen and a basket with one egg, group three tends rows of chicks that grow into a big glowing farm with barns; Black, a faceless glowing white figure in a black suit with a gold tie, appears at the start and the end as the narrator
+CUE: The first group | GROUP 1
+CUE: The second group | GROUP 2
+CUE: The third group | GROUP 3
+CUE: Your paycheck is your hen | YOUR HEN = YOUR PAYCHECK
+MUSIC: Why do the rich | Investigations
+PUBLISH_AT: 2026-12-09T22:00:00Z
+YT_TITLE: Why the Rich Get Richer, Explained With One Hen
+THUMB_WORD: ONE HEN
+TAGS: why the rich get richer, money parable, psychology of money, delayed gratification, saving money, investing mindset, money habits, elite mind decoder
+DESCRIPTION: A village, a hen for everyone, and three choices: eat it now, keep it for eggs, or let it grow into a farm. A simple story about how money compounds. It's not about good or bad people, it's about what happens when a little money is left to grow. The full video on the 8 mind traps that keep smart people broke is linked here. Educational content, not financial advice.
+
+Why do the rich keep getting richer? This old story explains it better than any economics class.
+
+A poor village. One morning, every villager is given a hen.
+
+The first group is hungry, so they cook their hens that night. A great dinner. Then nothing.
+
+The second group keeps their hens. An egg every morning. Breakfast, for life.
+
+The third group eats the least. They let the eggs hatch into chicks, the chicks grow into hens, and a year later they own a whole farm.
+
+Same hen. Same village. Three completely different lives, decided by one choice. Eat it now, or let it grow.
+
+It's not a story about good or bad people. When you're hungry, eating the hen makes sense. But it's exactly how money works. Whatever you let grow, keeps growing.
+
+Your paycheck is your hen. What are you doing with yours? The full video on the eight money traps that keep smart people broke is linked right below this video.
