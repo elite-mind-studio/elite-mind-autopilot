@@ -11,6 +11,8 @@ const SLOTS = [
   { at: "20:00", workflow: "autopilot.yml", inputs: { format: "short", series: "false", random_delay: "false" } }, // Elite 3 pm ET (off in recovery mode)
   { at: "00:00", workflow: "autopilot.yml", inputs: { format: "short", series: "true", random_delay: "false" } },  // Elite 7 pm ET series
   { at: "15:30", day: 5, workflow: "autopilot.yml", inputs: { format: "long", series: "false", random_delay: "false" } }, // Elite Friday long
+  { at: "23:00", day: 2, workflow: "autopilot.yml", inputs: { format: "long", series: "false", random_delay: "false" } }, // Elite Tuesday long, 6 pm ET
+  { at: "23:00", day: 0, workflow: "autopilot.yml", inputs: { format: "long", series: "false", random_delay: "false" } }, // Elite Sunday long, 6 pm ET
   { at: "15:45", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline morning Short
   { at: "20:15", workflow: "headline.yml", inputs: { mode: "full" } },   // Headline afternoon (a Short while long videos are off)
   { at: "23:30", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline evening Short

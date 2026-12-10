@@ -55,6 +55,7 @@ jobs:
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}   # AI thumbnails for long videos (Backend/thumbnail_ai.py)
       TIKTOK_SESSION_ID: ${{ secrets.TIKTOK_SESSION_ID }}
     steps:
       - name: Skip if this slot already ran (double start)

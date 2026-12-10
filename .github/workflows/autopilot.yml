@@ -48,6 +48,7 @@ jobs:
       OLLAMA_TIMEOUT: "1200"
       IMAGEMAGICK_BINARY: /usr/bin/convert
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}   # AI thumbnails for long videos (Backend/thumbnail_ai.py)
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       TIKTOK_SESSION_ID: ${{ secrets.TIKTOK_SESSION_ID }}
       ASSEMBLY_AI_API_KEY: ${{ secrets.ASSEMBLY_AI_API_KEY }}

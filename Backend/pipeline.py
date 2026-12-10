@@ -294,6 +294,26 @@ def run_generation_pipeline(
             "Could not generate a script. Try a different model or prompt."
         )
 
+    # Long videos: the model often stops early (a 4:41 "long" video); expand until it's 8+ minutes
+    min_long = int(os.getenv("LONG_MIN_WORDS", "1100"))
+    if video_format == "long" and not data.get("script"):
+        from gpt import generate_response
+
+        for _ in range(2):
+            words = len(script.split())
+            if words >= min_long:
+                break
+            emit(f"[*] Long script is only {words} words; expanding it", "info")
+            longer = generate_response(
+                f"""Expand this YouTube video script to about {min_long + 200} words. Keep the same opening line,
+structure, facts and ending. Add depth inside each section: one concrete real-world example, a short
+explanation of why it works, and a practical takeaway. Do NOT invent statistics, studies, quotes or names.
+Plain spoken English, paragraphs separated by blank lines, no headings, no markdown. Return only the script.
+
+{script}""", ai_model) or ""
+            if len(longer.split()) > words:
+                script = longer.replace("*", "").replace("#", "").strip()
+
     # Hard length cap: TikTok voices speak ~3 words/second, so trim the script
     # at a sentence boundary once it passes VIDEO_MAX_WORDS
     max_words = int(data.get("maxWords") or os.getenv("VIDEO_MAX_WORDS", "0") or 0)
@@ -800,8 +820,26 @@ def run_generation_pipeline(
                     from notify import custom_thumbnail
 
                     custom = custom_thumbnail(os.getenv("THUMB_CHANNEL", "elite")) if video_format == "long" else None
+                    ai_thumb = None
+                    if not custom and video_format == "long" and (os.getenv("OPENAI_API_KEY") or Path(__file__).with_name("openai_key.txt").exists()):
+                        # A designed, clickable thumbnail from OpenAI (Backend/thumbnail_ai.py)
+                        try:
+                            from thumbnail_ai import generate as ai_thumbnail
+
+                            word = thumbnail_word(title)
+                            ai_thumb = ai_thumbnail(
+                                f"YouTube thumbnail, 16:9, for a video titled '{title}'. One strong visual metaphor for the "
+                                f"topic, a dramatic expressive man in a black suit with a gold tie reacting to it, dark background "
+                                f"with glowing gold accents, cinematic lighting. Huge bold text '{word}' with a thick black "
+                                f"outline, 2 to 4 words only, very readable on a phone. No other text.",
+                                str(Path(TEMP_DIR) / "ai_thumbnail.jpg"))
+                            emit("[+] AI thumbnail generated", "info")
+                        except Exception as err:
+                            emit(f"[-] AI thumbnail failed, using the designed one: {err}", "warning")
                     if custom:
                         thumbnail_path = str(custom)
+                    elif ai_thumb:
+                        thumbnail_path = ai_thumb
                     elif video_format == "long" and visual_mode == "ai_images" and _visuals.LAST_SCENE_IMAGES:
                         thumbnail_path = designed_thumbnail(title, script, _visuals.LAST_SCENE_IMAGES[0], emit=emit)
                     elif visual_mode == "ai_images" and _visuals.LAST_SCENE_IMAGES:
