@@ -1,0 +1,79 @@
+FORMAT: long
+SUBJECT: POV: you live through the 1929 Wall Street Crash as a young office clerk in New York, from the boom of summer 1929 to Black Thursday, Black Tuesday and the Depression, told in first person with real history, and the five money-psychology lessons it teaches today
+TITLE: POV: The 1929 Crash
+YT_TITLE: POV: You Lived Through the 1929 Wall Street Crash
+THUMB_WORD: POV: 1929
+VOICE: calm
+TONE: tense
+CAST: every scene is a first-person view from a young office clerk's eyes in New York, 1929, with his own hands and forearms in frame, white shirt sleeves rolled up, a wristwatch; real 1929 settings: crowded Wall Street with stone buildings and the columns of the Stock Exchange, brokers' offices with ticker-tape machines and chalkboards of prices, paper ticker tape in his hands, a small apartment with a radio and a newspaper, a diner counter, a bank with a long line outside; other people only seen from behind, far away or in silhouette in hats and coats, never faces; sepia and warm cinematic tones
+MUSIC: It's the summer of 1929 | Investigations
+MUSIC: Five lessons | Touching Moments Two - Higher
+CUE: Three hundred eighty-one | DOW 381
+CUE: twelve point nine million | 12.9 MILLION SHARES
+CUE: sixteen million | 16 MILLION SHARES
+CUE: eighty-nine percent | -89%
+CUE: twenty-five years | 25 YEARS
+GRAPHIC: 0 | {"type": "title", "kicker": "POV", "title": "The 1929<br>Crash", "stamp": "NEW YORK"}
+GRAPHIC: 1 | {"type": "title", "kicker": "PART 1", "title": "The<br>Boom"}
+GRAPHIC: 7 | {"type": "title", "kicker": "PART 2", "title": "Black<br>Thursday"}
+GRAPHIC: 12 | {"type": "title", "kicker": "PART 3", "title": "Black<br>Tuesday"}
+GRAPHIC: 15 | {"type": "title", "kicker": "PART 4", "title": "The Long<br>Fall"}
+GRAPHIC: 18 | {"type": "title", "kicker": "PART 5", "title": "5 Lessons<br>for Today"}
+TAGS: pov, 1929 stock market crash, wall street crash, black tuesday, great depression, psychology of money, money history, stock market history, time travel pov, investing lessons
+DESCRIPTION: What was it really like to live through the 1929 Wall Street Crash? Step into the shoes of a young New York clerk in the summer of the boom: buying stocks on borrowed money, hearing tips from everyone, and then living through Black Thursday, Black Tuesday and the long fall to the bottom in 1932, when the Dow had lost about 89%. Then: the five money-psychology lessons the crash still teaches today. Where should we time travel to next?
+SOURCE: Wikipedia, Wall Street Crash of 1929 - https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929
+SOURCE: Wikipedia, Great Depression - https://en.wikipedia.org/wiki/Great_Depression
+SOURCE: Wikipedia, Irving Fisher - https://en.wikipedia.org/wiki/Irving_Fisher
+SOURCE: Federal Reserve History, Stock Market Crash of 1929 - https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+SOURCE: John Kenneth Galbraith, The Great Crash 1929 (1955)
+ASK: 👇 Be honest: in the summer of 1929, would you have bought in? Yes or no in the comments.
+
+It's the summer of 1929. You're twenty-four years old, you work as a clerk in a New York office, and everyone around you is getting rich. Today, you're going to live through the most famous money disaster in history, from the inside. And at the end, I'll show you the five lessons it still teaches anyone with a bank account today. So grab your hat. We're going in.
+
+You wake up in a small rented room. The radio is talking about stocks. The newspaper on the table is talking about stocks. Even the man who shines your shoes on the way to work is talking about stocks.
+
+Since the early 1920s, the stock market has been climbing almost nonstop. Radio, cars, electricity, airplanes. It feels like the future arrived all at once, and that anyone who buys a piece of it gets rich. Shares of the Radio Corporation of America, RCA, the hottest stock of the decade, had shot up many times over in just a few years.
+
+At lunch, at the diner counter, the man on the next stool leans over and gives you a tip. Then the waiter gives you one too. There's a famous story from this exact time: the banker Joseph Kennedy said that when even a shoeshine boy was handing him stock tips, he knew it was time to get out. But you're not Joseph Kennedy. You're twenty-four, and you're tired of watching other people get rich.
+
+So after work, you walk into a broker's office. It's packed. People in hats stand shoulder to shoulder, staring at a big chalkboard where clerks write the newest prices, while a ticker machine spits out a thin paper tape of numbers. You hold a piece of that tape in your hands. Every number is going up.
+
+And here's the trick that makes everything feel possible. You don't need all the money. You can buy on margin. You put down a small part of the price, sometimes as little as ten percent, and the broker lends you the rest. With one hundred dollars, you can control a thousand dollars of stock. If the stock goes up ten percent, you've doubled your money. Nobody in this room is asking what happens if it goes down ten percent.
+
+On September 3rd, 1929, the Dow Jones Industrial Average closes at its highest point. Three hundred eighty-one. In mid-October, one of the most respected economists in America, Irving Fisher of Yale, tells the public that stock prices have reached what looks like, quote, a permanently high plateau. You read it in the paper, and you feel safe. If the smartest man in the room says it, it must be true.
+
+Thursday, October 24th, 1929. You get to work, and something is wrong. The market opens, and prices start falling. Not slowly. Fast. Everyone with borrowed money starts selling at the same time, and every sale pushes the price lower, which makes the next person sell.
+
+You run to the broker's office at lunch. The crowd is so big you can't get in. And here's the scariest part. The ticker machine can't keep up. So many shares are being sold that by the afternoon, the tape is running hours behind. Nobody in this room actually knows what their stocks are worth right now. All they know is that it's worse than what's on the board.
+
+Outside on Wall Street, thousands of people stand in the street, in front of the Stock Exchange, just watching the building. Police are sent to keep order. By the end of the day, a record of almost twelve point nine million shares has changed hands.
+
+Then, around noon, the biggest bankers in New York meet at the offices of J.P. Morgan. They pool their money to calm the market. In the afternoon, Richard Whitney, the vice president of the Stock Exchange, walks onto the trading floor and loudly places an order to buy U.S. Steel at a price well above the market. Then he goes from post to post buying more. It works. The panic stops. The market recovers most of its losses that day. You go to sleep thinking the worst is over.
+
+It isn't. On Monday, October 28th, the market falls again, about thirteen percent in a single day. This time, the bankers don't step in.
+
+Tuesday, October 29th, 1929. Black Tuesday. The selling starts at the opening bell and doesn't stop. Brokers are calling their customers: you borrowed to buy these shares, the price has fallen, put in more money right now, or we sell you out. This is called a margin call. You don't have more money. Almost nobody does. So the broker sells your stocks, at whatever price he can get, and that selling pushes prices down even further, which triggers more margin calls for everyone else. More than sixteen million shares trade that day, a record that will stand for decades.
+
+You walk home that night with your hands in your pockets. The money you put in is gone. And because you bought on margin, some people around you owe their broker money for stocks they don't even own anymore.
+
+By the way, you might have heard that bankers were jumping out of windows all over Wall Street. That's mostly a myth. The historian John Kenneth Galbraith checked: the suicide rate in New York didn't jump in the weeks after the crash. The real damage was quieter, and it lasted much longer.
+
+Because the crash was only the beginning. The market bounced back a little in early 1930, and many people bought again, sure that the bottom was in. It wasn't. Prices kept sliding for almost three years. On July 8th, 1932, the Dow closed at forty-one. From three hundred eighty-one to forty-one. That's a loss of about eighty-nine percent.
+
+The crash didn't cause the Great Depression by itself, but it was the start of the slide. Thousands of banks failed in the early 1930s. People lined up outside their bank to pull their savings out before it closed for good, and many of them got there too late. By 1933, about one in four American workers had no job. The office where you work lets half its clerks go. You find yourself at the back of a line, a long row of hats and coats in front of you, waiting for work.
+
+And here's the number that shocks people the most. If you had bought at the very top in 1929 and simply held on, it would have taken twenty-five years, until November 1954, for the Dow to get back to that price. A whole generation learned to never trust the stock market again.
+
+So, what does this have to do with you, today? Everything. The clothes changed. The human brain didn't. Here are the five lessons the crash of 1929 still teaches.
+
+Lesson one: when everyone is talking about the same easy money, be careful. Psychologists call it herd behavior. When the barber, the waiter and your cousin are all giving you the same tip, the people who were going to buy have already bought. Remember the shoeshine boy.
+
+Lesson two: borrowed money turns a drop into a disaster. A ten percent fall hurts. A ten percent fall when you borrowed ninety percent wipes you out. In 1929 it was margin. Today it can be a credit card, a loan app, or a trading app that lets you borrow with one tap. The lesson is the same: debt makes you a forced seller at the worst possible moment.
+
+Lesson three: smart people are not immune. Irving Fisher was one of the greatest economists of his time, and he lost a fortune in the crash. Being sure you're right is a feeling, not a fact. Psychologists call that overconfidence, and it gets stronger, not weaker, after a run of wins.
+
+Lesson four: the panic is part of the plan. On Black Thursday, nobody knew the real prices because the ticker was hours behind, so fear filled the gap. When you can't see clearly, you assume the worst and you sell. Which is exactly why people with a plan written down before the panic do better than people who decide in the middle of it.
+
+And lesson five: the bottom is not where you think it is. In 1930, people bought the dip, sure the worst was over, and then lost almost everything again. That's anchoring. Your brain anchors on the old high price, so a stock that fell by half looks cheap. But a price only feels cheap compared to a number in your head, and the market doesn't know that number exists.
+
+So if you had been there, in the summer of 1929, with a tip from a waiter and a broker offering to lend you ninety percent, be honest: would you have bought in? Tell me in the comments. And if you want to time travel through more money history, Tulip Mania, the Gold Rush, the dot-com bubble, subscribe, because the next trip is already being planned.
