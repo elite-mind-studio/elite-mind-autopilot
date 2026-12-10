@@ -253,6 +253,9 @@ def generate_script(
         prompt += f"""
             Paragraph 1 is ONLY two sentences: a short opener of 3-7 words, then one sentence
             that states the main point of the video. {HOOK_OPENERS}
+            The main-point sentence must use the key words of the subject (the named effect,
+            person, study or place), so the viewer instantly knows the video is what its title promised,
+            and it must promise the payoff (what they will learn or see), not a slow introduction.
         """
 
     if video_format == "long":

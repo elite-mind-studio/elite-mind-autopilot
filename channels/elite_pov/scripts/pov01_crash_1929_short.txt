@@ -6,7 +6,7 @@ TONE: tense
 CAST: every scene is a first-person view from a young office clerk's eyes in New York, 1929, with his own hands and forearms in frame, white shirt sleeves rolled up, a wristwatch; crowded Wall Street with stone buildings and the Stock Exchange columns, a packed broker's office with a ticker-tape machine and a chalkboard of prices, paper ticker tape in his hands; other people only from behind or in silhouette in hats and coats, never faces; sepia cinematic tones
 CUE: ten percent | 10% DOWN
 CUE: hours behind | HOURS BEHIND
-MUSIC: It's October 24th | Investigations
+MUSIC: It's Black Thursday | Investigations
 YT_TITLE: POV: It's Black Thursday, 1929, and You Bought on Borrowed Money
 THUMB_WORD: POV: 1929
 TAGS: pov, 1929 stock market crash, black thursday, wall street crash, money history, psychology of money, time travel pov
@@ -14,7 +14,7 @@ DESCRIPTION: It's October 24th, 1929. You bought stocks with borrowed money, and
 SOURCE: Wikipedia, Wall Street Crash of 1929 - https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929
 ASK: 👇 Would you have bought in, in the summer of 1929? Yes or no.
 
-It's October 24th, 1929, and you just made a terrible mistake.
+It's Black Thursday, October 24th, 1929. And you bought your stocks with borrowed money.
 
 You're twenty-four, a clerk in New York. All summer, everyone gave you stock tips. The waiter. The barber. So you bought, on margin. You only paid ten percent. The broker lent you the rest.
 
