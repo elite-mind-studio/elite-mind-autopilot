@@ -3,7 +3,7 @@ SUBJECT: POV: you are a young New York clerk on Black Thursday, October 24, 1929
 TITLE: POV: BLACK THURSDAY
 VOICE: calm
 TONE: tense
-CAST: every scene is a first-person view from a young office clerk's eyes in New York, 1929, with his own hands and forearms in frame, white shirt sleeves rolled up, a wristwatch; crowded Wall Street with stone buildings and the Stock Exchange columns, a packed broker's office with a ticker-tape machine and a chalkboard of prices, paper ticker tape in his hands; other people only from behind or in silhouette in hats and coats, never faces; sepia cinematic tones
+CAST: every scene is a first-person view from a young office clerk's eyes in New York, 1929, with his own hands and forearms in frame, white 1920s shirt sleeves rolled up; crowded Wall Street with stone buildings and the Stock Exchange columns, a packed broker's office with a ticker-tape machine and a chalkboard of prices, paper ticker tape in his hands; other people only from behind or in silhouette in hats and coats, never faces; sepia cinematic tones
 CUE: ten percent | 10% DOWN
 CUE: hours behind | HOURS BEHIND
 MUSIC: It's Black Thursday | Investigations
