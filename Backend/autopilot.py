@@ -390,7 +390,9 @@ def run_video(
     queue = queue or video_format
     if queue == "series" and not _read_lines(SERIES_TOPICS_FILE):
         queue = "short"
-    topic = peek_topic(queue)
+    # After a new long video, the next regular Short is its teaser (same topic, sends viewers to it)
+    teaser = _teaser_target() if queue == "short" else None
+    topic = teaser["topic"] if teaser else peek_topic(queue)
     upload = allow_upload and (BASE_DIR / "client_secret.json").exists()
     print(f"[+] Generating: {topic} (upload: {upload})")
 
@@ -402,8 +404,10 @@ def run_video(
             uploaded.append(message)
 
     payload = build_payload(topic, upload, video_format)
+    if teaser:
+        payload["longTeaser"] = {"id": teaser["id"], "title": teaser["title"]}
     # End on a specific promise: the next topic in the same queue ("Coming up next: ...")
-    if video_format == "short" and queue != "series":
+    elif video_format == "short" and queue != "series":
         upcoming = _read_lines(_topic_files(queue)[0])[1:2]
         if upcoming:
             line, _, fixed = upcoming[0].partition("|| Title:")
@@ -427,16 +431,61 @@ def run_video(
             "hook": re.split(r"(?<=[.!?][\"”])\s+|(?<=[.!?])\s+", script.strip(), maxsplit=1)[0] if script else "",
             "words": len(script.split()),
         }
+        if teaser:
+            record["teaser_of"] = teaser["id"]
         _record_history(record)
 
     # Test runs don't consume the topic, so it still gets posted for real later
-    if allow_upload:
+    if teaser:
+        # The teaser's topic came from the long video, not the queue
+        if allow_upload:
+            (PROJECT_ROOT / ".last_posted.json").write_text(
+                json.dumps({"topic": topic, "queue": "teaser", "record": record}), encoding="utf-8"
+            )
+    elif allow_upload:
         mark_topic_used(topic, queue)
         # Lets CI re-apply this after pulling a newer topic list (see mark_posted)
         (PROJECT_ROOT / ".last_posted.json").write_text(
             json.dumps({"topic": topic, "queue": queue, "record": record}), encoding="utf-8"
         )
     print(f"[+] Done: {topic}")
+
+
+def _teaser_target(max_age_hours: float = 48) -> Optional[dict]:
+    """
+    The newest long video posted in the last `max_age_hours` that has no teaser Short yet, as
+    {"id", "title", "topic"}; None otherwise (or when TEASER_SHORTS=false).
+    """
+    if os.getenv("TEASER_SHORTS", "true").strip().lower() == "false":
+        return None
+    history = PROJECT_ROOT / "history.jsonl"
+    records = [json.loads(line) for line in _read_lines(history)] if history.exists() else []
+    teased = {r.get("teaser_of") for r in records}
+    for record in reversed(records):
+        if record.get("format") != "long":
+            continue
+        try:
+            age = datetime.now() - datetime.fromisoformat(record["posted"])
+        except (KeyError, ValueError):
+            return None
+        if age > timedelta(hours=max_age_hours) or record["id"] in teased:
+            return None
+        line, _, fixed = record["topic"].partition("|| Title:")
+        title = fixed.split("||")[0].strip()
+        try:
+            from youtube import latest_long_video
+
+            latest = latest_long_video()
+            if latest and latest[0] == record["id"]:
+                title = latest[1]
+        except Exception as err:
+            print(f"[-] Could not read the long video's title: {err}", flush=True)
+        title = title or line.strip()
+        topic = (f"The single most surprising idea from our full video '{title}': {line.strip()}. "
+                 "Tell just that one idea with its real study, person or story, and leave the rest for the full video")
+        print(f"[+] This Short is a teaser for the long video {record['id']}: {title}", flush=True)
+        return {"id": record["id"], "title": title, "topic": topic}
+    return None
 
 
 def _record_history(record: dict) -> None:
@@ -456,7 +505,7 @@ def mark_posted() -> None:
         return
     posted = json.loads(marker.read_text(encoding="utf-8"))
     topics_file, _ = _topic_files(posted["queue"])
-    if posted["topic"] in _read_lines(topics_file):
+    if posted["queue"] != "teaser" and posted["topic"] in _read_lines(topics_file):
         mark_topic_used(posted["topic"], posted["queue"])
         print(f"[+] Marked as posted: {posted['topic']}")
     if posted.get("record"):

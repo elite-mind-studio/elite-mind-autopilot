@@ -353,6 +353,10 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
     if data.get("nextTitle") and video_format == "short" and not series:
         call_to_action = (f"Coming up next: {data['nextTitle']}. "
                           "Tap the subscribe button right below this video, so you don't miss it.")
+    # Teaser Shorts send viewers to the full long video (linked under the Short as its related video)
+    if data.get("longTeaser") and video_format == "short":
+        call_to_action = ("That's just one part of the story. The full video is linked right below, "
+                          "or tap my channel name, it's the newest video there.")
     if call_to_action:
         script = f"{script.rstrip().rstrip('.')}. {call_to_action}"
     # Kept for the learning loop (autopilot records the hook of each posted video)
@@ -781,7 +785,8 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
             latest = None
             if video_format == "short":
                 try:
-                    latest = latest_long_video()
+                    teaser = data.get("longTeaser")
+                    latest = (teaser["id"], teaser["title"]) if teaser else latest_long_video()
                     if latest:
                         description = f"🎬 Watch the full story: https://youtu.be/{latest[0]}\n\n{description}"
                 except Exception as link_err:
@@ -879,7 +884,9 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
                 if os.getenv("YOUTUBE_SUBSCRIBE_LINK", "").strip():
                     comment_lines.append(f"🔔 Subscribe: {os.getenv('YOUTUBE_SUBSCRIBE_LINK').strip()}")
                 if latest:
-                    comment_lines.append(f"▶ Watch the full video: https://youtu.be/{latest[0]} ({latest[1]})")
+                    # A teaser's comment leads with its full video
+                    comment_lines.insert(0 if data.get("longTeaser") else len(comment_lines),
+                                         f"▶ Watch the full video: https://youtu.be/{latest[0]} ({latest[1]})")
                 comment_text = "\n\n".join(line for line in comment_lines if line)
                 if comment_text:
                     try:
