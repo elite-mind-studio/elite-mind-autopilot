@@ -181,7 +181,11 @@ def apply_ideas(insights):
         file = PROJECT_ROOT / path
         existing = [l for l in file.read_text(encoding="utf-8").splitlines() if l.strip()] if file.exists() else []
         new = [l for l in lines if l and l not in existing]
-        file.write_text("\n".join(new + existing) + "\n", encoding="utf-8")
+        # Hand-picked topics (they carry "|| Title:") stay first; research ideas queue right after them
+        keep = 0
+        while keep < len(existing) and "|| Title:" in existing[keep]:
+            keep += 1
+        file.write_text("\n".join(existing[:keep] + new + existing[keep:]) + "\n", encoding="utf-8")
         return len(new)
 
     # Shorts must fit 45-60 s, so keep ideas with at most 5 items
