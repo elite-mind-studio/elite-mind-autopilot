@@ -2,21 +2,12 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-British Airways Flight 9: the jumbo jet that lost all four engines in a volcanic ash cloud, and the captain's calm announcement || wiki: British Airways Flight 9
-Gregor MacGregor: the con man who sold land in a country that did not exist || wiki: Gregor MacGregor
-Aloha Airlines Flight 243: the jet that lost part of its roof at 24,000 feet and still landed || wiki: Aloha Airlines Flight 243
-Anna Sorokin: the fake German heiress who fooled New York's elite || wiki: Anna Sorokin
-Air Transat Flight 236: the airliner that ran out of fuel over the Atlantic and glided for 19 minutes || wiki: Air Transat Flight 236
-Steven Jay Russell: the con man who kept escaping prison by pretending to be someone else || wiki: Steven Jay Russell
-Qantas Flight 32: the superjumbo whose engine blew apart, and the five pilots who landed it || wiki: Qantas Flight 32
-US Airways Flight 1549: the Miracle on the Hudson, 208 seconds from bird strike to river landing || wiki: US Airways Flight 1549
 The Baker Street robbery: a tunnel, a walkie-talkie and a ham radio operator who overheard it || wiki: Baker Street robbery
 The Securitas depot robbery: the biggest cash robbery in British history || wiki: Securitas depot robbery
 The Dunbar Armored robbery: the insider who planned a perfect cash heist in Los Angeles || wiki: Dunbar Armored robbery
 The Loomis Fargo robbery: a vault guard drove off with 17 million dollars || wiki: 1997 Loomis Fargo & Company robbery
 The United California Bank burglary: the safecrackers who flew in from Ohio || wiki: United California Bank burglary
 The Knightsbridge Security Deposit robbery: the thief who left a fingerprint behind || wiki: Knightsbridge Security Deposit robbery
-Han van Meegeren: the forger who fooled the Nazis with fake Vermeers || wiki: Han van Meegeren
 Elmyr de Hory: the art forger whose fakes hang in museums || wiki: Elmyr de Hory
 Wolfgang Beltracchi: the forger undone by one tube of paint || wiki: Wolfgang Beltracchi
 The Knoedler gallery scandal: 80 million dollars of fake masterpieces || wiki: Knoedler
