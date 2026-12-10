@@ -2,7 +2,6 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-The Brink's-Mat robbery: thieves expected cash and found three tons of gold || wiki: Brink's-Mat robbery
 The Baker Street robbery: a tunnel, a walkie-talkie and a ham radio operator who overheard it || wiki: Baker Street robbery
 The Securitas depot robbery: the biggest cash robbery in British history || wiki: Securitas depot robbery
 The Dunbar Armored robbery: the insider who planned a perfect cash heist in Los Angeles || wiki: Dunbar Armored robbery
