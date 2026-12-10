@@ -14,7 +14,7 @@ const SLOTS = [
   // allowance resets (00:00 UTC), so the Shorts keep their pictures
   { at: "23:00", workflow: "autopilot.yml", inputs: { format: "long", series: "false", random_delay: "false" } },
   { at: "15:45", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline morning Short
-  { at: "20:15", workflow: "headline.yml", inputs: { mode: "full" } },   // Headline afternoon (a Short while long videos are off)
+  // 20:15 Headline slot off since Dec 10 2026 (revival: 2 better Shorts a day instead of 3 weak ones)
   { at: "23:30", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline evening Short
   { at: "04:30", day: 0, workflow: "research.yml", inputs: {} },         // weekly research
   { at: "15:00", day: 0, workflow: "compilation.yml", inputs: {} },      // weekly compilation

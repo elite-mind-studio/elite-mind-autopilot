@@ -433,11 +433,13 @@ STRICT RULES:
 - Use ONLY facts stated in the SOURCES below. No outside facts, no guesses, no invented numbers, quotes or names.
 - Neutral tone; when the source says something is disputed or unknown, say so. Numbers written in words.
 - American English for a mostly US audience: American spelling, dollars, miles and feet.
-- Tell it as a story: the most astonishing true fact first, then what happened step by step, each sentence pulling
-  the viewer to the next, and end on the open question or the twist. Never sensationalise deaths.
+- Tell it as a story (the channel's winners were 1-1.5 minute stories, not quick fact lists): the most astonishing
+  true fact first, then set the scene with concrete details (who, where, what they saw), let the tension build
+  step by step, each sentence pulling the viewer to the next, and save the twist or open question for the end.
+  Never sensationalise deaths.
 - Family-friendly for advertisers: leave out nudity, crude or sexual details, gore and slurs, even if the source has them.
-- STRICTLY 80-100 words before the ending line (about 50-60 seconds): 5-6 short paragraphs separated by blank lines,
-  each one or two short sentences. Pick the 4-5 most gripping facts; leave the rest out. End with exactly:
+- 150-190 words before the ending line (about 70-85 seconds): 7-9 short paragraphs separated by blank lines,
+  each one to three short sentences. End with exactly:
   "Which story should we explain next? Tell us in the comments, and subscribe for one big story every day."
 
 SOURCES:
@@ -447,8 +449,10 @@ SOURCES:
   {HOOK_OPENERS}
 - Name the case, person or place from the title in the first two sentences, so the viewer instantly knows
   this is the story the title promised; no slow scene-setting before the payoff.
-- short_title: the staggering fact, then the open question or twist, e.g.
-  "$500 Million in Art Was Stolen… And Nobody Has Ever Found It". Digits for numbers, never a false promise.
+- short_title: a story title about a person or a moment, like the channel's best ones: "The Window Blew Out at
+  17,000 Feet. The Captain Went With It", "The Real 'Catch Me If You Can' Conman Was Lying About Almost Everything",
+  "The Sandwich That Solved a $100 Million Heist". Do NOT use the "X... And Y" pattern (it was overused and flopped).
+  Digits for numbers, never a false promise.
 
 Return ONLY JSON: {{"short_title": "YouTube Shorts title, max 80 chars", "title_bar": "2-4 WORD HOOK",
 "description": "1-2 sentence description", "tags": "comma separated tags", "short_script": "..."}}
@@ -469,18 +473,18 @@ def _family_friendly(text: str) -> str:
     return "\n\n".join(paragraphs)
 
 
-def _shortened(text: str, limit: int = 110) -> str:
+def _shortened(text: str, limit: int = 200) -> str:
     """Models overshoot word counts: ask once for a tighter version (same facts only) when it runs long."""
     body = text.split("Which story should we explain next")[0].strip()
     if len(body.split()) <= limit:
         return text
-    reply = chat(f"""Shorten this YouTube Short narration to 85-100 words. Keep the first two sentences' hook,
-the most gripping facts and the ending question. Use ONLY facts already in it; add nothing new. 5-6 short
+    reply = chat(f"""Shorten this YouTube Short narration to 160-185 words. Keep the first two sentences' hook,
+the story's build-up, the twist and the ending question. Use ONLY facts already in it; add nothing new. 7-9 short
 paragraphs separated by blank lines. Return only the narration.
 
 {body}""").strip()
     print(f"[*] Shortened the Short from {len(body.split())} to {len(reply.split())} words", flush=True)
-    return reply if 80 <= len(reply.split()) < len(body.split()) else text
+    return reply if 140 <= len(reply.split()) < len(body.split()) else text
 
 
 def prepare_case_short() -> Optional[Path]:
@@ -515,7 +519,7 @@ def prepare_case_short() -> Optional[Path]:
             ASK_NEXT + " And subscribe for one big story every day.",
         )
         draft["short_script"] = _family_friendly(draft["short_script"])
-        if len(draft["short_script"].split()) < 98:  # ~45 s including the ~20-word ending; shorter Shorts flopped
+        if len(draft["short_script"].split()) < 150:  # ~65 s with the ending; the 40-second case Shorts got 0-30 views
             print(f"[-] Case {subject!r} too short after the fact-check; trying the next", flush=True)
             continue
         SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
