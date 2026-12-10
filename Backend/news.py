@@ -288,13 +288,15 @@ STRICT RULES:
   tension rising sentence by sentence. Never invent details, and never sensationalise deaths.
 - 80-100 words (about 50-60 seconds), 5-6 short paragraphs. Start directly with the action ("X did Y, and ..."), each sentence a
   consequence of the last, the most surprising fact early. End with exactly:
-  "Which story should we explain next? Tell us in the comments, and tap the subscribe button right below this video. We explain one big story every single day."
+  "Which story should we explain next? Tell us in the comments, and subscribe for one big story every day."
 
 SOURCES:
 {_sources_block(sources)}
 
 - Paragraph 1 is ONLY two sentences: a short opener of 3-7 words, then the most staggering true fact.
   {HOOK_OPENERS}
+- Name the case, person or place from the title in the first two sentences, so the viewer instantly knows
+  this is the story the title promised; no slow scene-setting before the payoff.
 - That fact sentence opens a question, like
   "This private jet fell about five miles in one minute. And investigators may have found a clue to why."
 - short_title follows the same pattern: the staggering fact, then the open question or clue, e.g.
@@ -380,9 +382,9 @@ def prepare_short() -> Path:
     draft = write_short_only(story, sources)
     draft["short_script"] = _with_ending(
         _checked(draft["short_script"], sources, "news short"),
-        ASK_NEXT + " And tap the subscribe button right below this video. We explain one big story every single day.",
+        ASK_NEXT + " And subscribe for one big story every day.",
     )
-    if len(draft["short_script"].split()) < 105:  # ~45 s including the ~30-word ending; shorter Shorts flopped
+    if len(draft["short_script"].split()) < 98:  # ~45 s including the ~20-word ending; shorter Shorts flopped
         raise RuntimeError("Short too short after fact-check; not posting")
     SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
     path = SCRIPTS_DIR / f"{_slug(story['subject'])}_news.txt"
@@ -436,13 +438,15 @@ STRICT RULES:
 - Family-friendly for advertisers: leave out nudity, crude or sexual details, gore and slurs, even if the source has them.
 - STRICTLY 80-100 words before the ending line (about 50-60 seconds): 5-6 short paragraphs separated by blank lines,
   each one or two short sentences. Pick the 4-5 most gripping facts; leave the rest out. End with exactly:
-  "Which story should we explain next? Tell us in the comments, and tap the subscribe button right below this video. We explain one big story every single day."
+  "Which story should we explain next? Tell us in the comments, and subscribe for one big story every day."
 
 SOURCES:
 {_sources_block(sources)}
 
 - Paragraph 1 is ONLY two sentences: a short opener of 3-7 words, then the most staggering true fact.
   {HOOK_OPENERS}
+- Name the case, person or place from the title in the first two sentences, so the viewer instantly knows
+  this is the story the title promised; no slow scene-setting before the payoff.
 - short_title: the staggering fact, then the open question or twist, e.g.
   "$500 Million in Art Was Stolen… And Nobody Has Ever Found It". Digits for numbers, never a false promise.
 
@@ -508,10 +512,10 @@ def prepare_case_short() -> Optional[Path]:
         draft["short_script"] = _family_friendly(_shortened(_family_friendly(draft["short_script"])))
         draft["short_script"] = _with_ending(
             _checked(draft["short_script"], sources, "case short"),
-            ASK_NEXT + " And tap the subscribe button right below this video. We explain one big story every single day.",
+            ASK_NEXT + " And subscribe for one big story every day.",
         )
         draft["short_script"] = _family_friendly(draft["short_script"])
-        if len(draft["short_script"].split()) < 105:  # ~45 s including the ~30-word ending; shorter Shorts flopped
+        if len(draft["short_script"].split()) < 98:  # ~45 s including the ~20-word ending; shorter Shorts flopped
             print(f"[-] Case {subject!r} too short after the fact-check; trying the next", flush=True)
             continue
         SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
