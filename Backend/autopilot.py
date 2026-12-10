@@ -108,16 +108,25 @@ def _topic_files(video_format: str = "short"):
 
 def _generate_topics(used: List[str], video_format: str = "short") -> List[str]:
     recent = "\n".join(f"- {t}" for t in used[-50:])
+    # The formats that won on this channel (Dec 2026): named psychology effects with a real study,
+    # famous-name stories, protect-yourself playbooks and parables. POV stories and generic
+    # "4 sneaky tricks" lists flopped, so they are no longer asked for.
     if video_format == "long":
         kind = (
-            "long-form YouTube video topics in the viral 'POV' format, where the viewer "
-            "lives an escalating money scenario, for example: 'POV: You're a billionaire "
-            "for 24 hours' or 'POV: You won 10 million dollars in the lottery'"
+            "8-12 minute deep-dive YouTube video topics, each one line in the form "
+            "'<what the video covers, naming the real studies, people or sources it will use> || Title: <catchy title>', "
+            "in these formats: several named psychology effects explained with their real, well-known studies "
+            "(e.g. '12 Psychology Effects That Secretly Control Your Life'); a famous person's habits or ideas "
+            "from their real writings (e.g. 'How the Stoics Handled Anger, Criticism and Fear'); a protect-yourself "
+            "playbook (e.g. 'Why Smart People Fall for Scams'); or a set of classic parables with modern lessons. "
+            "Only well-documented facts; never POV stories"
         )
     else:
         kind = (
-            "YouTube Shorts topics as short numbered-list titles, for example: "
-            "'7 pricing tricks stores use on you' or '6 money habits that keep you broke'"
+            "YouTube Shorts topics, each one line in the form '<one named idea and the real study, person or story "
+            "behind it> || Title: <curiosity title>', e.g. 'The spotlight effect: the 2000 Cornell T-shirt study... "
+            "|| Title: Nobody Is Watching You As Much As You Think'. Use named psychology effects with real studies, "
+            "famous-name stories, protect-yourself tips or short parables. No generic numbered lists"
         )
     prompt = (
         f"Generate {NEW_TOPICS_BATCH} new, specific, catchy {kind}, "
