@@ -250,14 +250,12 @@ def post(name: str, script_path: Path, video: Path, long_url: str = "") -> str:
             custom = ready
         elif not custom and (os.getenv("OPENAI_API_KEY") or (ROOT / "Backend" / "openai_key.txt").exists()):
             try:
-                from thumbnail_ai import generate as ai_thumbnail
+                from thumbnail_ai import make as ai_thumbnail
 
-                word = spec.get("thumb_word") or spec.get("title", "")
                 custom = Path(ai_thumbnail(
-                    f"YouTube thumbnail, 16:9, for a video titled '{title}'. One strong visual metaphor for the topic, "
-                    f"dramatic cinematic lighting, high contrast, an expressive person reacting. Huge bold text '{word}' "
-                    f"with a thick black outline, very readable on a phone. No other text.",
-                    str(ROOT / "channels" / name / "videos" / f"{spec['slug']}_ai_thumb.jpg")))
+                    title, str(ROOT / "channels" / name / "videos" / f"{spec['slug']}_ai_thumb.jpg"),
+                    context=f"{spec.get('subject', '')} {spec.get('description', '')}",
+                    look=os.getenv("IMAGE_PROMPT_KIND", "")))
             except Exception as err:
                 print(f"[-] AI thumbnail failed: {err}", flush=True)
         thumb = custom or thumb

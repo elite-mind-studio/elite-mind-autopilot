@@ -824,15 +824,11 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
                     if not custom and video_format == "long" and (os.getenv("OPENAI_API_KEY") or Path(__file__).with_name("openai_key.txt").exists()):
                         # A designed, clickable thumbnail from OpenAI (Backend/thumbnail_ai.py)
                         try:
-                            from thumbnail_ai import generate as ai_thumbnail
+                            from thumbnail_ai import make as ai_thumbnail
 
-                            word = thumbnail_word(title)
-                            ai_thumb = ai_thumbnail(
-                                f"YouTube thumbnail, 16:9, for a video titled '{title}'. One strong visual metaphor for the "
-                                f"topic, a dramatic expressive man in a black suit with a gold tie reacting to it, dark background "
-                                f"with glowing gold accents, cinematic lighting. Huge bold text '{word}' with a thick black "
-                                f"outline, 2 to 4 words only, very readable on a phone. No other text.",
-                                str(Path(TEMP_DIR) / "ai_thumbnail.jpg"))
+                            # An art-directed concept for this exact video, drawn under the house style guide
+                            ai_thumb = ai_thumbnail(title, str(Path(TEMP_DIR) / "ai_thumbnail.jpg"),
+                                                    context=script[:1500], look=os.getenv("IMAGE_PROMPT_KIND", ""))
                             emit("[+] AI thumbnail generated", "info")
                         except Exception as err:
                             emit(f"[-] AI thumbnail failed, using the designed one: {err}", "warning")
