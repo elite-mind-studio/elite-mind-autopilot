@@ -212,6 +212,14 @@ jobs:
               echo "Subscribers: ${subs:-0}"
               if [ "${{ vars.ELITE_LONG_VIDEOS }}" != "true" ] && ! [ "${subs:-0}" -ge 70 ] 2>/dev/null; then
                 echo "Long videos are off until 70 subscribers."; exit 0
+              fi
+              # Automatic long videos 3 days a week (Dec 10): a daily one used up the free picture allowance
+              # and starved the Shorts. Hand-made long videos (headline.yml profiles) are not affected.
+              # The repo variable ELITE_LONG_DAYS changes the days (e.g. "mon,tue,wed,thu,fri,sat,sun").
+              long_days="${{ vars.ELITE_LONG_DAYS }}"; long_days="${long_days:-mon,wed,sat}"
+              today=$(date -u +%a | tr 'A-Z' 'a-z')
+              if ! echo ",$long_days," | grep -q ",$today,"; then
+                echo "Automatic long videos run on $long_days only; today is $today."; exit 0
               fi ;;
             *)
               # Recovery mode (owner, Nov 15): 2 Elite Shorts a day (12:30 pm and 8 pm ET); the
