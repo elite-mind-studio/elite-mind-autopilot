@@ -124,9 +124,11 @@ def _generate_topics(used: List[str], video_format: str = "short") -> List[str]:
     else:
         kind = (
             "YouTube Shorts topics, each one line in the form '<one named idea and the real study, person or story "
-            "behind it> || Title: <curiosity title>', e.g. 'The spotlight effect: the 2000 Cornell T-shirt study... "
-            "|| Title: Nobody Is Watching You As Much As You Think'. Use named psychology effects with real studies, "
-            "famous-name stories, protect-yourself tips or short parables. No generic numbered lists"
+            "behind it> || Title: <curiosity title>', e.g. '7 silent signs of respect people notice before you speak... "
+            "|| Title: 7 Silent Signals That Make People Respect You Before You Speak'. Mostly social power psychology "
+            "(the channel's winners, Dec 2026): earning respect, charisma, eye contact and body language, spotting "
+            "manipulation, staying calm under pressure, and famous thinkers like Socrates or Marcus Aurelius; each "
+            "point practical and grounded in a real study, book or person. Money topics at most one in five"
         )
     prompt = (
         f"Generate {NEW_TOPICS_BATCH} new, specific, catchy {kind}, "

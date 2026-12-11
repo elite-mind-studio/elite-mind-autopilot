@@ -58,17 +58,17 @@ jobs:
       YOUTUBE_SUBSCRIBE_LINK: "https://www.youtube.com/@EliteMindDecoder245?sub_confirmation=1"
       YOUTUBE_PRIVACY_STATUS: public
       VIDEO_CALL_TO_ACTION: "Tap the subscribe button right below this video. Black decodes a new mind trick every single day!"
-      AUTOPILOT_NICHE: "money psychology, timeless wealth principles, economic laws, pricing and marketing tricks, behavioral finance, and the elite mindset"
+      AUTOPILOT_NICHE: "social power psychology: earning respect, charisma, body language and eye contact, spotting manipulation, influence, emotional strength and famous thinkers (Socrates, Marcus Aurelius); money psychology only now and then"
       AUTOPILOT_VOICE: "chatterbox:onyx"          # natural voice cloned from voices/onyx.wav
       CHATTERBOX_FALLBACK_VOICE: "kokoro:am_onyx"
       AUTOPILOT_PARAGRAPHS: "8"
-      VIDEO_MAX_WORDS: "100"            # about 40-45 seconds with the ending line: shorter Shorts get watched to the end (was 120)
+      VIDEO_MAX_WORDS: "160"            # about 1 to 1.5 minutes: the channel's top Shorts (Playbook, Respect, Eye Contact, Socrates) were 57 s to 1:28
       PARALLAX: "true"                  # 3D camera moves on every picture (Backend/parallax.py); falls back to a zoom
       VISUAL_MODE: ai_images
       TEXT_PROVIDER: hosted
       STORY_CHARACTER: "Black"
       STORY_CHARACTER_LOOK: "a simple flat 2D cartoon man with dark brown skin, a round head, short black hair with grey temples, a neat short beard, wearing a black suit, black shirt and a gold wristwatch"
-      IMAGE_SCENE_SECONDS: "3.5" # a new picture every 3-4 s resets attention (was 5)
+      IMAGE_SCENE_SECONDS: "4"   # a new picture every 4 s keeps attention (fits the free picture allowance)
       # Local Stable Diffusion is too heavy for the runner; stock footage is the last fallback
       AI_IMAGES_FALLBACK: "none"
       IMAGE_PROVIDERS: ${{ inputs.image_providers || 'cloudflare,kaggle,pollinations' }}
