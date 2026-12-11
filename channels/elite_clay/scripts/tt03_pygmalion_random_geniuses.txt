@@ -1,0 +1,34 @@
+FORMAT: short
+SUBJECT: The Pygmalion effect (Robert Rosenthal and Lenore Jacobson, Oak School, 1968) told as a story in a little clay town: teachers are told some ordinary students will soon bloom, and those children really do improve more; then the reveal that it was a real experiment and the names were picked at random, with the honest note that later research found the effect is real but usually smaller
+TITLE: THE RANDOM GENIUSES
+VOICE: calm
+TONE: hopeful
+CAST: claymation miniature town; a small 1960s elementary school with a red brick front and a bell; a kind clay teacher with grey hair in a bun, a blue dress and reading glasses; a shy clay boy with big ears, a striped shirt and untied shoelaces who sits at the back; a classroom of clay children at tiny wooden desks, a chalkboard with only drawings (no writing), a stack of papers; a clay researcher in a brown suit handing the teacher a sheet of paper
+CUE: random | PICKED AT RANDOM
+MUSIC: In this town | Touching Moments Two - Higher
+PUBLISH_AT: 2026-12-14T00:00:00Z
+YT_TITLE: Teachers Were Told These Kids Were Gifted. They Were Picked at Random
+THUMB_WORD: RANDOM?
+TAGS: pygmalion effect, rosenthal effect, expectations, self fulfilling prophecy, robert rosenthal, psychology experiment, education psychology, in this town, claymation, elite mind decoder
+DESCRIPTION: In the 1960s, psychologist Robert Rosenthal and school principal Lenore Jacobson told teachers at a California elementary school that a test had found some students about to "bloom". The names were picked at random. A year later, those children had gained more on IQ tests than their classmates, especially the youngest ones. Later studies found expectations do matter, though the effect is usually smaller than this first study suggested. What people expect from you can change you.
+SOURCE: Wikipedia, Pygmalion effect - https://en.wikipedia.org/wiki/Pygmalion_effect
+SOURCE: Rosenthal, R. & Jacobson, L. (1968). Pygmalion in the Classroom.
+ASK: 👇 Did someone ever believe in you before you believed in yourself? Tell us who.
+
+In this town, a teacher was told one quiet boy was secretly gifted. He was just an ordinary kid. And then something changed.
+
+It's the 1960s, at a small elementary school in California. Every child takes a new test. A few weeks later, the teachers are given a short list.
+
+A few names. These children, the teacher is told, are about to bloom. Watch them.
+
+One name surprises her. The shy boy at the back, with the big ears and the untied shoes.
+
+So she watches him. She waits a little longer when he answers. She smiles when he tries. She gives him harder books.
+
+This town is made up. But this experiment was real. Psychologist Robert Rosenthal and principal Lenore Jacobson ran it. And the names on that list were picked at random.
+
+A year later, the children on that list had gained more on IQ tests than their classmates. Especially the youngest ones.
+
+Later studies found the effect is real, but usually smaller. Still, the lesson stands.
+
+People often become what someone expects them to be. So be careful what you expect from the people around you. And from yourself.

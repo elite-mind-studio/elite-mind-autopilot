@@ -1,0 +1,36 @@
+FORMAT: short
+SUBJECT: The Asch conformity experiment (Solomon Asch, 1951) told as a story in a little clay town: a young man in a room where everyone gives the same obviously wrong answer, and whether he goes along; then the reveal that it was a real experiment, the results, and the one thing that breaks the spell
+TITLE: WOULD YOU GO ALONG?
+VOICE: calm
+TONE: tense
+CAST: claymation miniature town; the hero is a young clay man with messy brown hair, a mustard yellow sweater and round glasses; a small classroom-like room with wooden chairs in a row, seven other clay people in suits and dresses sitting beside him, a clay experimenter in a white lab coat holding up two white cards, one with a single black line and one with three black lines of different lengths (no numbers or letters on the cards); 1950s college campus with brick buildings and autumn trees
+CUE: three out of four | 3 OUT OF 4
+CUE: just one person | JUST ONE
+MUSIC: In this town | Investigations
+PUBLISH_AT: 2026-12-12T00:00:00Z
+YT_TITLE: Everyone in the Room Gave the Wrong Answer. Would You Go Along?
+THUMB_WORD: WRONG?
+TAGS: asch conformity experiment, solomon asch, conformity, peer pressure, social psychology, psychology experiment, in this town, claymation, elite mind decoder
+DESCRIPTION: In 1951, psychologist Solomon Asch asked students a question a child could answer: which of three lines matches this one? But everyone else in the room was secretly working with him, and gave the same wrong answer. About three out of four real participants went along with the group at least once. And the one thing that broke the spell: just one other person telling the truth.
+SOURCE: Wikipedia, Asch conformity experiments - https://en.wikipedia.org/wiki/Asch_conformity_experiments
+ASK: 👇 Be honest: would you have gone along with the group? Yes or no.
+
+In this town, everybody gives the same wrong answer. And you're about to give it too.
+
+It's 1951. You're a college student, and you signed up for a simple vision test. You sit down in a row with seven other students.
+
+A man in a white coat holds up two cards. One line on the left. Three lines on the right. Which one matches? It's easy. It's obviously line C.
+
+The first student says, "A."
+
+The second says, "A." The third. The fourth. Everyone says A.
+
+Now it's your turn. Your eyes say C. The whole room is looking at you.
+
+This town is made up. But this experiment was real. Psychologist Solomon Asch had secretly told everyone else in the room to give the wrong answer.
+
+About three out of four real students went along with the group at least once. Alone, almost nobody got it wrong.
+
+But here's the secret. When just one person in the room told the truth, most people found the courage to tell it too.
+
+So in your town, be that one person.

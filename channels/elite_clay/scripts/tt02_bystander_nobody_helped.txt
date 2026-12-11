@@ -1,0 +1,35 @@
+FORMAT: short
+SUBJECT: The bystander effect experiment (John Darley and Bibb Latane, 1968) told as a story in a little clay town: a student hears someone having a seizure over an intercom and believes others are listening too; then the reveal that it was a real experiment, the results, and the one trick that makes people help
+TITLE: WHO WILL HELP?
+VOICE: calm
+TONE: tense
+CAST: claymation miniature town; the hero is a young clay woman with curly red hair, a green cardigan and a backpack; a 1960s university building, a tiny private booth with a desk, headphones and a microphone on a stand, a hallway of identical closed booth doors; a busy clay town square with a crowd of clay people walking past a man who fell on the sidewalk; one clay man in a red jacket pointing at himself in surprise
+CUE: eighty-five percent | 85% HELPED
+CUE: thirty-one percent | 31% HELPED
+MUSIC: In this town | Investigations
+PUBLISH_AT: 2026-12-13T00:00:00Z
+YT_TITLE: Someone Needed Help. Everyone Heard. Almost Nobody Came
+THUMB_WORD: NOBODY CAME
+TAGS: bystander effect, darley and latane, diffusion of responsibility, social psychology, psychology experiment, how to get help in an emergency, in this town, claymation, elite mind decoder
+DESCRIPTION: In 1968, psychologists John Darley and Bibb Latane put students in separate booths talking over an intercom. Then one voice began having what sounded like a seizure. Students who thought they were the only one listening went for help 85% of the time before the seizure ended. Students who thought four others were listening: just 31%. The more people who see an emergency, the less each one feels it's their job. And the trick that fixes it.
+SOURCE: Wikipedia, Bystander effect - https://en.wikipedia.org/wiki/Bystander_effect
+SOURCE: Darley, J. M. & Latane, B. (1968). Bystander intervention in emergencies: diffusion of responsibility. Journal of Personality and Social Psychology, 8(4), 377-383.
+ASK: 👇 Have you ever seen a crowd do nothing? Tell us what happened.
+
+In this town, someone needs help. Everyone hears it. And almost nobody comes.
+
+It's 1968. You're a student, sitting alone in a tiny booth with headphones on. You're part of a group discussion over an intercom. You can't see the others. You can only hear them.
+
+Then one voice starts to struggle. He's stuttering. Choking. He says he's having a seizure. He's asking for help.
+
+And then, silence.
+
+You look at the door. Someone else will go, right? They heard it too.
+
+This town is made up. But this experiment was real. Psychologists John Darley and Bibb Latane ran it, and the voice was a recording.
+
+When students thought they were the only one listening, eighty-five percent went for help before the seizure ended. When they thought four other people heard it, only thirty-one percent did.
+
+That's the bystander effect. In a crowd, everyone waits for everyone else.
+
+So if you ever need help, don't shout at the crowd. Point at one person. "You, in the red jacket. Call for help." Now it's his job. And he will.
