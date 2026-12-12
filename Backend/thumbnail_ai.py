@@ -6,7 +6,8 @@ Two steps: a small text model acts as "art director" and designs one concept for
 clean background, sharp detail, bold readable text, high contrast, no clutter).
 
 The key comes from OPENAI_API_KEY or Backend/openai_key.txt (gitignored, never printed).
-Output is a 1280x720 JPEG, YouTube's thumbnail size.
+Drawn at 2560x1440 (exactly 16:9, so nothing is cropped off), then downsized to YouTube's 1280x720 with a
+light sharpen and full-color JPEG (no chroma blur on text edges): a crisp, detailed thumbnail.
 
     python Backend/thumbnail_ai.py "<video title>" <out.jpg> ["<topic / script summary>"]
 """
@@ -18,7 +19,7 @@ import sys
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageOps
+from PIL import Image, ImageFilter, ImageOps
 
 KEY_FILE = Path(__file__).resolve().parent / "openai_key.txt"
 API = "https://api.openai.com/v1"
@@ -26,12 +27,18 @@ API = "https://api.openai.com/v1"
 # The house style every thumbnail follows, whatever the concept
 STYLE_GUIDE = """Style rules (follow strictly):
 - 16:9 YouTube thumbnail, ultra sharp, highly detailed, professional digital art with cinematic lighting.
+- Beautiful and premium: a richly detailed, polished illustration (intricate textures in skin, fabric, fur,
+  feathers, metal and wood; glowing warm light, depth and atmosphere), like a movie poster or a top creator's
+  thumbnail, never flat, plain or cheap-looking.
+- Tack-sharp focus on the subject: crisp edges, fine texture detail, high micro-contrast, no motion blur,
+  no haze, no soft focus on the subject (only the background may be softly blurred).
 - ONE clear main subject, large in frame (taking 40-60% of the image), placed on the right or left third.
 - The text sits on the opposite side, in empty space, never covering the subject's face.
 - Clean, uncluttered background with depth (soft blur or simple dark gradient); no busy patterns, no extra objects.
 - Strong contrast: the subject is rim-lit and pops off the background; one accent color.
 - Text: the exact words given, huge bold condensed sans-serif in capitals, with a thick dark outline or
-  shadow, perfectly spelled, at most 2 lines, readable at phone size. No other text anywhere: no small
+  shadow, perfectly spelled, at most 2 lines, readable at phone size, kept fully inside the frame with a
+  clear margin (at least 6% of the width/height) from every edge, never touching or cut by the border. No other text anywhere: no small
   labels, captions, signs, notes or writing on objects, no logos, no watermarks.
 - Expressive human emotion when a person is shown (surprise, realization, concern), realistic hands and face."""
 
@@ -53,12 +60,20 @@ def design(title: str, context: str = "", look: str = "") -> dict:
             "response_format": {"type": "json_object"},
             "messages": [
                 {"role": "system", "content": (
-                    "You are a top YouTube thumbnail art director. Design ONE thumbnail concept that makes a viewer "
-                    "curious enough to click, without lying about the video. Think of the single strongest visual "
-                    "metaphor for this exact topic (not a generic image), and 2 or 3 punchy words that ADD curiosity "
-                    "instead of repeating the title. Reply as JSON: {\"words\": \"2-3 WORDS\", \"scene\": \"one detailed "
-                    "paragraph describing the subject, its emotion, the key object or metaphor, the composition and "
-                    "lighting\", \"accent\": \"one accent color\"}.")},
+                    "You are the art director behind the most-clicked thumbnails on YouTube (MrBeast, Veritasium, "
+                    "Ryan Trahan level). Design ONE scroll-stopping thumbnail that a phone viewer cannot ignore, "
+                    "without lying about the video. Rules: one bold, surprising visual twist that makes the brain "
+                    "ask 'wait, what?' (an impossible contrast, a dramatic before/after, an object at a shocking "
+                    "scale, a moment frozen at its peak), never a generic stock image; if a person is shown, an "
+                    "exaggerated, readable emotion (shock, disbelief, fear, triumph) with eyes looking at the key "
+                    "object; vivid saturated colors with one strong complementary accent; dramatic rim light and a "
+                    "darker background so the subject pops; still clean, with one subject and no clutter. Add 2 or "
+                    "3 punchy words that ADD curiosity instead of repeating the title, read as ONE short phrase "
+                    "(never a list, no commas), like 'EAT IT?', 'HE WAITED', 'BIG MISTAKE', 'NOBODY NOTICED'. "
+                    "Reply as JSON: "
+                    "{\"words\": \"2-3 WORDS\", \"scene\": \"one detailed paragraph: the subject, its exaggerated "
+                    "emotion, the visual twist, camera angle and composition, lighting and colors\", "
+                    "\"accent\": \"one accent color\"}.")},
                 {"role": "user", "content": f"Video title: {title}\nTopic: {context[:1500]}\nChannel look: {look or 'dark, premium, gold accents'}"},
             ],
         },
@@ -72,18 +87,27 @@ def design(title: str, context: str = "", look: str = "") -> dict:
 
 
 def generate(prompt: str, out_path: str, quality: str = "") -> str:
-    """Draw `prompt` as a 16:9 image and save it as a 1280x720 JPEG."""
+    """Draw `prompt` as a 16:9 image and save it as a sharp 1280x720 JPEG (YouTube's size, under 2 MB)."""
     response = requests.post(
         f"{API}/images/generations",
         headers={"Authorization": f"Bearer {_key()}"},
-        json={"model": os.getenv("OPENAI_IMAGE_MODEL", "gpt-image-2"), "prompt": prompt, "size": "1536x1024",
+        # 2560x1440 is exactly 16:9 (sides must be multiples of 16), so the text is never cropped off;
+        # downsizing 2x gives crisper edges than drawing at 1280x720
+        json={"model": os.getenv("OPENAI_IMAGE_MODEL", "gpt-image-2"), "prompt": prompt,
+              "size": os.getenv("OPENAI_IMAGE_SIZE", "2560x1440"),
               "quality": quality or os.getenv("OPENAI_IMAGE_QUALITY", "high"), "n": 1},
-        timeout=300,
+        timeout=400,
     )
     if not response.ok:
         raise RuntimeError(f"OpenAI image error {response.status_code}: {response.text[:300]}")
     image = Image.open(io.BytesIO(base64.b64decode(response.json()["data"][0]["b64_json"]))).convert("RGB")
-    ImageOps.fit(image, (1280, 720), Image.LANCZOS).save(out_path, "JPEG", quality=92)
+    image = ImageOps.fit(image, (1280, 720), Image.LANCZOS)
+    # Light sharpen after the downsize; full-color JPEG (subsampling 0) keeps colored text edges crisp
+    image = image.filter(ImageFilter.UnsharpMask(radius=1.1, percent=70, threshold=2))
+    for jpeg_quality in (95, 90, 85):
+        image.save(out_path, "JPEG", quality=jpeg_quality, subsampling=0, optimize=True)
+        if os.path.getsize(out_path) < 2_000_000:  # YouTube's thumbnail limit
+            break
     return out_path
 
 
