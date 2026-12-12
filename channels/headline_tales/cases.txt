@@ -2,6 +2,9 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
+JetBlue Flight 292: a landing gear failure forced a tense emergency landing while everyone watched the nose gear problems unfold live || wiki: JetBlue Flight 292
+Caproni Ca.309: a wartime aircraft became a long-running aviation mystery after being found far from where it was last seen || wiki: Caproni Ca.309
+Korean Air Cargo Flight 8509: a cargo plane crash exposed a chain of mistakes, suspicion, and the secrets investigators uncovered afterward || wiki: Korean Air Cargo Flight 8509
 The Baker Street robbery: a tunnel, a walkie-talkie and a ham radio operator who overheard it || wiki: Baker Street robbery
 The Securitas depot robbery: the biggest cash robbery in British history || wiki: Securitas depot robbery
 The Dunbar Armored robbery: the insider who planned a perfect cash heist in Los Angeles || wiki: Dunbar Armored robbery

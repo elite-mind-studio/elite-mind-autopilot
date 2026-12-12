@@ -301,8 +301,108 @@ def apply_ideas(insights, sources=()):
     return added
 
 
+HEADLINE_QUERIES = [
+    "plane emergency landing story", "aviation mystery", "biggest heist in history", "con artist true story",
+    "unsolved mystery", "prison escape true story", "true crime documentary short", "ghost ship mystery",
+    "famous hoax history", "art heist story",
+]
+
+
+def headline_research() -> None:
+    """
+    Headline Tales: proven videos (1M+ views) about real plane emergencies, heists, cons, escapes and
+    mysteries become NEW real cases in channels/headline_tales/cases.txt (each checked against an existing
+    Wikipedia article; the case Short is then written and fact-checked from Wikipedia, never from the video).
+    Also refreshes Headline's trending hashtags.
+    """
+    import requests
+    from youtube import get_authenticated_service
+
+    os.environ["YOUTUBE_TOKEN_FILE"] = "youtube-oauth2-headline_tales.json"
+    raw_file = OUT_DIR / "raw_headline.json"
+    OUT_DIR.mkdir(exist_ok=True)
+    if "--reuse" in sys.argv and raw_file.exists():
+        rows = json.loads(raw_file.read_text(encoding="utf-8"))
+    else:
+        rows = collect(get_authenticated_service(), HEADLINE_QUERIES)
+        raw_file.write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
+    from hashtags import save as save_hashtags
+
+    save_hashtags(rows, "headline")
+
+    cases_file = PROJECT_ROOT / "channels" / "headline_tales" / "cases.txt"
+    used_file = cases_file.with_name("cases_used.txt")
+    known = [l for f in (cases_file, used_file) if f.exists()
+             for l in f.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+    # Every story already posted or written (auto and hand-written scripts), so nothing is told twice
+    scripts = PROJECT_ROOT / "channels" / "headline_tales" / "scripts"
+    told = " ".join(f.read_text(encoding="utf-8", errors="ignore")[:600] for f in scripts.rglob("*.txt")).lower()
+    proven = "\n".join(
+        f'- "{r["title"]}" | {r["views"]:,} views | {r["seconds"]}s'
+        for r in sorted(rows, key=lambda r: r["views"], reverse=True) if r["views"] >= PROVEN_VIEWS
+    )[:6000] or "(none)"
+    reply = _chat(f"""
+You pick stories for "Headline Tales", a faceless channel of 60-90 second true-story Shorts for a US audience.
+Its winners: plane emergencies ("This Jet Fell 5 Miles in One Minute", 2,021 views), famous cons ("The Real
+Catch Me If You Can Conman Was Lying About Almost Everything"), heists, escapes and real mysteries.
+
+Videos on these subjects with {PROVEN_VIEWS:,}+ views:
+{proven}
+
+Cases we already have (never repeat): {"; ".join(c.split("||")[0].strip() for c in known)[:4000]}
+
+Suggest 8 REAL, well-documented cases the proven videos show people love (same kind of story, a different or
+equally famous case is fine), each with its exact English Wikipedia article title. No graphic violence, no mass
+deaths, no harm to children. Return ONLY JSON: {{"cases": [{{"from": "<proven title it matches>",
+"subject": "<starts with the case's name, then what happened and the hook>", "wiki": "<exact Wikipedia article title>"}}]}}
+""")
+    try:
+        ideas = json.loads(re.search(r"\{.*\}", reply, re.DOTALL).group(0)).get("cases", [])
+    except (AttributeError, json.JSONDecodeError):
+        ideas = []
+    from news import too_similar
+
+    added = []
+    for idea in ideas:
+        subject, wiki = str(idea.get("subject", "")).strip(), str(idea.get("wiki", "")).strip()
+        if not subject or not wiki or too_similar(subject, known + added):
+            continue
+        # Already told (its name appears in our scripts or case lists), or a mass-casualty story: skip
+        name = wiki.split("(")[0].strip().lower()
+        if name in told or name in " ".join(known + added).lower():
+            print(f"[-] Already told: {wiki}")
+            continue
+        if re.search(r"disaster|massacre|bombing|shooting|murders?|genocide|attack", wiki, re.I):
+            print(f"[-] Mass-casualty or violent story, skipped: {wiki}")
+            continue
+        # The article must really exist: every case Short is written and checked from it
+        page = requests.get("https://en.wikipedia.org/w/api.php", timeout=20,
+                            headers={"User-Agent": "HeadlineTales-research/1.0"},
+                            params={"action": "query", "titles": wiki, "format": "json", "redirects": 1}).json()
+        if any(int(pid) < 0 for pid in page.get("query", {}).get("pages", {"-1": {}})):
+            print(f"[-] No Wikipedia article '{wiki}', skipped")
+            continue
+        added.append(f"{subject} || wiki: {wiki}")
+    if added and "--apply" in sys.argv:
+        lines = cases_file.read_text(encoding="utf-8").splitlines() if cases_file.exists() else []
+        head = [l for l in lines if l.startswith("#")]
+        rest = [l for l in lines if l.strip() and not l.startswith("#")]
+        cases_file.write_text("\n".join(head + added + rest) + "\n", encoding="utf-8")
+    report = [f"# Headline research - {datetime.now(timezone.utc).isoformat(timespec='minutes')}", "",
+              f"## Proven ({PROVEN_VIEWS:,}+ views)"]
+    report += [f"- {r['views']:,} views | {r['seconds']}s | [{r['title']}](https://youtu.be/{r['id']})"
+               for r in sorted(rows, key=lambda r: r["views"], reverse=True) if r["views"] >= PROVEN_VIEWS][:30]
+    report += ["", "## New cases"] + [f"- {a}" for a in added]
+    (OUT_DIR / "report_headline.md").write_text("\n".join(report) + "\n", encoding="utf-8")
+    print(f"Headline: analysed {len(rows)} videos, {len(added)} new cases" + (" queued" if "--apply" in sys.argv else ""))
+
+
 def main():
     from youtube import get_authenticated_service
+
+    if "--headline" in sys.argv:
+        headline_research()
+        return
 
     queries = [q.strip() for q in os.getenv("RESEARCH_QUERIES", "").split(",") if q.strip()] or DEFAULT_QUERIES
     raw_file = OUT_DIR / "raw.json"

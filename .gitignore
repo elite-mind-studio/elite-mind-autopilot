@@ -30,6 +30,7 @@ image_library/
 dashboard/.vercel
 .vercel
 research/raw.json
+research/raw_headline.json
 research/report.json
 .last_posted.json
 dramas/

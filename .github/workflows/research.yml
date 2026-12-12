@@ -36,9 +36,11 @@ jobs:
         env:
           CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
           OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          HEADLINE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_HEADLINE_JSON }}
         run: |
           printf '%s' "$CLIENT_SECRET_JSON" > Backend/client_secret.json
           printf '%s' "$OAUTH_JSON" > Backend/youtube-oauth2.json
+          printf '%s' "$HEADLINE_OAUTH_JSON" > Backend/youtube-oauth2-headline_tales.json
 
       - name: Learn from our own videos' analytics
         run: uv run python Backend/learning.py
@@ -47,11 +49,15 @@ jobs:
       - name: Research and update topic queues
         run: uv run python Backend/research.py --apply
 
+      - name: Headline Tales research (new proven cases, trending hashtags)
+        run: uv run python Backend/research.py --headline --apply
+        continue-on-error: true   # Elite's research is saved even if this part fails
+
       - name: Commit report and topics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/report.md research/hashtags.json research/lessons.json research/learning.md topics.txt topics_long.txt topics_series.txt
+          for f in research/report.md research/hashtags.json research/hashtags_headline.json research/report_headline.md channels/headline_tales/cases.txt research/lessons.json research/learning.md topics.txt topics_long.txt topics_series.txt; do [ -e "$f" ] && git add "$f"; done
           git commit -m "research: daily viral report, remakes and hashtags" || exit 0
           git pull --rebase --autostash  # other files the run touched must not block the commit
           git push

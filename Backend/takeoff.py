@@ -18,7 +18,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from utils import PROJECT_ROOT  # noqa: E402
 
-STATE = PROJECT_ROOT / "research" / "views.json"
+# --headline checks Headline Tales instead of Elite (its own login and snapshots; alerts only, since its
+# Shorts are hand-written or come from the famous-case list rather than a topic queue)
+HEADLINE = "--headline" in sys.argv
+NAME = "Headline Tales" if HEADLINE else "Elite"
+STATE = PROJECT_ROOT / "research" / ("views_headline.json" if HEADLINE else "views.json")
 TOPICS = PROJECT_ROOT / "topics.txt"
 # Taking off = at least this many views per hour AND several times the channel's usual pace
 MIN_VPH = float(os.getenv("TAKEOFF_MIN_VPH", "10"))
@@ -38,6 +42,8 @@ def main() -> None:
     from youtube import get_authenticated_service
 
     dry = "--dry-run" in sys.argv
+    if HEADLINE:
+        os.environ["YOUTUBE_TOKEN_FILE"] = "youtube-oauth2-headline_tales.json"
     now = datetime.now(timezone.utc)
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"videos": {}, "alerted": []}
     rates = {}
@@ -69,9 +75,12 @@ def main() -> None:
             continue
         from notify import notify
 
-        notify("🚀 Elite video taking off",
-               f"{title}\n{vph:.0f} views/hour ({views:,} total). A follow-up is now first in the queue.",
+        notify(f"🚀 {NAME} video taking off",
+               f"{title}\n{vph:.0f} views/hour ({views:,} total)."
+               + ("" if HEADLINE else " A follow-up is now first in the queue."),
                f"https://youtu.be/{vid}")
+        if HEADLINE:
+            continue
         # The next Short goes deeper on the same idea while it's hot
         clean = title.replace("#shorts", "").strip()
         follow = (f"A follow-up to our Short '{clean}', which is taking off: go deeper on the same idea with "

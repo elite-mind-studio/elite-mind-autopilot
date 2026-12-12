@@ -30,6 +30,13 @@
   td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   td a { color: var(--text); text-decoration: none; } td a:hover { color: var(--accent); }
   .thumb { width: 64px; height: 36px; object-fit: cover; border-radius: 4px; display: block; }
+  .seg { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; align-items: center; }
+  .seg button { background: var(--panel); color: var(--muted); border: 1px solid var(--line); border-radius: 999px;
+    padding: 8px 14px; font: inherit; font-size: 13px; cursor: pointer; min-height: 36px; }
+  .seg button.on { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 600; }
+  .seg input { flex: 1 1 160px; min-width: 0; background: var(--panel); color: var(--text); border: 1px solid var(--line);
+    border-radius: 999px; padding: 8px 14px; font: inherit; font-size: 13px; min-height: 36px; }
+  .when { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
   .tag { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: var(--line); color: var(--muted); }
   .tag.short { background: #3a3200; color: var(--accent); }
   .tag.long { background: #12304a; color: #6cc3ff; }
@@ -75,7 +82,19 @@
   <h2>Views per video</h2>
   <div class="card chart"><canvas id="growth"></canvas></div>
 
-  <h2>Videos <span class="muted">(click a column to sort)</span></h2>
+  <h2>Videos <span class="muted" id="vcount"></span></h2>
+  <div class="seg" id="vsort">
+    <button data-k="published" class="on">Latest</button>
+    <button data-k="views">Most views</button>
+    <button data-k="watchHours">Most watched</button>
+    <button data-k="likes">Most liked</button>
+  </div>
+  <div class="seg" id="vfilter">
+    <button data-f="all" class="on">All</button>
+    <button data-f="short">Shorts</button>
+    <button data-f="long">Long</button>
+    <input id="vsearch" type="search" placeholder="Search titles" aria-label="Search video titles">
+  </div>
   <div class="card scroll">
     <table id="videos">
       <thead><tr>
@@ -218,12 +237,20 @@ async function load() {
 
   // Videos table (sortable)
   const rows = data.videos.map(v => ({...v, rate: v.views ? +(100 * v.likes / v.views).toFixed(1) : 0}));
-  let sortKey = "views", sortDir = -1;
+  // Newest first by default; buttons for phones (the Posted column is hidden on small screens)
+  // The choice survives the 5-minute auto-refresh and channel switches
+  const vs = window.videoView = window.videoView || { sortKey: "published", sortDir: -1, typeFilter: "all", query: "" };
   const render = () => {
+    const { sortKey, sortDir, typeFilter, query } = vs;
     rows.sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : -1) * sortDir);
-    document.querySelector("#videos tbody").innerHTML = rows.map(v => `<tr>
+    const shown = rows.filter(v => (typeFilter === "all" || v.type === typeFilter)
+      && (!query || v.title.toLowerCase().includes(query)));
+    document.getElementById("vcount").textContent = `(${shown.length} of ${rows.length})`;
+    document.querySelectorAll("#vsort button").forEach(b => b.classList.toggle("on", b.dataset.k === sortKey));
+    document.querySelectorAll("#vfilter button").forEach(b => b.classList.toggle("on", b.dataset.f === typeFilter));
+    document.querySelector("#videos tbody").innerHTML = shown.map(v => `<tr>
       <td><a href="https://youtu.be/${v.id}" target="_blank"><img class="thumb" src="${v.thumbnail}" alt=""></a></td>
-      <td><a href="https://youtu.be/${v.id}" target="_blank">${esc(v.title)}</a></td>
+      <td><a href="https://youtu.be/${v.id}" target="_blank">${esc(v.title)}</a><span class="when">${ago(v.published)}</span></td>
       <td><span class="tag ${v.type}">${v.type}</span></td>
       <td class="num">${fmt(v.views)}</td><td class="num">${fmt(v.watchHours)}</td>
       <td class="num hide-sm">${v.avgPct}%</td><td class="num">${fmt(v.likes)}</td>
@@ -231,8 +258,13 @@ async function load() {
       <td class="hide-sm muted">${ago(v.published)}</td></tr>`).join("");
   };
   document.querySelectorAll("#videos th[data-k]").forEach(th => th.onclick = () => {
-    sortDir = sortKey === th.dataset.k ? -sortDir : -1; sortKey = th.dataset.k; render();
+    vs.sortDir = vs.sortKey === th.dataset.k ? -vs.sortDir : -1; vs.sortKey = th.dataset.k; render();
   });
+  document.querySelectorAll("#vsort button").forEach(b => b.onclick = () => {
+    vs.sortKey = b.dataset.k; vs.sortDir = -1; render();
+  });
+  document.querySelectorAll("#vfilter button").forEach(b => b.onclick = () => { vs.typeFilter = b.dataset.f; render(); });
+  document.getElementById("vsearch").oninput = e => { vs.query = e.target.value.trim().toLowerCase(); render(); };
   render();
 
   // Shorts that still need a "Related video" (ticks are remembered in this browser)
@@ -263,7 +295,7 @@ async function load() {
   // Coming next
   const list = (title, items) => items.length ? `<div><b>${title}</b><ol>${items.map(t => `<li>${esc(t)}</li>`).join("")}</ol></div>` : "";
   document.getElementById("next").innerHTML =
-    list("Explainers (morning + midday Shorts)", data.next.explainers || []) + list("Series (evening Short)", data.next.series || []) + list("Long videos (Fridays)", data.next.long || [])
+    list("Explainers (morning + midday Shorts)", data.next.explainers || []) + list("Series (evening Short)", data.next.series || []) + list("Long videos (Mon, Wed, Sat)", data.next.long || [])
     || `<div class="muted">Each documentary is picked from the day's news and fact-checked before it is made.</div>`;
 
   // Community post schedule (WAT = UTC+1): shortly before the Short it promotes goes live

@@ -32,20 +32,23 @@ jobs:
         env:
           CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
           OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          HEADLINE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_HEADLINE_JSON }}
         run: |
           printf '%s' "$CLIENT_SECRET_JSON" > Backend/client_secret.json
           printf '%s' "$OAUTH_JSON" > Backend/youtube-oauth2.json
+          printf '%s' "$HEADLINE_OAUTH_JSON" > Backend/youtube-oauth2-headline_tales.json
 
       - name: Check views per hour, alert and queue follow-ups
         run: |
           git pull --rebase --autostash   # newest topic queue, so a follow-up goes on top of it
           uv run python Backend/takeoff.py
+          uv run python Backend/takeoff.py --headline || true
 
       - name: Save snapshots and topics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/views.json topics.txt
+          for f in research/views.json research/views_headline.json topics.txt; do [ -e "$f" ] && git add "$f"; done
           git commit -m "takeoff: views-per-hour check" || exit 0
           git pull --rebase --autostash
           git push
