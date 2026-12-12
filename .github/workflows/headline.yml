@@ -140,6 +140,11 @@ jobs:
           if [ -n "${{ inputs.long }}" ]; then
             uv run python Backend/channel.py ${{ inputs.profile || 'headline_tales' }} publish "${{ inputs.long }}" "${{ inputs.short }}" ${{ inputs.dry_run && '--dry-run' || '' }}
           else
+            # Headline Tales paused (owner, Dec 12 2026: every Short got 0 views, the channel looks throttled).
+            # Hand-made Elite renders above still run. Unpause: set the repo variable HEADLINE_PAUSED=false
+            if [ "${{ vars.HEADLINE_PAUSED }}" = "true" ]; then
+              echo "Headline Tales is paused (repo variable HEADLINE_PAUSED=true)."; exit 0
+            fi
             mode=auto
             if [ "${{ github.event.schedule }}" = "41 15 * * *" ] || [ "${{ github.event.schedule }}" = "23 23 * * *" ] || [ "${{ inputs.mode }}" = "short" ]; then
               mode=auto-short
