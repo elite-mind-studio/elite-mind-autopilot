@@ -35,6 +35,8 @@ DEFAULT_QUERIES = [
 ]
 # "Proven" = at least this many views; these topics already showed they can reach millions
 PROVEN_VIEWS = int(os.getenv("RESEARCH_PROVEN_VIEWS", "1000000"))
+# Long explainers (4+ minutes) reach fewer views, so a lower bar counts as proven for them
+PROVEN_LONG_VIEWS = int(os.getenv("RESEARCH_PROVEN_LONG_VIEWS", "300000"))
 
 
 def _seconds(duration: str) -> int:
@@ -165,6 +167,11 @@ def ai_insights(top, patterns):
         f'- "{r["title"]}" | {r["views"]:,} views | {r["seconds"]}s'
         for r in sorted(top, key=lambda r: r["views"], reverse=True) if r["views"] >= PROVEN_VIEWS
     )[:6000] or "(none this week)"
+    proven_long = "\n".join(
+        f'- "{r["title"]}" | {r["views"]:,} views | {r["seconds"] // 60} min'
+        for r in sorted(top, key=lambda r: r["views"], reverse=True)
+        if r["views"] >= PROVEN_LONG_VIEWS and r["seconds"] >= 240
+    )[:4000] or "(none this week)"
     prompt = f"""
 You are a YouTube growth analyst for "Elite Mind Decoder", a faceless psychology channel for a mostly
 US adult audience. What wins on OUR channel: 1-1.5 minute Shorts on social power psychology (earning
@@ -173,6 +180,9 @@ each grounded in a real study, book or famous person. Money topics and made-up s
 
 PROVEN topics: videos in our niche with {PROVEN_VIEWS:,}+ views (the topic itself is proven to travel):
 {proven}
+
+PROVEN LONG explainers (4+ minutes, {PROVEN_LONG_VIEWS:,}+ views):
+{proven_long}
 
 Recent videos that outperformed their channel size the most:
 {listing}
@@ -191,7 +201,7 @@ Return ONLY JSON with these keys:
 "hooks": 5 opening lines in that style, in our own words,
 "shorts": 8 objects {{"from": "<the exact PROVEN title it is our version of>", "topic": "<what our Short covers, naming the real study, book or person behind it>", "title": "<our own curiosity title>"}}. Every one must take on a PROVEN topic (same subject and promise, e.g. reading liars, body language confidence, resisting manipulation, earning respect, learned helplessness), stay in our lane, and never be generic self-help (no gratitude, productivity or morning-routine hacks). Titles: specific and curious like our winners ("7 Silent Signals That Make People Respect You Before You Speak", "Socrates Said This Right Before They Sentenced Him to Death"), never "#1 Way" or "Will Change Your Life",
 "clay": 3 real psychology experiments that would make a great "In this town..." claymation story (name, year, researcher, the result),
-"long": 3 deep-dive long video topics, each "<what it covers, naming the real studies or people> || Title: <our own title>" (no POV).
+"long": 3 objects {{"from": "<the exact PROVEN LONG title it is our version of>", "topic": "<an 8-12 minute explainer: the chapters it covers, each built on a named real study, book or person>", "title": "<our own curiosity title>"}}, same subject and promise as the proven long video, deeper and better sourced, in our lane (no POV, no generic self-help).
 """
     for attempt in range(5):
         reply = _chat(
@@ -261,17 +271,18 @@ def apply_ideas(insights, sources=()):
         title = line.split("|| Title:")[-1]
         return "|| Title:" in line and not _too_close(title, sources) and not _too_close(title, own_titles)
 
-    shorts = []
-    for idea in insights.get("shorts", []):
+    def _line(idea):
+        # {"from", "topic", "title"} -> queue line; None if our title is too close to the original's
         if isinstance(idea, dict):
             if _too_close(idea.get("title", ""), [idea.get("from", "")]):
-                continue
-            idea = f"{idea.get('topic', '').strip()} || Title: {idea.get('title', '').strip()}"
-        if ours(idea):
-            shorts.append(idea)
+                return None
+            return f"{idea.get('topic', '').strip()} || Title: {idea.get('title', '').strip()}"
+        return idea
+
+    shorts = [t for t in (_line(x) for x in insights.get("shorts", [])) if t and ours(t)]
     added = {
         "shorts": interleave("topics.txt", shorts[:6]),
-        "long": prepend("topics_long.txt", [t for t in insights.get("long", []) if ours(t)][:1]),
+        "long": interleave("topics_long.txt", [t for t in (_line(x) for x in insights.get("long", [])) if t and ours(t)][:2], every=1),
     }
     series_file = PROJECT_ROOT / "topics_series.txt"
     existing_series = [l for l in series_file.read_text(encoding="utf-8").splitlines() if l.strip()] if series_file.exists() else []
