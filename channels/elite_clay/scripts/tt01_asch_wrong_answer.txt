@@ -7,7 +7,7 @@ CAST: claymation miniature town; the hero is a young clay man with messy brown h
 CUE: three out of four | 3 OUT OF 4
 CUE: just one person | JUST ONE
 MUSIC: In this town | Investigations
-PUBLISH_AT: 2026-12-12T00:00:00Z
+PUBLISH_AT: 2026-12-13T00:00:00Z
 YT_TITLE: Everyone in the Room Gave the Wrong Answer. Would You Go Along?
 THUMB_WORD: WRONG?
 TAGS: asch conformity experiment, solomon asch, conformity, peer pressure, social psychology, psychology experiment, in this town, claymation, elite mind decoder

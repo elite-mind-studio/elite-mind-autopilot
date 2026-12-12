@@ -15,7 +15,7 @@ GRAPHIC: 8 | {"type": "title", "kicker": "CHAPTER 3", "title": "The Hen That<br>
 GRAPHIC: 11 | {"type": "title", "kicker": "CHAPTER 4", "title": "The<br>Fox"}
 GRAPHIC: 14 | {"type": "title", "kicker": "CHAPTER 5", "title": "The<br>Farm"}
 GRAPHIC: 18 | {"type": "title", "kicker": "THE LESSONS", "title": "What the Hen<br>Teaches"}
-PUBLISH_AT: 2026-12-11T15:30:00Z
+PUBLISH_AT: 2026-12-12T23:00:00Z
 TAGS: money story, why the rich get richer, financial lessons, compound interest explained, debt trap, emergency fund, assets vs income, psychology of money, personal finance story, elite mind decoder
 DESCRIPTION: Three neighbors. One hen each. Five years later, one is in debt, one is back where she started, and one owns a farm. An original story about the money lessons nobody teaches: why debt grows against you, why a salary is not the same as wealth, why you need a "fox fund", and how a little money left to grow becomes a lot. It's not about good or bad people, it's about the choices that compound. Educational content, not financial advice. Are you Tom, Grace or Samuel right now?
 

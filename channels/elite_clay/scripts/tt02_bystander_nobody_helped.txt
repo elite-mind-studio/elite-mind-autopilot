@@ -7,7 +7,7 @@ CAST: claymation miniature town; the hero is a young clay woman with curly red h
 CUE: eighty-five percent | 85% HELPED
 CUE: thirty-one percent | 31% HELPED
 MUSIC: In this town | Investigations
-PUBLISH_AT: 2026-12-13T00:00:00Z
+PUBLISH_AT: 2026-12-14T00:00:00Z
 YT_TITLE: Someone Needed Help. Everyone Heard. Almost Nobody Came
 THUMB_WORD: NOBODY CAME
 TAGS: bystander effect, darley and latane, diffusion of responsibility, social psychology, psychology experiment, how to get help in an emergency, in this town, claymation, elite mind decoder

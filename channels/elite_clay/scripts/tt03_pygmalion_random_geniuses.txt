@@ -6,7 +6,7 @@ TONE: hopeful
 CAST: claymation miniature town; a small 1960s elementary school with a red brick front and a bell; a kind clay teacher with grey hair in a bun, a blue dress and reading glasses; a shy clay boy with big ears, a striped shirt and untied shoelaces who sits at the back; a classroom of clay children at tiny wooden desks, a chalkboard with only drawings (no writing), a stack of papers; a clay researcher in a brown suit handing the teacher a sheet of paper
 CUE: random | PICKED AT RANDOM
 MUSIC: In this town | Touching Moments Two - Higher
-PUBLISH_AT: 2026-12-14T00:00:00Z
+PUBLISH_AT: 2026-12-15T00:00:00Z
 YT_TITLE: Teachers Were Told These Kids Were Gifted. They Were Picked at Random
 THUMB_WORD: RANDOM?
 TAGS: pygmalion effect, rosenthal effect, expectations, self fulfilling prophecy, robert rosenthal, psychology experiment, education psychology, in this town, claymation, elite mind decoder
