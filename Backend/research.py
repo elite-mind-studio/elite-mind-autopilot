@@ -27,11 +27,14 @@ from utils import ENV_FILE, PROJECT_ROOT  # noqa: E402
 load_dotenv(ENV_FILE)
 
 OUT_DIR = PROJECT_ROOT / "research"
+# Elite Mind's winning lane (Dec 2026): social power psychology, not money
 DEFAULT_QUERIES = [
-    "money psychology", "psychology tricks", "dark psychology", "body language tricks",
-    "rich vs poor mindset", "money habits keeping you broke", "pricing tricks stores use",
-    "how the rich think", "POV you are a billionaire", "discipline animated short film",
+    "psychology tricks respect", "body language psychology", "eye contact psychology",
+    "signs someone is manipulating you", "dark psychology tricks", "how to be more confident psychology",
+    "stoicism marcus aurelius", "socrates lesson", "psychology experiment explained", "social psychology facts",
 ]
+# "Proven" = at least this many views; these topics already showed they can reach millions
+PROVEN_VIEWS = int(os.getenv("RESEARCH_PROVEN_VIEWS", "1000000"))
 
 
 def _seconds(duration: str) -> int:
@@ -42,7 +45,7 @@ def _seconds(duration: str) -> int:
     return hours * 3600 + minutes * 60 + secs
 
 
-def collect(youtube, queries, days=90, per_query=25):
+def collect(youtube, queries, days=365, per_query=25):
     published_after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     ids = {}
     for query in queries:
@@ -118,8 +121,28 @@ def title_patterns(rows):
     }
 
 
+def _chat(prompt: str) -> str:
+    """OpenAI (sharper ideas, pennies a week) when a key is set, else the free hosted models."""
+    try:
+        import requests
+        from thumbnail_ai import API, _key
+
+        response = requests.post(
+            f"{API}/chat/completions", headers={"Authorization": f"Bearer {_key()}"},
+            json={"model": os.getenv("OPENAI_TEXT_MODEL", "gpt-5.4-mini"), "response_format": {"type": "json_object"},
+                  "messages": [{"role": "user", "content": prompt}]},
+            timeout=180,
+        )
+        response.raise_for_status()
+        return response.json()["choices"][0]["message"]["content"]
+    except Exception as err:
+        print(f"[-] OpenAI research failed ({str(err)[:120]}), using the free models", flush=True)
+        from gpt import hosted_chat
+
+        return hosted_chat(prompt)
+
+
 def ai_insights(top, patterns):
-    from gpt import hosted_chat
 
     listing = "\n".join(
         f'- "{r["title"]}" | {r["views"]:,} views | {r["outlier"]}x channel size | {r["seconds"]}s | like rate {r["like_rate"]}%'
@@ -138,28 +161,40 @@ def ai_insights(top, patterns):
             + " Make more like: " + "; ".join(lessons.get("more_like", []))
             + ". Avoid the style of: " + "; ".join(lessons.get("less_like", []))
         )
+    proven = "\n".join(
+        f'- "{r["title"]}" | {r["views"]:,} views | {r["seconds"]}s'
+        for r in sorted(top, key=lambda r: r["views"], reverse=True) if r["views"] >= PROVEN_VIEWS
+    )[:6000] or "(none this week)"
     prompt = f"""
-You are a YouTube growth analyst for "Elite Mind Decoder", a faceless channel with a cartoon
-character called Black. Formats: 60-90 second numbered explainer Shorts, 5-part Shorts series,
-and long "POV: You're..." stories. Topics: money psychology, mind tricks, wealth, discipline.
-No financial advice.
+You are a YouTube growth analyst for "Elite Mind Decoder", a faceless psychology channel for a mostly
+US adult audience. What wins on OUR channel: 1-1.5 minute Shorts on social power psychology (earning
+respect, eye contact and body language, spotting manipulation, staying calm, Socrates and the Stoics),
+each grounded in a real study, book or famous person. Money topics and made-up stories flop.
 
-Here are recent videos in our niches that outperformed their channel size the most:
+PROVEN topics: videos in our niche with {PROVEN_VIEWS:,}+ views (the topic itself is proven to travel):
+{proven}
+
+Recent videos that outperformed their channel size the most:
 {listing}
 
 Title stats: {json.dumps(patterns)}
 {own}
 
+Make OUR OWN videos on proven topics. Take the topic and the promise to the viewer, NEVER their words:
+write a brand-new title, and build each idea on a real, checkable source (a named study, book, or person).
+Never copy or lightly reword another video's title, script or hook. Skip anything you cannot ground in a
+real source. No financial advice.
+
 Return ONLY JSON with these keys:
-"patterns": 6 short bullet strings on what the winners have in common (topic, angle, emotion, title formula),
+"patterns": 6 short bullet strings on what the proven winners have in common (topic, angle, emotion, title formula),
 "title_formulas": 5 reusable title templates,
-"hooks": 5 opening lines in their style, adapted to our niche,
-"shorts": 10 new explainer Short topics in our numbered style (3-5 items, e.g. "4 dark psychology tricks ..."),
-"series": one 5-part series as 5 strings "Series title (Part N/5): episode | Next: next episode" (last has no Next),
-"long": 5 new long video topics starting with "POV: You're" or "POV: You".
+"hooks": 5 opening lines in that style, in our own words,
+"shorts": 8 objects {{"from": "<the exact PROVEN title it is our version of>", "topic": "<what our Short covers, naming the real study, book or person behind it>", "title": "<our own curiosity title>"}}. Every one must take on a PROVEN topic (same subject and promise, e.g. reading liars, body language confidence, resisting manipulation, earning respect, learned helplessness), stay in our lane, and never be generic self-help (no gratitude, productivity or morning-routine hacks). Titles: specific and curious like our winners ("7 Silent Signals That Make People Respect You Before You Speak", "Socrates Said This Right Before They Sentenced Him to Death"), never "#1 Way" or "Will Change Your Life",
+"clay": 3 real psychology experiments that would make a great "In this town..." claymation story (name, year, researcher, the result),
+"long": 3 deep-dive long video topics, each "<what it covers, naming the real studies or people> || Title: <our own title>" (no POV).
 """
     for attempt in range(5):
-        reply = hosted_chat(
+        reply = _chat(
             prompt if attempt == 0
             else prompt + "\nReturn strictly valid JSON: double quotes, commas between items, no trailing commas, no comments."
         )
@@ -176,7 +211,16 @@ Return ONLY JSON with these keys:
     return {}
 
 
-def apply_ideas(insights):
+def _too_close(title: str, sources) -> bool:
+    """True if our title reuses most of the words of one of the researched titles (never copy titles)."""
+    def words(text):
+        return {w for w in re.findall(r"[a-z']+", text.lower()) if len(w) > 3}
+
+    mine = words(title)
+    return bool(mine) and any(len(mine & words(s)) / len(mine) >= 0.6 for s in sources)
+
+
+def apply_ideas(insights, sources=()):
     def prepend(path, lines):
         file = PROJECT_ROOT / path
         existing = [l for l in file.read_text(encoding="utf-8").splitlines() if l.strip()] if file.exists() else []
@@ -188,11 +232,46 @@ def apply_ideas(insights):
         file.write_text("\n".join(existing[:keep] + new + existing[keep:]) + "\n", encoding="utf-8")
         return len(new)
 
-    # Shorts must fit 45-60 s, so keep ideas with at most 5 items
-    shorts = [t for t in insights.get("shorts", []) if not re.match(r"^([6-9]|\d{2,})\b", t)]
+    def interleave(path, lines, every=2):
+        # Research ideas go in among the hand-picked topics (one after every `every` queued topics),
+        # so proven ideas reach the channel within days instead of waiting behind the whole queue
+        file = PROJECT_ROOT / path
+        existing = [l for l in file.read_text(encoding="utf-8").splitlines() if l.strip()] if file.exists() else []
+        used_file = file.with_name(f"{file.stem}_used.txt")
+        used = used_file.read_text(encoding="utf-8").lower() if used_file.exists() else ""
+        new = [l for l in lines if l not in existing and l.split("|| Title:")[-1].strip().lower() not in used]
+        out, pending = [], list(new)
+        for i, line in enumerate(existing):
+            out.append(line)
+            if pending and (i + 1) % every == 0:
+                out.append(pending.pop(0))
+        file.write_text("\n".join(out + pending) + "\n", encoding="utf-8")
+        return len(new)
+
+    # Titles we already queued or posted, so a researched idea never repeats one of ours
+    own_titles = []
+    for name in ("topics.txt", "topics_used.txt"):
+        file = PROJECT_ROOT / name
+        if file.exists():
+            own_titles += [l.split("|| Title:")[-1] for l in file.read_text(encoding="utf-8").splitlines() if "|| Title:" in l]
+
+    def ours(line):
+        # Our own title only: drop ideas whose title reuses most words of a researched video's title
+        # (never copy) or of one of our own videos (never repeat)
+        title = line.split("|| Title:")[-1]
+        return "|| Title:" in line and not _too_close(title, sources) and not _too_close(title, own_titles)
+
+    shorts = []
+    for idea in insights.get("shorts", []):
+        if isinstance(idea, dict):
+            if _too_close(idea.get("title", ""), [idea.get("from", "")]):
+                continue
+            idea = f"{idea.get('topic', '').strip()} || Title: {idea.get('title', '').strip()}"
+        if ours(idea):
+            shorts.append(idea)
     added = {
-        "shorts": prepend("topics.txt", shorts[:3]),
-        "long": prepend("topics_long.txt", insights.get("long", [])[:1]),
+        "shorts": interleave("topics.txt", shorts[:6]),
+        "long": prepend("topics_long.txt", [t for t in insights.get("long", []) if ours(t)][:1]),
     }
     series_file = PROJECT_ROOT / "topics_series.txt"
     existing_series = [l for l in series_file.read_text(encoding="utf-8").splitlines() if l.strip()] if series_file.exists() else []
@@ -237,12 +316,18 @@ def main():
     lines = [f"# Viral research - {report['generated']}", "", "## Top outliers"]
     lines += [f"- **{r['outlier']}x** | {r['views']:,} views | {r['seconds']}s | [{r['title']}](https://youtu.be/{r['id']})" for r in rows[:20]]
     lines += ["", "## Title stats", "```", json.dumps(patterns, indent=2), "```"]
-    for key in ("patterns", "title_formulas", "hooks", "shorts", "series", "long"):
-        lines += ["", f"## {key.replace('_', ' ').title()}"] + [f"- {x}" for x in insights.get(key, [])]
+    lines += ["", f"## Proven ({PROVEN_VIEWS:,}+ views)"]
+    lines += [f"- {r['views']:,} views | {r['seconds']}s | [{r['title']}](https://youtu.be/{r['id']})"
+              for r in sorted(rows, key=lambda r: r["views"], reverse=True) if r["views"] >= PROVEN_VIEWS][:30]
+    for key in ("patterns", "title_formulas", "hooks", "shorts", "clay", "long"):
+        lines += ["", f"## {key.replace('_', ' ').title()}"] + [
+            f"- {x.get('title', '')} (from: {x.get('from', '')}) — {x.get('topic', '')}" if isinstance(x, dict) else f"- {x}"
+            for x in insights.get(key, [])
+        ]
     (OUT_DIR / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     if "--apply" in sys.argv:
-        print("Added to queues:", apply_ideas(insights))
+        print("Added to queues:", apply_ideas(insights, [r["title"] for r in rows]))
     print(f"Analysed {len(rows)} videos; report in research/report.md")
 
 
