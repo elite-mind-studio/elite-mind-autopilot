@@ -10,7 +10,7 @@ const env = name => (process.env[name] || "").trim();
 // One entry per channel; each has its own saved YouTube login
 const CHANNELS = {
   elite: { name: "Elite Mind Decoder", token: "YT_REFRESH_TOKEN", workflow: "autopilot.yml",
-           about: "money psychology and mind tricks" },
+           about: "social power psychology: respect, body language, manipulation, the Stoics" },
   headline: { name: "Headline Tales", token: "YT_REFRESH_TOKEN_HEADLINE", workflow: "headline.yml",
               about: "short documentaries about what is happening in the world" },
 };

@@ -1,0 +1,21 @@
+# Elite Mind dashboard on Netlify (Vercel was blocked in Dec 2026). Posting times are started by the
+# Cloudflare scheduler (scheduler/worker.js), so no cron or /api/trigger here.
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# The pages call /api/data and /api/thumb, as on Vercel
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
