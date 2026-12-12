@@ -100,6 +100,9 @@ def collect(youtube, queries, days=365, per_query=25):
             "seconds": seconds,
             "type": "short" if seconds <= 180 else "long",
             "thumbnail": video["snippet"]["thumbnails"].get("high", {}).get("url", ""),
+            # Real hashtags this video uses (Backend/hashtags.py ranks them for our descriptions)
+            "hashtags": sorted({t.lower() for t in re.findall(
+                r"#(\w{3,30})", video["snippet"]["title"] + " " + video["snippet"].get("description", ""))}),
         })
     return sorted(rows, key=lambda r: r["outlier"], reverse=True)
 
@@ -311,6 +314,10 @@ def main():
         youtube = get_authenticated_service()
         rows = collect(youtube, queries)
         raw_file.write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
+    if any("hashtags" in r for r in rows):
+        from hashtags import save as save_hashtags
+
+        save_hashtags(rows)
     patterns = title_patterns(rows[:100])
     insights = ai_insights(rows, patterns)
 

@@ -202,6 +202,11 @@ def post(name: str, script_path: Path, video: Path, long_url: str = "") -> str:
     if spec["source"]:
         parts.append("Sources:\n" + "\n".join(f"- {s}" for s in spec["source"]))
     parts.append(os.getenv("YOUTUBE_DESCRIPTION_FOOTER", ""))
+    from hashtags import pick as trending_hashtags
+
+    # Trending hashtags from the top videos in our lane that match this video's topic
+    parts.append(trending_hashtags(
+        f"{spec.get('yt_title', '')} {spec.get('subject', '')} {spec.get('tags', '')}", spec.get("format") == "short"))
     title = spec.get("yt_title") or spec["subject"]
     if spec.get("format") == "short" and "#shorts" not in title.lower():
         title = f"{title} #shorts"[:100]

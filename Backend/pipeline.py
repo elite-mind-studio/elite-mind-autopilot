@@ -795,6 +795,13 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
             subscribe_link = os.getenv("YOUTUBE_SUBSCRIBE_LINK", "").strip()
             if subscribe_link:
                 description = f"🔔 Subscribe for a new video every day: {subscribe_link}\n\n{description}"
+            # Trending hashtags from the top videos in our lane that match this topic, instead of the
+            # ones the AI made up (Backend/hashtags.py, refreshed by the research runs)
+            from hashtags import pick as trending_hashtags
+
+            description = re.sub(r"(\s*#\w+)+\s*$", "", description).rstrip()
+            description = f"{description}\n\n" + trending_hashtags(
+                f"{title} {data['videoSubject']} {' '.join(keywords)}", video_format == "short")
             video_metadata = {
                 "video_path": final_output_path,
                 "title": title,
