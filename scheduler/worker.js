@@ -16,8 +16,15 @@ const SLOTS = [
   { at: "15:45", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline morning Short
   // 20:15 Headline slot off since Dec 10 2026 (revival: 2 better Shorts a day instead of 3 weak ones)
   { at: "23:30", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline evening Short
-  { at: "04:30", day: 0, workflow: "research.yml", inputs: {} },         // research: million-view videos in our lane -> our own remakes
-  { at: "04:30", day: 3, workflow: "research.yml", inputs: {} },         // research again on Wednesday
+  // Every day: analytics lessons, million-view remakes, trending hashtags (owner, Dec 12)
+  { at: "04:30", workflow: "research.yml", inputs: {} },
+  // Every 4 hours: views-per-hour takeoff check (phone alert + follow-up queued first)
+  { at: "02:45", workflow: "takeoff.yml", inputs: {} },
+  { at: "06:45", workflow: "takeoff.yml", inputs: {} },
+  { at: "10:45", workflow: "takeoff.yml", inputs: {} },
+  { at: "14:45", workflow: "takeoff.yml", inputs: {} },
+  { at: "18:45", workflow: "takeoff.yml", inputs: {} },
+  { at: "22:45", workflow: "takeoff.yml", inputs: {} },
   { at: "15:00", day: 0, workflow: "compilation.yml", inputs: {} },      // weekly compilation
 ];
 

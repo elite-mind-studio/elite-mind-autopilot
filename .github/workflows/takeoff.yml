@@ -1,0 +1,51 @@
+# Takeoff alerts (Backend/takeoff.py): every few hours, measure each recent Elite video's views per hour;
+# when one takes off, alert the owner's phone (ntfy) and queue a follow-up first. Started by the
+# Cloudflare scheduler (scheduler/worker.js).
+name: Takeoff
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  # Its own queue: a quick check must never wait behind (or cancel) a pending video render
+  group: takeoff
+  cancel-in-progress: false
+
+jobs:
+  takeoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Install Python dependencies
+        run: uv sync --python 3.11
+
+      - name: Write YouTube credentials
+        env:
+          CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+          OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          printf '%s' "$CLIENT_SECRET_JSON" > Backend/client_secret.json
+          printf '%s' "$OAUTH_JSON" > Backend/youtube-oauth2.json
+
+      - name: Check views per hour, alert and queue follow-ups
+        run: |
+          git pull --rebase --autostash   # newest topic queue, so a follow-up goes on top of it
+          uv run python Backend/takeoff.py
+
+      - name: Save snapshots and topics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/views.json topics.txt
+          git commit -m "takeoff: views-per-hour check" || exit 0
+          git pull --rebase --autostash
+          git push

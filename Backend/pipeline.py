@@ -800,6 +800,18 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
             from hashtags import pick as trending_hashtags
 
             description = re.sub(r"(\s*#\w+)+\s*$", "", description).rstrip()
+            # vidIQ-style SEO: main keyword from real YouTube searches, the top-ranking videos' tags,
+            # a description line naming the searches, and an SEO score in the log
+            try:
+                import seo
+                from youtube import get_authenticated_service as _yt
+
+                optimized = seo.optimize(title, data["videoSubject"], description, list(keywords), _yt(),
+                                         log=lambda m: emit(m, "info"))
+                keywords = optimized["tags"]
+                description = seo.improve_description(description, optimized["description_line"])
+            except Exception as seo_err:
+                emit(f"[-] SEO step skipped: {seo_err}", "warning")
             description = f"{description}\n\n" + trending_hashtags(
                 f"{title} {data['videoSubject']} {' '.join(keywords)}", video_format == "short")
             video_metadata = {

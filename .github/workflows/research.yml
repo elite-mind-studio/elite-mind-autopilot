@@ -52,6 +52,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add research/report.md research/hashtags.json research/lessons.json research/learning.md topics.txt topics_long.txt topics_series.txt
-          git commit -m "research: weekly viral report and topic ideas" || exit 0
+          git commit -m "research: daily viral report, remakes and hashtags" || exit 0
           git pull --rebase --autostash  # other files the run touched must not block the commit
           git push

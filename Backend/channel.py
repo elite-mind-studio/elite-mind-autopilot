@@ -211,12 +211,26 @@ def post(name: str, script_path: Path, video: Path, long_url: str = "") -> str:
     if spec.get("format") == "short" and "#shorts" not in title.lower():
         title = f"{title} #shorts"[:100]
 
+    # vidIQ-style SEO: main keyword from real YouTube searches, top-ranking videos' tags, a keyword line
+    # after the description's first paragraph, and an SEO score in the log
+    tags = spec.get("tags", "")
+    try:
+        import seo
+        from youtube import get_authenticated_service
+
+        optimized = seo.optimize(title, spec.get("subject", ""), "\n\n".join(p for p in parts if p),
+                                 [t.strip() for t in tags.split(",") if t.strip()], get_authenticated_service())
+        tags = ",".join(optimized["tags"])
+        parts.insert(2, optimized["description_line"])
+    except Exception as err:
+        print(f"[-] SEO step skipped: {err}", flush=True)
+
     # PUBLISH_AT: 2026-11-06T01:00:00Z in the header = scheduled premiere (private until then)
     os.environ["YOUTUBE_PUBLISH_AT"] = spec.get("publish_at", "")
     response = upload_video(
         video_path=str(video), title=title[:100], description="\n\n".join(p for p in parts if p),
         category=os.getenv("YOUTUBE_CATEGORY_ID", "25"),
-        keywords=spec.get("tags", ""), privacy_status=os.getenv("YOUTUBE_PRIVACY_STATUS", "public"),
+        keywords=tags, privacy_status=os.getenv("YOUTUBE_PRIVACY_STATUS", "public"),
     )
     video_id = (response or {}).get("id")
     if not video_id:
