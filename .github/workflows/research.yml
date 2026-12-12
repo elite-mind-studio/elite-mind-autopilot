@@ -27,6 +27,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Day of the week (picks which channel's research runs)
+        run: echo "DAY=$(date -u +%a)" >> "$GITHUB_ENV"
+
       - uses: astral-sh/setup-uv@v6
 
       - name: Install Python dependencies
@@ -46,10 +49,14 @@ jobs:
         run: uv run python Backend/learning.py
         continue-on-error: true   # research still runs if analytics is unavailable
 
+      # Both channels share one 10,000-unit daily YouTube quota (an upload costs 1,600): Elite's research
+      # (2,000 units) runs on days without an Elite long video, Headline's (1,000) on the long-video days
       - name: Research and update topic queues
+        if: contains(fromJSON('["Tue","Thu","Fri","Sun"]'), env.DAY)
         run: uv run python Backend/research.py --apply
 
       - name: Headline Tales research (new proven cases, trending hashtags)
+        if: contains(fromJSON('["Mon","Wed","Sat"]'), env.DAY)
         run: uv run python Backend/research.py --headline --apply
         continue-on-error: true   # Elite's research is saved even if this part fails
 

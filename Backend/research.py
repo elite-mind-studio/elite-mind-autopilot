@@ -47,11 +47,12 @@ def _seconds(duration: str) -> int:
     return hours * 3600 + minutes * 60 + secs
 
 
-def collect(youtube, queries, days=365, per_query=25):
+def collect(youtube, queries, days=365, per_query=25, durations=("short", "medium")):
     published_after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     ids = {}
     for query in queries:
-        for duration in ("short", "medium"):  # under 4 min, and 4-20 min
+        # Each search costs 100 of the 10,000 daily quota units that both channels' uploads share
+        for duration in durations:  # "short" = under 4 min, "medium" = 4-20 min
             response = youtube.search().list(
                 part="id", q=query, type="video", order="viewCount", maxResults=per_query,
                 publishedAfter=published_after, videoDuration=duration, relevanceLanguage="en",
@@ -324,7 +325,8 @@ def headline_research() -> None:
     if "--reuse" in sys.argv and raw_file.exists():
         rows = json.loads(raw_file.read_text(encoding="utf-8"))
     else:
-        rows = collect(get_authenticated_service(), HEADLINE_QUERIES)
+        # Headline is Shorts only: one search per query (half the quota of Elite's research)
+        rows = collect(get_authenticated_service(), HEADLINE_QUERIES, durations=("short",))
         raw_file.write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
     from hashtags import save as save_hashtags
 
