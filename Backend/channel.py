@@ -135,6 +135,10 @@ def make(name: str, script_path: Path) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     target = out_dir / f"{spec['slug']}.mp4"
     shutil.copy(output, target)
+    # Keep the subtitle timings: post() turns them into YouTube chapters for long videos
+    srts = sorted(Path(SUBTITLES_DIR).glob("*.srt"), key=lambda f: f.stat().st_mtime)
+    if srts:
+        shutil.copy(srts[-1], out_dir / f"{spec['slug']}.srt")
     if video_format == "long" and visuals.LAST_SCENE_IMAGES:
         from pipeline import designed_thumbnail
 
@@ -195,12 +199,33 @@ def post(name: str, script_path: Path, video: Path, long_url: str = "") -> str:
 
     subscribe_link = os.getenv("YOUTUBE_SUBSCRIBE_LINK", "").strip()
     subscribe_line = f"🔔 Subscribe for a new video every day: {subscribe_link}" if subscribe_link else ""
-    # The subscribe link is the very first line of every description
-    parts = [subscribe_line, spec.get("description", "")]
+    # Search and previews show only the first ~125 characters: the video's own description goes first,
+    # then the links (yt-seo / Shorts playbook)
+    parts = [spec.get("description", "")]
     if long_url:
         parts.append(f"▶ {os.getenv('LONG_LINK_LABEL', 'Watch the full documentary')}: {long_url}")
+    parts.append(subscribe_line)
     if spec["source"]:
         parts.append("Sources:\n" + "\n".join(f"- {s}" for s in spec["source"]))
+    # Chapters for long videos (yt-chapters skill): named from the script's own chapter cards (GRAPHIC
+    # title lines), timed from the saved subtitles
+    srt = video.with_suffix(".srt")
+    if spec.get("format") == "long" and srt.exists():
+        try:
+            from craft import chapters, name_sections
+
+            paragraphs = [p for p in re.split(r"\n\s*\n", spec["script"]) if p.strip()]
+            sections = [(paragraphs[g["paragraph"]], re.sub(r"<br\s*/?>", " ", g["card"].get("title", "")).strip())
+                        for g in spec["graphics"]
+                        if g["card"].get("type") == "title" and g["paragraph"] < len(paragraphs)]
+            sections = [(o, n) for o, n in sections if n]
+            if sections and sections[0][0] != paragraphs[0]:
+                sections.insert(0, (paragraphs[0], "Intro"))
+            block = chapters(str(srt), sections if len(sections) >= 3 else name_sections(paragraphs))
+            if block:
+                parts.append(block)
+        except Exception as err:
+            print(f"[-] Chapters skipped: {err}", flush=True)
     parts.append(os.getenv("YOUTUBE_DESCRIPTION_FOOTER", ""))
     from hashtags import pick as trending_hashtags
 
@@ -208,6 +233,12 @@ def post(name: str, script_path: Path, video: Path, long_url: str = "") -> str:
     parts.append(trending_hashtags(
         f"{spec.get('yt_title', '')} {spec.get('subject', '')} {spec.get('tags', '')}", spec.get("format") == "short"))
     title = spec.get("yt_title") or spec["subject"]
+    try:
+        from craft import title_report
+
+        title_report(title, spec.get("thumb_word", ""))  # hand-made titles are only checked, never changed
+    except Exception as err:
+        print(f"[-] Title check skipped: {err}", flush=True)
     if spec.get("format") == "short" and "#shorts" not in title.lower():
         title = f"{title} #shorts"[:100]
 
@@ -221,7 +252,7 @@ def post(name: str, script_path: Path, video: Path, long_url: str = "") -> str:
         optimized = seo.optimize(title, spec.get("subject", ""), "\n\n".join(p for p in parts if p),
                                  [t.strip() for t in tags.split(",") if t.strip()], get_authenticated_service())
         tags = ",".join(optimized["tags"])
-        parts.insert(2, optimized["description_line"])
+        parts.insert(1, optimized["description_line"])
     except Exception as err:
         print(f"[-] SEO step skipped: {err}", flush=True)
 

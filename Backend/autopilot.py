@@ -128,7 +128,8 @@ def _generate_topics(used: List[str], video_format: str = "short") -> List[str]:
             "|| Title: 7 Silent Signals That Make People Respect You Before You Speak'. Mostly social power psychology "
             "(the channel's winners, Dec 2026): earning respect, charisma, eye contact and body language, spotting "
             "manipulation, staying calm under pressure, and famous thinkers like Socrates or Marcus Aurelius; each "
-            "point practical and grounded in a real study, book or person. Money topics at most one in five"
+            "point practical and grounded in a real study, book or person. Money topics at most one in five. "
+            "Titles under 60 characters with the subject and hook in the first 40 (the mobile Shorts feed cuts there)"
         )
     prompt = (
         f"Generate {NEW_TOPICS_BATCH} new, specific, catchy {kind}, "

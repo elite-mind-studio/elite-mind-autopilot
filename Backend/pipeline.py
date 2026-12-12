@@ -1,3 +1,4 @@
+import json
 import os
 import re
 import shutil
@@ -338,6 +339,17 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
         script = "\n\n".join(" ".join(p) for p in paragraphs)
         emit(f"[*] Script trimmed from {original_words} to {count()} words.", "info")
 
+    # Hook upgrade (yt-script skill): 5 formula-based openings scored against the current one; the best
+    # replaces it only when clearly stronger. Hand-written scripts and series parts keep their openings.
+    if not data.get("script") and not data.get("series"):
+        try:
+            from craft import upgrade_hook
+
+            script = upgrade_hook(script, data.get("ytTitle") or data["videoSubject"], data["videoSubject"],
+                                  log=lambda m: emit(m, "info"))
+        except Exception as hook_err:
+            emit(f"[-] Hook upgrade skipped: {hook_err}", "warning")
+
     # Spoken outro appended to every video, e.g. "Like, share and subscribe!"
     call_to_action = os.getenv("VIDEO_CALL_TO_ACTION", "").strip()
     series = data.get("series")
@@ -622,6 +634,24 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
     elif video_format == "long" and data["videoSubject"].lower().startswith("pov:"):
         # "POV: You're ..." titles are the hook itself, keep them exactly
         title = data["videoSubject"][:100]
+    else:
+        # Title checker (yt-package skill): a few options, the best by length (40-character mobile cut for
+        # Shorts), a concrete number or name, no vague words and the subject up front
+        try:
+            from craft import _chat, pick_title
+
+            reply = _chat(f"""Write 4 YouTube {'Shorts ' if video_format == 'short' else ''}titles for this video.
+Topic: {data['videoSubject']}
+Script: {script[:1500]}
+Rules: {'under 50 characters with the key words in the first 40' if video_format == 'short' else '40 to 60 characters'};
+a concrete number, name or date when the script has one; no vague hype words (amazing, insane, secret, ultimate);
+the subject in the first three words; curiosity without lying; American English.
+Return ONLY JSON: {{"titles": ["...", "...", "...", "..."]}}""")
+            options = json.loads(re.search(r"\{.*\}", reply, re.DOTALL).group(0))["titles"]
+            title = pick_title([title] + list(options), short=video_format == "short",
+                               log=lambda m: emit(m, "info"))[:100] or title
+        except Exception as title_err:
+            emit(f"[-] Title options skipped: {title_err}", "warning")
 
     emit("[-] Metadata for YouTube upload:", "info")
     emit("   Title:", "info")
@@ -783,18 +813,24 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
             footer = os.getenv("YOUTUBE_DESCRIPTION_FOOTER", "").strip()
             # Shorts point viewers to the newest long video (Shorts -> long-form funnel)
             latest = None
+            links = []
             if video_format == "short":
                 try:
                     teaser = data.get("longTeaser")
                     latest = (teaser["id"], teaser["title"]) if teaser else latest_long_video()
                     if latest:
-                        description = f"🎬 Watch the full story: https://youtu.be/{latest[0]}\n\n{description}"
+                        links.append(f"🎬 Watch the full story: https://youtu.be/{latest[0]}")
                 except Exception as link_err:
                     emit(f"[-] Could not find a long video to link: {link_err}", "warning")
-            # One-tap subscribe link (?sub_confirmation=1) as the very first line of every description
+            # One-tap subscribe link (?sub_confirmation=1)
             subscribe_link = os.getenv("YOUTUBE_SUBSCRIBE_LINK", "").strip()
             if subscribe_link:
-                description = f"🔔 Subscribe for a new video every day: {subscribe_link}\n\n{description}"
+                links.append(f"🔔 Subscribe for a new video every day: {subscribe_link}")
+            # Search and previews show only the first ~125 characters: the video's own hook stays there,
+            # the links follow its first paragraph
+            from craft import preview_first
+
+            description = preview_first(description, "\n\n".join(links))
             # Trending hashtags from the top videos in our lane that match this topic, instead of the
             # ones the AI made up (Backend/hashtags.py, refreshed by the research runs)
             from hashtags import pick as trending_hashtags
@@ -812,6 +848,17 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
                 description = seo.improve_description(description, optimized["description_line"])
             except Exception as seo_err:
                 emit(f"[-] SEO step skipped: {seo_err}", "warning")
+            # Chapters for long videos (yt-chapters skill), timed from the subtitles
+            if video_format == "long" and subtitles_path:
+                try:
+                    from craft import chapters, name_sections
+
+                    block = chapters(subtitles_path, name_sections(
+                        [p for p in re.split(r"\n\s*\n", script) if p.strip()]), log=lambda m: emit(m, "info"))
+                    if block:
+                        description = f"{description}\n\n{block}"
+                except Exception as chapter_err:
+                    emit(f"[-] Chapters skipped: {chapter_err}", "warning")
             description = f"{description}\n\n" + trending_hashtags(
                 f"{title} {data['videoSubject']} {' '.join(keywords)}", video_format == "short")
             video_metadata = {
