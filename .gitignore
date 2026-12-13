@@ -46,3 +46,6 @@ Backend/openai_key.txt
 
 # Local Netlify folder
 .netlify
+
+# Locally rendered reels (too big for git)
+channels/*/approved/rl*.mp4
