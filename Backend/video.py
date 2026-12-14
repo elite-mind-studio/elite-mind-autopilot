@@ -894,9 +894,10 @@ def _generate_video_ffmpeg(
     inputs = ["-i", rel(combined_video_path), "-i", rel(tts_path)]
     output_label = "[captioned]"
 
-    # Sound design: whoosh on scene changes, boom / hit / riser on power words
+    # Sound design: OFF by default (owner, Dec 14 2026: the whoosh hiss on every scene change was annoying).
+    # SOUND_EFFECTS=true brings back the whooshes and risers; suspense stories keep their own soundscape.
     audio_map = "1:a"
-    if os.getenv("SOUND_EFFECTS", "true").strip().lower() not in ("0", "false", "no"):
+    if os.getenv("SOUND_EFFECTS", "false").strip().lower() not in ("0", "false", "no") or os.getenv("SFX_MODE") == "suspense":
         try:
             import sfx
             import visuals as _visuals
