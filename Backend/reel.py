@@ -46,8 +46,15 @@ def log(message: str) -> None:
 def _chat_json(prompt: str) -> dict:
     from research import _chat
 
-    for attempt in range(3):
-        reply = _chat(prompt if attempt == 0 else prompt + "\nReturn strictly valid JSON only.")
+    import time
+
+    for attempt in range(6):
+        try:
+            reply = _chat(prompt if attempt == 0 else prompt + "\nReturn strictly valid JSON only.")
+        except Exception as err:  # a dropped connection: wait for it to come back instead of losing the whole video
+            log(f"[-] Writer unreachable ({str(err)[:80]}), retrying in 60 s")
+            time.sleep(60)
+            continue
         match = re.search(r"\{.*\}", reply or "", re.DOTALL)
         if match:
             try:
