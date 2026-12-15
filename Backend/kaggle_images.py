@@ -97,17 +97,30 @@ def generate(jobs: List[dict], on_log=None, timeout_minutes: int = 60) -> Dict[s
         _kaggle("kernels", "push", "-p", str(work))
 
         deadline = time.time() + timeout_minutes * 60
-        status = ""
+        status, seen_running = "", False
         while time.time() < deadline:
             time.sleep(20)
-            status = _kaggle("kernels", "status", kernel_id).lower()
-            if any(word in status for word in ("complete", "error", "cancel")):
+            try:
+                status = _kaggle("kernels", "status", kernel_id).lower()
+            except Exception as err:  # a dropped connection must not lose a long GPU run: keep waiting
+                emit(f"[-] Kaggle status check failed ({str(err)[:80]}), retrying", "warning")
+                continue
+            if "running" in status or "queued" in status:
+                seen_running = True
+            # A "complete" left over from the previous run only counts once this run was seen running
+            if any(word in status for word in ("error", "cancel")) or ("complete" in status and seen_running):
                 break
         if "complete" not in status:
             raise RuntimeError(f"Kaggle run did not complete: {status.strip()[-200:]}")
 
         out = work / "out"
-        _kaggle("kernels", "output", kernel_id, "-p", str(out), timeout=600)
+        for attempt in range(5):  # the download can also hit a dropped connection
+            try:
+                _kaggle("kernels", "output", kernel_id, "-p", str(out), timeout=900)
+                break
+            except Exception as err:
+                emit(f"[-] Kaggle download failed ({str(err)[:80]}), retrying", "warning")
+                time.sleep(30)
         images = {}
         for job in jobs:
             path = out / "images" / f"{job['id']}.jpg"

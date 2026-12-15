@@ -209,13 +209,15 @@ def make_pictures(plan: dict, run: Path, kind: str) -> None:
     # Episodes always use Kaggle; reels too when REEL_KAGGLE=true (saves the Cloudflare allowance for the Shorts)
     if landscape or os.getenv("REEL_KAGGLE", "").lower() == "true":
         try:
+            # Its own Kaggle notebook, so a regular video's image run can never overwrite this one's pictures
+            os.environ.setdefault("KAGGLE_IMAGE_KERNEL", "elite-mind-reelgen")
             import kaggle_images
             from PIL import Image
 
             if kaggle_images.available():
                 w, h = (1024, 576) if landscape else (576, 1024)
                 jobs = [{"id": s["id"], "prompt": kit_shots.prompt(plan, s, [])[:1800], "width": w, "height": h}
-                        for s in plan["shots"]]
+                        for s in plan["shots"] if not (run / "shots" / f"{s['id']}.png").exists()]
                 results = kaggle_images.generate(jobs, on_log=lambda m, l: log(m), timeout_minutes=240)
                 for s in plan["shots"]:
                     if s["id"] in results:
@@ -256,9 +258,28 @@ def main() -> None:
     profile, kind = args[0], args[1]
     opt = lambda name: args[args.index(name) + 1] if name in args else ""
     channel = "headline" if profile.startswith("headline") else "elite"
-    topic = next_topic(profile, kind, opt("--topic"))
-    log(f"[+] {kind} for {profile}: {topic}")
+    if opt("--resume"):
+        # Pick up a stopped run: keep its script and the pictures already made
+        run = Path(opt("--resume")).resolve()
+        plan = json.loads((run / "plan.json").read_text(encoding="utf-8"))
+        topic, slug = plan.get("topic", ""), run.name
+        log(f"[+] Resuming {slug}: {len(list((run / 'shots').glob('*.png')))}/{len(plan['shots'])} pictures already made")
+    else:
+        topic = next_topic(profile, kind, opt("--topic"))
+        log(f"[+] {kind} for {profile}: {topic}")
+        plan, run, slug = new_plan(topic, kind, channel)
+    env = {**os.environ, "PYTHONUTF8": "1", "MONEYPRINTER_BACKEND": str(PROJECT_ROOT / "Backend"),
+           "REEL_SIZE": "1920x1080" if kind == "whatif" else "1080x1920"}
+    os.environ.update(env)
+    make_pictures(plan, run, kind)
+    subprocess.run([sys.executable, str(KIT / "scripts" / "voice.py"), str(run / "plan.json")], check=True, env=env)
+    subprocess.run([sys.executable, str(KIT / "scripts" / "build.py"), str(run / "plan.json")], check=True, env=env)
+    finish(plan, run, slug, kind, profile, topic, opt, args, env)
+
+
+def new_plan(topic: str, kind: str, channel: str):
     plan = write_reel(topic, channel) if kind == "reel" else write_whatif(topic, channel)
+    plan["topic"] = topic
     plan.update({"style": STYLE.replace("Vertical 9:16 frame", "Horizontal 16:9 frame" if kind == "whatif" else "Vertical 9:16 frame"),
                  "voice": VOICE, "music": {"key": "D", "bpm": 78, "mood": "eerie"}, "refs": {},
                  "cast_sheet": ""})
@@ -267,13 +288,10 @@ def main() -> None:
     run.mkdir(parents=True, exist_ok=True)
     (run / "plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")
     log(f"[+] {len(plan['shots'])} shots written -> {run}")
+    return plan, run, slug
 
-    env = {**os.environ, "PYTHONUTF8": "1", "MONEYPRINTER_BACKEND": str(PROJECT_ROOT / "Backend"),
-           "REEL_SIZE": "1920x1080" if kind == "whatif" else "1080x1920"}
-    os.environ.update(env)
-    make_pictures(plan, run, kind)
-    subprocess.run([sys.executable, str(KIT / "scripts" / "voice.py"), str(run / "plan.json")], check=True, env=env)
-    subprocess.run([sys.executable, str(KIT / "scripts" / "build.py"), str(run / "plan.json")], check=True, env=env)
+
+def finish(plan, run, slug, kind, profile, topic, opt, args, env) -> None:
     video = run / "video.mp4"
     log(f"[+] Rendered {video}")
     if "--no-upload" in args:
@@ -288,7 +306,7 @@ def main() -> None:
     shutil.copy(video, approved / f"{slug}.mp4")
     subprocess.run([sys.executable, str(PROJECT_ROOT / "Backend" / "channel.py"), profile, "post", str(spec)],
                    check=True, env=env)
-    if not opt("--topic"):
+    if topic and not opt("--topic"):
         mark_used(profile, kind, topic)
 
 
