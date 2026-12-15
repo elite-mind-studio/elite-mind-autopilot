@@ -29,7 +29,10 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from utils import PROJECT_ROOT  # noqa: E402
+from utils import ENV_FILE, PROJECT_ROOT  # noqa: E402
+from dotenv import load_dotenv  # noqa: E402
+
+load_dotenv(ENV_FILE)  # keys for Kaggle (HF_TOKEN, KAGGLE_*), the writer and the uploads
 
 KIT = Path(os.getenv("REEL_KIT", str(PROJECT_ROOT / "reel-kit"))).resolve()
 if not (KIT / "scripts" / "build.py").exists():
