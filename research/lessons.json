@@ -1,31 +1,31 @@
 {
-  "summary": "The most successful videos tend to have hooks that start with 'I bet you didn't know this', topics related to psychology and social power, and a length of around 60-80 seconds, while the least successful videos often have a high drop-off rate in the first 30 seconds and a steep slide per minute. To improve, it's essential to craft engaging hooks, maintain a consistent pace, and choose topics that resonate with the audience.",
+  "summary": "The most successful videos tend to have attention-grabbing hooks, focus on specific social power psychology topics such as earning respect, and are concise in length, while the less successful ones often fail to capture viewers' attention from the start and may be too long or slow-paced. By analyzing the performance of different videos, it's possible to identify patterns and strategies for creating more engaging and effective content.",
   "script_tips": [
-    "Start your script with a hook that begins with 'I bet you didn't know this' to grab the viewer's attention",
-    "Maintain a consistent pace throughout the video to keep the viewer engaged, with a mix of interesting facts and explanations",
-    "Keep your video length between 60-80 seconds to maximize viewer retention and minimize drop-off",
-    "End your video with a thought-provoking question or a call-to-action to encourage viewers to rewatch and share"
+    "Start with a hook that grabs viewers' attention within the first few seconds, such as a provocative statement or question.",
+    "Keep the pacing of the video engaging, with a mix of interesting information and concise explanations to maintain viewer interest.",
+    "Aim for a video length of around 60-90 seconds, as this seems to be a sweet spot for keeping viewers engaged without overwhelming them.",
+    "End the video with a thought-provoking statement or call to action to encourage viewers to like, comment, and subscribe."
   ],
   "topic_tips": [
-    "Choose topics related to psychology, social power, and personal development, as they tend to perform well with the audience",
-    "Use titles that are descriptive, yet concise and attention-grabbing, with a focus on the benefits or surprises that the video will reveal",
-    "Select topics that have a clear connection to real-life situations or well-known concepts, making it easier for viewers to relate and understand"
+    "Focus on topics related to social power psychology, such as earning respect, building confidence, and navigating complex social situations.",
+    "Choose topics that are relevant and relatable to the target audience, such as everyday situations or common challenges.",
+    "Use attention-grabbing titles that incorporate keywords and phrases, such as '5 Sneaky Mind Tricks' or 'How to Stay Calm Under Pressure'."
   ],
   "more_like": [
     "How to Stay Calm When Family Pushes Your Buttons This Thanksgiving",
-    "7 Silent Psychology Tricks That Instantly Earn You Respect",
-    "5 Sneaky Supermarket Mind Tricks That Make You Spend More"
+    "5 Sneaky Supermarket Mind Tricks That Make You Spend More",
+    "7 Silent Psychology Tricks That Instantly Earn You Respect"
   ],
   "less_like": [
+    "The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol",
     "Discipline Trumps Motivation: The Secret to Success #Shorts",
-    "Why Some People Never Call Family: The Psychology Behind Social Silence",
-    "5 Illegal-Feeling Body Language Hacks That Make People Respect You"
+    "Why Some People Never Call Family: The Psychology Behind Social Silence"
   ],
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "avg_watch_pct_by_kind": {
-    "explainer short": 56.2,
+    "explainer short": 56.1,
     "series short": 49.7,
-    "long": 40.3
+    "long": 40.0
   },
   "videos": [
     {
@@ -92,23 +92,6 @@
       "slide_per_min": 15.5
     },
     {
-      "id": "jFmJIeCIyAQ",
-      "title": "The 8-Page Playbook They Use to Control People #shorts",
-      "kind": "explainer short",
-      "seconds": 59,
-      "views": 1047,
-      "avg_watch_s": 49,
-      "avg_watch_pct": 84.6,
-      "likes_per_100": 3.5,
-      "shares": 17,
-      "subs_gained": 19,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 127,
-      "kept_at_50pct": 81,
-      "kept_at_end": 52
-    },
-    {
       "id": "pej4QAiBc0s",
       "title": "4 Brain Hacks That Keep You Broke (And How to Stop Them)",
       "kind": "explainer short",
@@ -124,6 +107,23 @@
       "kept_at_10pct": 129,
       "kept_at_50pct": 88,
       "kept_at_end": 46
+    },
+    {
+      "id": "jFmJIeCIyAQ",
+      "title": "The 8-Page Playbook They Use to Control People #shorts",
+      "kind": "explainer short",
+      "seconds": 59,
+      "views": 1055,
+      "avg_watch_s": 49,
+      "avg_watch_pct": 84.3,
+      "likes_per_100": 3.5,
+      "shares": 17,
+      "subs_gained": 19,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 127,
+      "kept_at_50pct": 81,
+      "kept_at_end": 52
     },
     {
       "id": "iBdodg4iZ44",
@@ -313,6 +313,25 @@
       "kept_at_end": 28
     },
     {
+      "id": "Hg8A9DnE80g",
+      "title": "Everyone in the Room Gave the Wrong Answer. Would You Go Along? #shorts",
+      "kind": "explainer short",
+      "seconds": 73,
+      "views": 22,
+      "avg_watch_s": 48,
+      "avg_watch_pct": 65.9,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 80,
+      "kept_at_50pct": 60,
+      "kept_at_end": 60,
+      "hook_leak_30s": 40,
+      "slide_per_min": 13.7
+    },
+    {
       "id": "d7uh2Hru3cI",
       "title": "5 Illegal-Feeling Eye-Contact Hacks to Instantly Boost Your Charisma",
       "kind": "explainer short",
@@ -395,7 +414,7 @@
       "seconds": 65,
       "views": 89,
       "avg_watch_s": 41,
-      "avg_watch_pct": 63.7,
+      "avg_watch_pct": 64.5,
       "likes_per_100": 1.1,
       "shares": 1,
       "subs_gained": 1,
@@ -429,27 +448,6 @@
       "cliff_at_s": 55,
       "cliff_pct": 5.5,
       "slide_per_min": 41.7
-    },
-    {
-      "id": "qdBaGn91j_0",
-      "title": "7 Silent Signals That Make People Respect You Before You Speak",
-      "kind": "explainer short",
-      "seconds": 88,
-      "views": 151,
-      "avg_watch_s": 53,
-      "avg_watch_pct": 60.3,
-      "likes_per_100": 2.0,
-      "shares": 2,
-      "subs_gained": 0,
-      "hook": "I bet you didn't know this.",
-      "topic": "7 silent signs of respect people notice before you speak: a slow walk, steady eye contact, pausing before answering, taking up space, a calm voice, not filling silences, finishing your sentences || Title: 7 Silent Signals That Make People Respect You Before You Speak",
-      "kept_at_10pct": 96,
-      "kept_at_50pct": 56,
-      "kept_at_end": 31,
-      "hook_leak_30s": 33,
-      "cliff_at_s": 86,
-      "cliff_pct": 7.3,
-      "slide_per_min": 46.2
     },
     {
       "id": "UdJu7YiqOT4",
@@ -604,10 +602,10 @@
       "title": "4 Illegal-Feeling Conversation Hacks That Make You Sound Smarter",
       "kind": "explainer short",
       "seconds": 72,
-      "views": 41,
+      "views": 42,
       "avg_watch_s": 40,
       "avg_watch_pct": 56.7,
-      "likes_per_100": 4.9,
+      "likes_per_100": 4.8,
       "shares": 0,
       "subs_gained": 0,
       "hook": "I bet you didn't know this.",
@@ -861,6 +859,27 @@
       "slide_per_min": 63.4
     },
     {
+      "id": "qdBaGn91j_0",
+      "title": "7 Silent Signals That Make People Respect You Before You Speak",
+      "kind": "explainer short",
+      "seconds": 88,
+      "views": 283,
+      "avg_watch_s": 44,
+      "avg_watch_pct": 50.4,
+      "likes_per_100": 1.1,
+      "shares": 2,
+      "subs_gained": 0,
+      "hook": "I bet you didn't know this.",
+      "topic": "7 silent signs of respect people notice before you speak: a slow walk, steady eye contact, pausing before answering, taking up space, a calm voice, not filling silences, finishing your sentences || Title: 7 Silent Signals That Make People Respect You Before You Speak",
+      "kept_at_10pct": 88,
+      "kept_at_50pct": 46,
+      "kept_at_end": 24,
+      "hook_leak_30s": 46,
+      "cliff_at_s": 86,
+      "cliff_pct": 6.5,
+      "slide_per_min": 45.1
+    },
+    {
       "id": "Jd2weupA5WY",
       "title": "Speak like you own the room (Part 1/5): Never introduce yourself with \"My name is\"",
       "kind": "series short",
@@ -897,6 +916,25 @@
       "cliff_at_s": 54,
       "cliff_pct": 3.9,
       "slide_per_min": 53.0
+    },
+    {
+      "id": "WODHV6NXO80",
+      "title": "Silent Signals: 5 New Cues",
+      "kind": "explainer short",
+      "seconds": 72,
+      "views": 131,
+      "avg_watch_s": 35,
+      "avg_watch_pct": 49.8,
+      "likes_per_100": 3.8,
+      "shares": 1,
+      "subs_gained": 3,
+      "hook": "I bet you didn't know this.",
+      "topic": "A follow-up to our Short '7 Silent Signals That Make People Respect You Before You Speak', which is taking off: go deeper on the same idea with new points, grounded in a different real study, book or person; open by naming the idea so the viewer knows it's the sequel",
+      "kept_at_10pct": 101,
+      "kept_at_50pct": 43,
+      "kept_at_end": 23,
+      "hook_leak_30s": 55,
+      "slide_per_min": 50.5
     },
     {
       "id": "G8tYhGSZXsQ",
@@ -1151,48 +1189,6 @@
       "slide_per_min": 57.1
     },
     {
-      "id": "lXFeWwou4Lc",
-      "title": "4 Body Language Hacks That Instantly Earn Respect 🚀",
-      "kind": "explainer short",
-      "seconds": 78,
-      "views": 75,
-      "avg_watch_s": 27,
-      "avg_watch_pct": 35.5,
-      "likes_per_100": 0.0,
-      "shares": 0,
-      "subs_gained": 0,
-      "hook": "I have a question for you.",
-      "topic": "4 subtle body-language moves that make anyone respect you",
-      "kept_at_10pct": 62,
-      "kept_at_50pct": 34,
-      "kept_at_end": 12,
-      "hook_leak_30s": 56,
-      "cliff_at_s": 34,
-      "cliff_pct": 3.1,
-      "slide_per_min": 44.1
-    },
-    {
-      "id": "52FS4tErEeM",
-      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
-      "kind": "long",
-      "seconds": 546,
-      "views": 93,
-      "avg_watch_s": 193,
-      "avg_watch_pct": 35.4,
-      "likes_per_100": 5.4,
-      "shares": 14,
-      "subs_gained": 0,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 67,
-      "kept_at_50pct": 28,
-      "kept_at_end": 25,
-      "hook_leak_30s": 23,
-      "cliff_at_s": 49,
-      "cliff_pct": 6.6,
-      "slide_per_min": 4.5
-    },
-    {
       "id": "74Idl5wofJs",
       "title": "Socrates' Rule for People Who Hurt You",
       "kind": "explainer short",
@@ -1214,6 +1210,48 @@
       "slide_per_min": 44.0
     },
     {
+      "id": "lXFeWwou4Lc",
+      "title": "4 Body Language Hacks That Instantly Earn Respect 🚀",
+      "kind": "explainer short",
+      "seconds": 78,
+      "views": 78,
+      "avg_watch_s": 27,
+      "avg_watch_pct": 34.8,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "I have a question for you.",
+      "topic": "4 subtle body-language moves that make anyone respect you",
+      "kept_at_10pct": 64,
+      "kept_at_50pct": 33,
+      "kept_at_end": 12,
+      "hook_leak_30s": 58,
+      "cliff_at_s": 34,
+      "cliff_pct": 3.0,
+      "slide_per_min": 42.7
+    },
+    {
+      "id": "52FS4tErEeM",
+      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
+      "kind": "long",
+      "seconds": 546,
+      "views": 100,
+      "avg_watch_s": 188,
+      "avg_watch_pct": 34.5,
+      "likes_per_100": 6.0,
+      "shares": 15,
+      "subs_gained": 2,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 65,
+      "kept_at_50pct": 27,
+      "kept_at_end": 24,
+      "hook_leak_30s": 26,
+      "cliff_at_s": 49,
+      "cliff_pct": 6.1,
+      "slide_per_min": 4.2
+    },
+    {
       "id": "Vzx0CNlsccE",
       "title": "Master the Art of Conversation: Keep Everyone Hooked on Your Words!",
       "kind": "long",
@@ -1232,9 +1270,9 @@
       "title": "The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol",
       "kind": "explainer short",
       "seconds": 71,
-      "views": 1172,
+      "views": 1174,
       "avg_watch_s": 23,
-      "avg_watch_pct": 33.5,
+      "avg_watch_pct": 33.4,
       "likes_per_100": 2.1,
       "shares": 0,
       "subs_gained": 1,
@@ -1244,7 +1282,7 @@
       "kept_at_50pct": 28,
       "kept_at_end": 7,
       "hook_leak_30s": 67,
-      "slide_per_min": 41.0
+      "slide_per_min": 40.9
     },
     {
       "id": "kddpwG303S8",
