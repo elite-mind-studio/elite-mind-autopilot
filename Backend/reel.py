@@ -301,11 +301,12 @@ Use ONLY facts from this source; every number must appear in it. No invented fac
 SOURCE ({wiki['source']}):
 {source}
 
-Style: a fun, fast, curious explainer for everyone. Open with the question itself as the spoken hook. Then 6-8 shots,
+Style: a fun, fast, curious explainer for everyone, in simple punchy everyday words (say "crashed", not "catastrophic
+mishaps"; never talk about the video itself, e.g. no "punchline"). Open with the question itself as the spoken hook. Then 6-8 shots,
 1-2 short captions each (55-80 spoken words in total), one surprising detail per shot, and a punchy last line.
 Each shot shows a SCENE WITHOUT the mascot (objects, places, diagrams, other people), and the mascot reacts in it.
-Shot fields: "id" "sNN", "image" (what the background scene shows, no text anywhere, leave the lower third fairly
-plain), "fx" (up to 2 of mist, rays, dust, fireflies, bubbles, spray), "move" (push, pull, pan_up, pan_down, drift),
+Shot fields: "id" "sNN", "image" (what the background scene shows, no text anywhere, objects and vehicles never
+have faces or eyes, leave the lower third fairly plain), "fx" (up to 2 of mist, rays, dust, fireflies, bubbles, spray), "move" (push, pull, pan_up, pan_down, drift),
 "pose" (one of {", ".join(POSES)}), "side" ("left" or "right"), "captions" [...], word to stress in *stars*.
 Shot s01 is the hook: "captions": "HOOK".
 
