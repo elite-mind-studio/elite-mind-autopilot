@@ -202,6 +202,127 @@ Return ONLY JSON: {{"shots": [...]}}""")
     }
 
 
+# Each channel's recurring cartoon host: drawn once per pose, background removed, reused in every video so the
+# character looks identical everywhere (the recognisable-mascot trick of the viral 2D fact channels)
+MASCOTS = {
+    "elite": "MAX, the Elite Mind Decoder mascot: a friendly cartoon man in his early 30s with warm brown skin, short neat "
+             "black hair, a short trimmed beard, big glossy expressive eyes, a black suit jacket over a white shirt and a gold tie",
+    "headline": "SCOOP, the Headline Tales mascot: a curious cartoon reporter in his 30s with light tan skin, messy auburn hair, "
+                "big glossy eyes, round glasses, a red baseball cap, a tan trench coat and a small notebook",
+}
+POSES = {
+    "neutral": "standing relaxed with a friendly smile, arms at his sides",
+    "pointing": "pointing to the side with one arm, curious expression",
+    "shocked": "both hands on his cheeks, mouth wide open in shock, eyes huge",
+    "thinking": "one hand on his chin, looking up, thinking hard",
+    "laughing": "laughing with his eyes closed, one hand on his belly",
+    "worried": "biting his nails, worried eyebrows, leaning back a little",
+    "explaining": "one hand raised with an open palm, explaining something, confident smile",
+    "thumbs_up": "giving a big thumbs up, wide happy smile",
+}
+
+
+def mascot_dir(channel: str) -> Path:
+    return PROJECT_ROOT / "channels" / "mascots" / channel
+
+
+def make_mascot(channel: str) -> None:
+    """Draw the channel mascot in every pose (free Kaggle, else Cloudflare), remove the backgrounds, save PNGs."""
+    from PIL import Image
+    from rembg import remove
+
+    out = mascot_dir(channel)
+    out.mkdir(parents=True, exist_ok=True)
+    todo = [p for p in POSES if not (out / f"{p}.png").exists()]
+    if not todo:
+        log(f"[*] {channel} mascot already has all {len(POSES)} poses")
+        return
+    style = STYLE.replace("Vertical 9:16 frame.", "").split("Backgrounds are")[0]
+    prompts = {p: (f"Full body character art of {MASCOTS[channel]}, {POSES[p]}, standing, centered, the whole body visible "
+                   f"from head to shoes, on a plain flat pure white background, no shadow, no floor, no other objects, no text. {style}")
+               for p in todo}
+    raw = {}
+    try:
+        os.environ.setdefault("KAGGLE_IMAGE_KERNEL", "elite-mind-reelgen")
+        import kaggle_images
+
+        if kaggle_images.available():
+            raw = kaggle_images.generate([{"id": p, "prompt": prompts[p], "width": 576, "height": 1024} for p in todo],
+                                         on_log=lambda m, l: log(m), timeout_minutes=90)
+    except Exception as err:
+        log(f"[-] Kaggle mascot run failed: {err}")
+    for pose in todo:
+        data = raw.get(pose)
+        if data is None:
+            import visuals
+
+            visuals.IMAGE_STYLE = ""
+            gen = visuals.ImageGenerator(on_log=lambda m, l: log(m), size=(576, 1024))
+            tmp = out / f"_{pose}.jpg"
+            if not gen.generate(prompts[pose], str(tmp)):
+                log(f"[-] Could not draw the {pose} pose")
+                continue
+            data = tmp.read_bytes()
+            tmp.unlink()
+        cut = remove(Image.open(io.BytesIO(data)).convert("RGB"))
+        cut = cut.crop(cut.getbbox() or (0, 0, cut.width, cut.height))
+        cut.save(out / f"{pose}.png")
+        log(f"[+] {channel} mascot: {pose}")
+
+
+def write_fact(topic: str, channel: str) -> dict:
+    """A 20-35 s 'Can we...? / Why...?' 2D fact Short: the mascot reacts in every shot, facts from Wikipedia only."""
+    from news import wikipedia
+
+    question, _, wiki_title = topic.partition("|| wiki:")
+    wiki = wikipedia((wiki_title or question).strip())
+    if not wiki or len(wiki["text"]) < 800:
+        raise RuntimeError(f"No solid Wikipedia source for {topic!r}")
+    source = wiki["text"][:7000]
+    plan = _chat_json(f"""Write a 22-32 second animated, narrated YouTube Short that answers: {question.strip()}
+Use ONLY facts from this source; every number must appear in it. No invented facts.
+SOURCE ({wiki['source']}):
+{source}
+
+Style: a fun, fast, curious explainer for everyone. Open with the question itself as the spoken hook. Then 6-8 shots,
+1-2 short captions each (55-80 spoken words in total), one surprising detail per shot, and a punchy last line.
+Each shot shows a SCENE WITHOUT the mascot (objects, places, diagrams, other people), and the mascot reacts in it.
+Shot fields: "id" "sNN", "image" (what the background scene shows, no text anywhere, leave the lower third fairly
+plain), "fx" (up to 2 of mist, rays, dust, fireflies, bubbles, spray), "move" (push, pull, pan_up, pan_down, drift),
+"pose" (one of {", ".join(POSES)}), "side" ("left" or "right"), "captions" [...], word to stress in *stars*.
+Shot s01 is the hook: "captions": "HOOK".
+
+Return ONLY JSON: {{"title": "the question", "yt_title": "the question as a title, under 55 characters",
+"hook": "the question, spoken", "hook_keys": ["one key word"], "end": {{"title": "2-3 WORDS", "sub": "a short line"}},
+"description": "2 sentence description", "tags": "comma separated", "ask": "first-comment question starting with 👇",
+"shots": [...]}}""")
+    allowed = re.sub(r"[,\s]", "", source)
+    text = plan["hook"] + " " + " ".join(c for s in plan["shots"] if isinstance(s.get("captions"), list) for c in s["captions"])
+    bad = [n for n in re.findall(r"\d[\d,.]*", text) if n.strip(".,").replace(",", "") not in allowed]
+    if bad:
+        raise RuntimeError(f"Numbers not in the source, not posting: {sorted(set(bad))}")
+    poses = mascot_dir(channel)
+    for i, s in enumerate(plan["shots"]):
+        s.update({"world": False, "cast": []})
+        pose = s.pop("pose", "explaining")
+        pose = pose if (poses / f"{pose}.png").exists() else "neutral"
+        left = s.pop("side", "left" if i % 2 else "right") == "left"
+        s["sprites"] = [{"file": str(poses / f"{pose}.png"), "x": 0.26 if left else 0.74, "y": 0.985, "h": 0.36,
+                         "enter": "pop" if i else "bottom", "anim": "talk", "flip": not left}]
+    plan.update({"sources": [f"{wiki['source']} - {wiki['link']}"], "accent": ACCENT[channel], "narrate": True,
+                 "cast": {}, "people": [], "card": None})
+    return plan
+
+
+def moodboard(plan: dict, run: Path) -> None:
+    """All pictures on one sheet before rendering (a quick look catches a bad picture early)."""
+    files = [str(run / "shots" / f"{s['id']}.png") for s in plan["shots"] if (run / "shots" / f"{s['id']}.png").exists()]
+    if files:
+        subprocess.run([sys.executable, str(KIT / "scripts" / "sheet.py"), *files[:60], "--height", "260", "--cols", "10",
+                        "--out", str(run / "moodboard.jpg")], check=False)
+        log(f"[+] Mood board: {run / 'moodboard.jpg'}")
+
+
 def make_pictures(plan: dict, run: Path, kind: str) -> None:
     """Episodes: one free Kaggle batch for every shot, then Cloudflare for gaps. Reels: Cloudflare."""
     sys.path.insert(0, str(KIT / "scripts"))
@@ -261,6 +382,9 @@ def main() -> None:
     profile, kind = args[0], args[1]
     opt = lambda name: args[args.index(name) + 1] if name in args else ""
     channel = "headline" if profile.startswith("headline") else "elite"
+    if kind == "mascot":
+        make_mascot(channel)
+        return
     if opt("--resume"):
         # Pick up a stopped run: keep its script and the pictures already made
         run = Path(opt("--resume")).resolve()
@@ -273,20 +397,25 @@ def main() -> None:
         plan, run, slug = new_plan(topic, kind, channel)
     env = {**os.environ, "PYTHONUTF8": "1", "MONEYPRINTER_BACKEND": str(PROJECT_ROOT / "Backend"),
            "REEL_SIZE": "1920x1080" if kind == "whatif" else "1080x1920"}
+    if kind == "fact":
+        env["REEL_CAP_Y"] = "0.56"  # captions above the mascot in the lower third
     os.environ.update(env)
     make_pictures(plan, run, kind)
+    moodboard(plan, run)
     subprocess.run([sys.executable, str(KIT / "scripts" / "voice.py"), str(run / "plan.json")], check=True, env=env)
     subprocess.run([sys.executable, str(KIT / "scripts" / "build.py"), str(run / "plan.json")], check=True, env=env)
     finish(plan, run, slug, kind, profile, topic, opt, args, env)
 
 
 def new_plan(topic: str, kind: str, channel: str):
-    plan = write_reel(topic, channel) if kind == "reel" else write_whatif(topic, channel)
+    if kind == "fact" and not any(mascot_dir(channel).glob("*.png")):
+        make_mascot(channel)
+    plan = {"reel": write_reel, "whatif": write_whatif, "fact": write_fact}[kind](topic, channel)
     plan["topic"] = topic
     plan.update({"style": STYLE.replace("Vertical 9:16 frame", "Horizontal 16:9 frame" if kind == "whatif" else "Vertical 9:16 frame"),
                  "voice": VOICE, "music": {"key": "D", "bpm": 78, "mood": "eerie"}, "refs": {},
                  "cast_sheet": ""})
-    slug = f"{'wi' if kind == 'whatif' else 'rl'}_{datetime.utcnow():%Y%m%d}_{_slug(plan['title'])}"
+    slug = f"{dict(whatif='wi', reel='rl', fact='fc')[kind]}_{datetime.utcnow():%Y%m%d}_{_slug(plan['title'])}"
     run = PROJECT_ROOT / "reels" / slug
     run.mkdir(parents=True, exist_ok=True)
     (run / "plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")

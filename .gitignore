@@ -50,4 +50,5 @@ Backend/openai_key.txt
 # Locally rendered reels (too big for git)
 channels/*/approved/rl*.mp4
 channels/*/approved/wi*.mp4
+channels/*/approved/fc*.mp4
 reels/

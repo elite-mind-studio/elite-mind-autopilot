@@ -29,6 +29,7 @@ dependencies = [
     "soundfile>=0.14.0",
     "kaggle>=2.2.5",
     "faster-whisper>=1.0",
+    "rembg>=2.0.60",
 ]
 
 [dependency-groups]
