@@ -178,6 +178,9 @@ Earlier chapters: {"; ".join(c['name'] for c in outline['chapters'][:i]) or "non
 About 250-280 spoken words in this chapter: 13-15 shots with exactly 2 captions each, each caption 8-13 words.
 Second person and present tense ONLY: the narrator talks TO the viewer ("You open the door. You hear..."). Never use
 "I", "me" or "my" for the main character. Keep the story moving: a new event, discovery or twist every few shots.
+Write CONCRETE, vivid moments, never abstract lines: say exactly what happens and what someone thinks or says
+(e.g. "Your boss smiles at you. In his head: 'He's gone by Friday.'"), with real stakes for you (money, a job,
+a friendship, danger), simple everyday words, and a cliffhanger in the last shot of the chapter.
 Cast keys available: {", ".join(cast)}. YOU is: {cast['YOU']}
 {SHOT_RULES}
 Return ONLY JSON: {{"shots": [...]}}""")
