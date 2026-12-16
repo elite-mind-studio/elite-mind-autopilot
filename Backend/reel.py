@@ -67,6 +67,20 @@ def _chat_json(prompt: str) -> dict:
     raise RuntimeError("The writer did not return usable JSON")
 
 
+def normalize_captions(plan: dict) -> dict:
+    """The writer sometimes returns a shot's captions as one string instead of a list: narration then spoke it
+    letter by letter. Every shot except the hook gets a clean list of non-empty lines."""
+    for s in plan.get("shots", []):
+        c = s.get("captions")
+        if c == "HOOK":
+            continue
+        if isinstance(c, str):
+            c = [x.strip() for x in re.split(r"(?<=[.!?])\s+", c) if x.strip()]
+        s["captions"] = [str(x).strip() for x in (c or []) if str(x).strip() and re.search(r"[A-Za-z0-9]", str(x))]
+    plan["shots"] = [s for s in plan.get("shots", []) if s.get("captions")]
+    return plan
+
+
 def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")[:40]
 
@@ -131,7 +145,7 @@ Return ONLY JSON: {{"title": "...", "yt_title": "curious YouTube title under 60 
 "end": {{"title": "2-4 WORDS", "sub": "PLACE  ·  YEAR"}}, "cast": {{"NAME": "description", "SETTING": "description"}},
 "people": ["NAME", ...], "description": "2-3 sentence YouTube description with the key facts",
 "tags": "comma separated", "ask": "one first-comment question starting with 👇", "shots": [...]}}"""
-    plan = _chat_json(prompt)
+    plan = normalize_captions(_chat_json(prompt))
     # The hook is spoken over the first shot; it must not come back as a caption
     for s in plan["shots"]:
         if isinstance(s.get("captions"), list):
@@ -299,6 +313,7 @@ Return ONLY JSON: {{"title": "the question", "yt_title": "the question as a titl
 "hook": "the question, spoken", "hook_keys": ["one key word"], "end": {{"title": "2-3 WORDS", "sub": "a short line"}},
 "description": "2 sentence description", "tags": "comma separated", "ask": "first-comment question starting with 👇",
 "shots": [...]}}""")
+    plan = normalize_captions(plan)
     allowed = re.sub(r"[,\s]", "", source)
     text = plan["hook"] + " " + " ".join(c for s in plan["shots"] if isinstance(s.get("captions"), list) for c in s["captions"])
     bad = [n for n in re.findall(r"\d[\d,.]*", text) if n.strip(".,").replace(",", "") not in allowed]
@@ -391,7 +406,8 @@ def main() -> None:
     if opt("--resume"):
         # Pick up a stopped run: keep its script and the pictures already made
         run = Path(opt("--resume")).resolve()
-        plan = json.loads((run / "plan.json").read_text(encoding="utf-8"))
+        plan = normalize_captions(json.loads((run / "plan.json").read_text(encoding="utf-8")))
+        (run / "plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")
         topic, slug = plan.get("topic", ""), run.name
         log(f"[+] Resuming {slug}: {len(list((run / 'shots').glob('*.png')))}/{len(plan['shots'])} pictures already made")
     else:
@@ -413,7 +429,7 @@ def main() -> None:
 def new_plan(topic: str, kind: str, channel: str):
     if kind == "fact" and not any(mascot_dir(channel).glob("*.png")):
         make_mascot(channel)
-    plan = {"reel": write_reel, "whatif": write_whatif, "fact": write_fact}[kind](topic, channel)
+    plan = normalize_captions({"reel": write_reel, "whatif": write_whatif, "fact": write_fact}[kind](topic, channel))
     plan["topic"] = topic
     plan.update({"style": STYLE.replace("Vertical 9:16 frame", "Horizontal 16:9 frame" if kind == "whatif" else "Vertical 9:16 frame"),
                  "voice": VOICE, "music": {"key": "D", "bpm": 78, "mood": "eerie"}, "refs": {},
