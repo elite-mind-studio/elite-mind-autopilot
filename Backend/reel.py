@@ -205,8 +205,8 @@ Return ONLY JSON: {{"shots": [...]}}""")
 # Each channel's recurring cartoon host: drawn once per pose, background removed, reused in every video so the
 # character looks identical everywhere (the recognisable-mascot trick of the viral 2D fact channels)
 MASCOTS = {
-    "elite": "MAX, the Elite Mind Decoder mascot: a friendly cartoon man in his early 30s with warm brown skin, short neat "
-             "black hair, a short trimmed beard, big glossy expressive eyes, a black suit jacket over a white shirt and a gold tie",
+    "elite": "MAX, the Elite Mind Decoder mascot: a friendly, slim, athletic cartoon man in his early 30s with warm brown skin, short neat "
+             "black hair, a short trimmed beard, big glossy expressive eyes, no glasses, a black suit jacket over a white shirt and a gold tie",
     "headline": "SCOOP, the Headline Tales mascot: a curious cartoon reporter in his 30s with light tan skin, messy auburn hair, "
                 "big glossy eyes, round glasses, a red baseball cap, a tan trench coat and a small notebook",
 }
