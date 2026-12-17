@@ -1,15 +1,15 @@
 {
-  "summary": "The most successful videos tend to have attention-grabbing hooks, focus on specific social power psychology topics such as earning respect, and are concise in length, while the less successful ones often fail to capture viewers' attention from the start and may be too long or slow-paced. By analyzing the performance of different videos, it's possible to identify patterns and strategies for creating more engaging and effective content.",
+  "summary": "The most successful videos are those with hooks that grab the viewer's attention, such as 'I bet you didn't know this', and topics related to social power, psychology, and personal finance, with a mix of explainers and series shorts performing well. On the other hand, videos with slow pacing, lackluster hooks, or unengaging topics tend to lose viewers quickly, with some experiencing significant drops in the first 30 seconds or at specific points in the video.",
   "script_tips": [
-    "Start with a hook that grabs viewers' attention within the first few seconds, such as a provocative statement or question.",
-    "Keep the pacing of the video engaging, with a mix of interesting information and concise explanations to maintain viewer interest.",
-    "Aim for a video length of around 60-90 seconds, as this seems to be a sweet spot for keeping viewers engaged without overwhelming them.",
-    "End the video with a thought-provoking statement or call to action to encourage viewers to like, comment, and subscribe."
+    "Start with a hook that grabs the viewer's attention, such as 'I bet you didn't know this' or a thought-provoking question",
+    "Keep the pacing engaging, with a mix of interesting facts, examples, and explanations to maintain viewer interest",
+    "Aim for a length of 60-90 seconds for explainers and series shorts, as these tend to perform well in terms of viewer retention",
+    "End with a strong call-to-action or a thought-provoking question to encourage viewers to engage with the content and share it with others"
   ],
   "topic_tips": [
-    "Focus on topics related to social power psychology, such as earning respect, building confidence, and navigating complex social situations.",
-    "Choose topics that are relevant and relatable to the target audience, such as everyday situations or common challenges.",
-    "Use attention-grabbing titles that incorporate keywords and phrases, such as '5 Sneaky Mind Tricks' or 'How to Stay Calm Under Pressure'."
+    "Focus on topics related to social power, psychology, and personal finance, as these tend to resonate with viewers and encourage engagement",
+    "Use titles that are informative, yet attention-grabbing, such as '5 Sneaky Supermarket Mind Tricks That Make You Spend More' or '7 Silent Psychology Tricks That Instantly Earn You Respect'",
+    "Consider creating series shorts or explainers that build on previous topics or introduce new concepts, as these can help to establish a loyal viewer base and encourage repeat views"
   ],
   "more_like": [
     "How to Stay Calm When Family Pushes Your Buttons This Thanksgiving",
@@ -17,15 +17,15 @@
     "7 Silent Psychology Tricks That Instantly Earn You Respect"
   ],
   "less_like": [
-    "The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol",
+    "Why Some People Never Call Family: The Psychology Behind Social Silence",
     "Discipline Trumps Motivation: The Secret to Success #Shorts",
-    "Why Some People Never Call Family: The Psychology Behind Social Silence"
+    "5 Illegal-Feeling Body Language Hacks That Make People Respect You"
   ],
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "avg_watch_pct_by_kind": {
-    "explainer short": 56.1,
+    "explainer short": 56.2,
     "series short": 49.7,
-    "long": 40.0
+    "long": 40.3
   },
   "videos": [
     {
@@ -275,6 +275,27 @@
       "kept_at_end": 50
     },
     {
+      "id": "Hg8A9DnE80g",
+      "title": "Everyone in the Room Gave the Wrong Answer. Would You Go Along? #shorts",
+      "kind": "explainer short",
+      "seconds": 73,
+      "views": 26,
+      "avg_watch_s": 50,
+      "avg_watch_pct": 68.9,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 82,
+      "kept_at_50pct": 64,
+      "kept_at_end": 64,
+      "hook_leak_30s": 36,
+      "cliff_at_s": 73,
+      "cliff_pct": 9.1,
+      "slide_per_min": 12.5
+    },
+    {
       "id": "ctHQxh_0aKY",
       "title": "This Famous Socrates Quote Is Fake",
       "kind": "explainer short",
@@ -313,25 +334,6 @@
       "kept_at_end": 28
     },
     {
-      "id": "Hg8A9DnE80g",
-      "title": "Everyone in the Room Gave the Wrong Answer. Would You Go Along? #shorts",
-      "kind": "explainer short",
-      "seconds": 73,
-      "views": 22,
-      "avg_watch_s": 48,
-      "avg_watch_pct": 65.9,
-      "likes_per_100": 0.0,
-      "shares": 0,
-      "subs_gained": 0,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 80,
-      "kept_at_50pct": 60,
-      "kept_at_end": 60,
-      "hook_leak_30s": 40,
-      "slide_per_min": 13.7
-    },
-    {
       "id": "d7uh2Hru3cI",
       "title": "5 Illegal-Feeling Eye-Contact Hacks to Instantly Boost Your Charisma",
       "kind": "explainer short",
@@ -353,9 +355,9 @@
       "title": "3 Illegal-Feeling Eye Contact Hacks That Instantly Boost Your Charisma",
       "kind": "explainer short",
       "seconds": 88,
-      "views": 1289,
+      "views": 1290,
       "avg_watch_s": 56,
-      "avg_watch_pct": 64.7,
+      "avg_watch_pct": 64.6,
       "likes_per_100": 2.5,
       "shares": 1,
       "subs_gained": 8,
@@ -365,7 +367,7 @@
       "kept_at_50pct": 57,
       "kept_at_end": 33,
       "hook_leak_30s": 23,
-      "slide_per_min": 54.3
+      "slide_per_min": 54.2
     },
     {
       "id": "WV2JgalzcrA",
@@ -657,6 +659,25 @@
       "kept_at_end": 10
     },
     {
+      "id": "WODHV6NXO80",
+      "title": "Silent Signals: 5 New Cues",
+      "kind": "explainer short",
+      "seconds": 72,
+      "views": 168,
+      "avg_watch_s": 38,
+      "avg_watch_pct": 53,
+      "likes_per_100": 3.6,
+      "shares": 1,
+      "subs_gained": 3,
+      "hook": "I bet you didn't know this.",
+      "topic": "A follow-up to our Short '7 Silent Signals That Make People Respect You Before You Speak', which is taking off: go deeper on the same idea with new points, grounded in a different real study, book or person; open by naming the idea so the viewer knows it's the sequel",
+      "kept_at_10pct": 102,
+      "kept_at_50pct": 47,
+      "kept_at_end": 27,
+      "hook_leak_30s": 51,
+      "slide_per_min": 51.9
+    },
+    {
       "id": "VajmppNsUTE",
       "title": "3 Eye Contact Hacks to Instantly Boost Your Confidence on Camera",
       "kind": "explainer short",
@@ -865,7 +886,7 @@
       "seconds": 88,
       "views": 283,
       "avg_watch_s": 44,
-      "avg_watch_pct": 50.4,
+      "avg_watch_pct": 50.1,
       "likes_per_100": 1.1,
       "shares": 2,
       "subs_gained": 0,
@@ -916,25 +937,6 @@
       "cliff_at_s": 54,
       "cliff_pct": 3.9,
       "slide_per_min": 53.0
-    },
-    {
-      "id": "WODHV6NXO80",
-      "title": "Silent Signals: 5 New Cues",
-      "kind": "explainer short",
-      "seconds": 72,
-      "views": 131,
-      "avg_watch_s": 35,
-      "avg_watch_pct": 49.8,
-      "likes_per_100": 3.8,
-      "shares": 1,
-      "subs_gained": 3,
-      "hook": "I bet you didn't know this.",
-      "topic": "A follow-up to our Short '7 Silent Signals That Make People Respect You Before You Speak', which is taking off: go deeper on the same idea with new points, grounded in a different real study, book or person; open by naming the idea so the viewer knows it's the sequel",
-      "kept_at_10pct": 101,
-      "kept_at_50pct": 43,
-      "kept_at_end": 23,
-      "hook_leak_30s": 55,
-      "slide_per_min": 50.5
     },
     {
       "id": "G8tYhGSZXsQ",
@@ -1153,7 +1155,7 @@
       "title": "4 Hidden Mind Traps That Make Even Geniuses Lose Money Fast",
       "kind": "explainer short",
       "seconds": 68,
-      "views": 1011,
+      "views": 1013,
       "avg_watch_s": 25,
       "avg_watch_pct": 36.8,
       "likes_per_100": 0.2,
@@ -1165,7 +1167,7 @@
       "kept_at_50pct": 26,
       "kept_at_end": 18,
       "hook_leak_30s": 71,
-      "slide_per_min": 36.5
+      "slide_per_min": 36.9
     },
     {
       "id": "AN-pim5ZK7k",
@@ -1187,6 +1189,27 @@
       "cliff_at_s": 39,
       "cliff_pct": 4.0,
       "slide_per_min": 57.1
+    },
+    {
+      "id": "52FS4tErEeM",
+      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
+      "kind": "long",
+      "seconds": 546,
+      "views": 101,
+      "avg_watch_s": 193,
+      "avg_watch_pct": 35.4,
+      "likes_per_100": 5.9,
+      "shares": 15,
+      "subs_gained": 2,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 66,
+      "kept_at_50pct": 28,
+      "kept_at_end": 25,
+      "hook_leak_30s": 25,
+      "cliff_at_s": 49,
+      "cliff_pct": 6.0,
+      "slide_per_min": 4.1
     },
     {
       "id": "74Idl5wofJs",
@@ -1229,27 +1252,6 @@
       "cliff_at_s": 34,
       "cliff_pct": 3.0,
       "slide_per_min": 42.7
-    },
-    {
-      "id": "52FS4tErEeM",
-      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
-      "kind": "long",
-      "seconds": 546,
-      "views": 100,
-      "avg_watch_s": 188,
-      "avg_watch_pct": 34.5,
-      "likes_per_100": 6.0,
-      "shares": 15,
-      "subs_gained": 2,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 65,
-      "kept_at_50pct": 27,
-      "kept_at_end": 24,
-      "hook_leak_30s": 26,
-      "cliff_at_s": 49,
-      "cliff_pct": 6.1,
-      "slide_per_min": 4.2
     },
     {
       "id": "Vzx0CNlsccE",
