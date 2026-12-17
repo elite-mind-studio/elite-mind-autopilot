@@ -1,0 +1,31 @@
+FORMAT: short
+SUBJECT: Brandolini's law (Alberto Brandolini, 2013): it is easier to win an argument against a hundred experts than against one person who never doubts himself, because debunking nonsense takes far more energy than making it up; the lesson: know when to stop arguing
+TITLE: 100 EXPERTS VS 1 FOOL
+VOICE: calm
+TONE: tense
+CAST: minimal clean 3D scenes with smooth faceless mannequin figures on dark teal: a very long table with a hundred mannequins seated in two rows, lit by soft cyan light; a mannequin standing at the head of the table presenting papers; small glowing light bulbs above the experts' heads; a single mannequin in a red cap with crossed arms facing away; floating glowing panels showing a bar chart, a document and a stopwatch (no readable text); dark studio floor with a pink glow
+CUE: Brandolini's law | BRANDOLINI'S LAW
+CUE: no reply at all | NO REPLY
+GRAPHIC: 0 | {"type": "title", "kicker": "LAWS OF HUMAN NATURE", "title": "100 Experts<br>vs 1 Fool", "stamp": "WHO WINS?"}
+GRAPHIC: 3 | {"type": "chart", "title": "Brandolini's Law", "sub": "ENERGY NEEDED", "prefix": "", "suffix": "x", "points": [["MAKING IT UP", 1], ["DEBUNKING IT", 10]]}
+PUBLISH_AT: 2026-12-18T16:30:00Z
+YT_TITLE: Why You Can't Win an Argument With Some People
+THUMB_WORD: 1 FOOL
+TAGS: brandolini's law, bullshit asymmetry principle, how to win an argument, arguing with people, psychology, critical thinking, laws of human nature, elite mind decoder
+DESCRIPTION: Why is it easier to convince a hundred experts than one person who never doubts himself? Brandolini's law, coined in 2013 by Italian programmer Alberto Brandolini, says the energy needed to refute nonsense is an order of magnitude bigger than the energy needed to produce it. Experts argue to find the truth. Some people argue so they don't lose.
+SOURCE: Wikipedia, Brandolini's law - https://en.wikipedia.org/wiki/Brandolini%27s_law
+ASK: 👇 Be honest: have you ever argued with someone who would never admit they were wrong?
+
+It's easier to win an argument against a hundred experts than against one man who never doubts himself. Here's why.
+
+Picture a hundred experts at one long table. You make your case. They ask for proof. You show it. And they change their minds. To an expert, being wrong just means learning something new.
+
+Now swap them for one man who is sure he's always right. You show him data. Logic. Real examples. He shrugs. "Nah. That's stupid."
+
+There's a name for this. Brandolini's law. In 2013, an Italian programmer named Alberto Brandolini put it simply: the energy needed to debunk nonsense is far bigger than the energy needed to make it up.
+
+A wrong claim takes seconds to say. Fixing it can take an hour of sources and patience.
+
+And notice: he never says "it depends." The expert argues to find the truth. He argues so he doesn't lose.
+
+So the smart move isn't to argue harder. It's to know when to stop. Sometimes the strongest reply is no reply at all.
