@@ -480,10 +480,13 @@ def main() -> None:
     if kind == "build":
         env.update({"REEL_STAMP_FONT": "Inter.ttf", "REEL_STAMP_SIZE": "96"})  # big chunky step labels
     os.environ.update(env)
-    make_pictures(plan, run, kind)
-    moodboard(plan, run)
-    subprocess.run([sys.executable, str(KIT / "scripts" / "voice.py"), str(run / "plan.json")], check=True, env=env)
-    subprocess.run([sys.executable, str(KIT / "scripts" / "build.py"), str(run / "plan.json")], check=True, env=env)
+    if opt("--resume") and (run / "video.mp4").exists():
+        log("[+] Already rendered: going straight to the upload")
+    else:
+        make_pictures(plan, run, kind)
+        moodboard(plan, run)
+        subprocess.run([sys.executable, str(KIT / "scripts" / "voice.py"), str(run / "plan.json")], check=True, env=env)
+        subprocess.run([sys.executable, str(KIT / "scripts" / "build.py"), str(run / "plan.json")], check=True, env=env)
     finish(plan, run, slug, kind, profile, topic, opt, args, env)
 
 
