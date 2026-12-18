@@ -361,7 +361,8 @@ def write_build(topic: str, channel: str) -> dict:
 
 The format, exactly: the viewer builds the thing from nothing. Every step is a PROBLEM then a FIX:
 "You want to <goal>. But <real problem>. So you add <part>. This is the <part name>."
-11-15 steps, each one shot with 1-2 short captions (grade-5 words, plain English, no jargon without explaining it).
+10-13 steps (60-95 seconds in total), each one shot with 1-2 short captions (grade-5 words, plain English, no jargon
+without explaining it).
 It ends with: "Congratulations. You've just built <the thing>." Real engineering only: use ONLY facts from the
 source; every number must appear in it; never invent a part or how it works.
 SOURCE:
@@ -372,7 +373,9 @@ clearly visible, a cutaway when the part is inside; no text), "label" (the new p
 "move" (push, pull, pan_up, pan_down, drift), "fx" (up to 1 of dust, rays, mist, spray), "captions" [...], the key word in
 *stars*. Shot s01 is the hook: "captions": "HOOK" (the hook is the first "You want to..." line, spoken).
 
-Return ONLY JSON: {{"title": "How a <thing> works", "yt_title": "curious title under 55 characters, e.g. How a Car Actually Works",
+Return ONLY JSON: {{"object": "ONE exact look for the thing, kept identical in every picture: type, color, size, and the
+camera angle (e.g. 'a white compact sedan seen from the left side at eye level')",
+"title": "How a <thing> works", "yt_title": "curious title of 30-55 characters, e.g. How a Car Actually Works",
 "hook": "You want to ...", "hook_keys": ["key word"], "end": {{"title": "2-3 WORDS", "sub": "a short line"}},
 "description": "2 sentence description", "tags": "comma separated", "ask": "first-comment question starting with 👇",
 "shots": [...]}}""")
@@ -382,8 +385,11 @@ Return ONLY JSON: {{"title": "How a <thing> works", "yt_title": "curious title u
     bad = [n for n in re.findall(r"\d[\d,.]*", text) if n.strip(".,").replace(",", "") not in allowed]
     if bad:
         raise RuntimeError(f"Numbers not in the source, not posting: {sorted(set(bad))}")
+    obj = str(plan.get("object", "")).strip()
     for s in plan["shots"]:
         s.update({"world": False, "cast": []})
+        if obj:  # the same object in every step, so the viewer watches ONE thing grow
+            s["image"] = f"{obj}. {s.get('image', '')}"
         if s.get("label"):
             s["stamp"] = str(s.pop("label"))[:22]
     plan.update({"sources": sources, "accent": ACCENT[channel], "narrate": True, "cast": {}, "people": [],
