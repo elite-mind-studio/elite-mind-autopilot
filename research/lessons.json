@@ -1,15 +1,15 @@
 {
-  "summary": "The most successful videos are those with hooks that grab the viewer's attention, such as 'I bet you didn't know this', and topics related to social power, psychology, and personal finance, with a mix of explainers and series shorts performing well. On the other hand, videos with slow pacing, lackluster hooks, or unengaging topics tend to lose viewers quickly, with some experiencing significant drops in the first 30 seconds or at specific points in the video.",
+  "summary": "The most successful videos are those with engaging hooks, such as 'I bet you didn't know this,' and topics related to earning respect, money habits, and psychology tricks, which tend to have higher watch percentages and likes. In contrast, videos with slower pacing, less attention-grabbing hooks, and topics that may not resonate as strongly with the audience tend to perform poorly, with significant viewer drop-off in the first 30 seconds or at specific cliff points.",
   "script_tips": [
-    "Start with a hook that grabs the viewer's attention, such as 'I bet you didn't know this' or a thought-provoking question",
-    "Keep the pacing engaging, with a mix of interesting facts, examples, and explanations to maintain viewer interest",
-    "Aim for a length of 60-90 seconds for explainers and series shorts, as these tend to perform well in terms of viewer retention",
-    "End with a strong call-to-action or a thought-provoking question to encourage viewers to engage with the content and share it with others"
+    "Start with a hook that grabs the viewer's attention, such as 'I bet you didn't know this' or a thought-provoking question.",
+    "Keep the pacing of the video engaging, with a mix of interesting facts and concise explanations to maintain viewer interest.",
+    "Aim for a video length between 60-90 seconds, as these tend to have higher watch percentages and engagement.",
+    "End the video with a memorable takeaway or a call to action to encourage viewers to like, comment, or subscribe."
   ],
   "topic_tips": [
-    "Focus on topics related to social power, psychology, and personal finance, as these tend to resonate with viewers and encourage engagement",
-    "Use titles that are informative, yet attention-grabbing, such as '5 Sneaky Supermarket Mind Tricks That Make You Spend More' or '7 Silent Psychology Tricks That Instantly Earn You Respect'",
-    "Consider creating series shorts or explainers that build on previous topics or introduce new concepts, as these can help to establish a loyal viewer base and encourage repeat views"
+    "Choose topics that are closely related to social power psychology, respect, and money habits, as these tend to resonate strongly with the audience.",
+    "Select topics that have a clear, actionable takeaway or a surprising fact that will pique the viewer's interest.",
+    "Consider using titles that include phrases like 'Silent Signals' or 'Psychology Tricks' to create a sense of intrigue and curiosity."
   ],
   "more_like": [
     "How to Stay Calm When Family Pushes Your Buttons This Thanksgiving",
@@ -17,15 +17,15 @@
     "7 Silent Psychology Tricks That Instantly Earn You Respect"
   ],
   "less_like": [
-    "Why Some People Never Call Family: The Psychology Behind Social Silence",
     "Discipline Trumps Motivation: The Secret to Success #Shorts",
+    "Why Some People Never Call Family: The Psychology Behind Social Silence",
     "5 Illegal-Feeling Body Language Hacks That Make People Respect You"
   ],
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "avg_watch_pct_by_kind": {
     "explainer short": 56.2,
     "series short": 49.7,
-    "long": 40.3
+    "long": 40.2
   },
   "videos": [
     {
@@ -210,10 +210,10 @@
       "title": "4 Timeless Money Secrets from The Richest Man in Babylon 🚀💰",
       "kind": "explainer short",
       "seconds": 62,
-      "views": 77,
+      "views": 78,
       "avg_watch_s": 44,
       "avg_watch_pct": 71.9,
-      "likes_per_100": 7.8,
+      "likes_per_100": 7.7,
       "shares": 1,
       "subs_gained": 0,
       "hook": "I have a question for you.",
@@ -566,7 +566,7 @@
       "title": "Why Working Hard Isn t Enough to Become Rich v1",
       "kind": "explainer short",
       "seconds": 49,
-      "views": 46,
+      "views": 47,
       "avg_watch_s": 27,
       "avg_watch_pct": 56.9,
       "likes_per_100": 0.0,
@@ -659,25 +659,6 @@
       "kept_at_end": 10
     },
     {
-      "id": "WODHV6NXO80",
-      "title": "Silent Signals: 5 New Cues",
-      "kind": "explainer short",
-      "seconds": 72,
-      "views": 168,
-      "avg_watch_s": 38,
-      "avg_watch_pct": 53,
-      "likes_per_100": 3.6,
-      "shares": 1,
-      "subs_gained": 3,
-      "hook": "I bet you didn't know this.",
-      "topic": "A follow-up to our Short '7 Silent Signals That Make People Respect You Before You Speak', which is taking off: go deeper on the same idea with new points, grounded in a different real study, book or person; open by naming the idea so the viewer knows it's the sequel",
-      "kept_at_10pct": 102,
-      "kept_at_50pct": 47,
-      "kept_at_end": 27,
-      "hook_leak_30s": 51,
-      "slide_per_min": 51.9
-    },
-    {
       "id": "VajmppNsUTE",
       "title": "3 Eye Contact Hacks to Instantly Boost Your Confidence on Camera",
       "kind": "explainer short",
@@ -697,6 +678,25 @@
       "cliff_at_s": 59,
       "cliff_pct": 3.2,
       "slide_per_min": 55.4
+    },
+    {
+      "id": "WODHV6NXO80",
+      "title": "Silent Signals: 5 New Cues",
+      "kind": "explainer short",
+      "seconds": 72,
+      "views": 172,
+      "avg_watch_s": 37,
+      "avg_watch_pct": 52.1,
+      "likes_per_100": 3.5,
+      "shares": 1,
+      "subs_gained": 3,
+      "hook": "I bet you didn't know this.",
+      "topic": "A follow-up to our Short '7 Silent Signals That Make People Respect You Before You Speak', which is taking off: go deeper on the same idea with new points, grounded in a different real study, book or person; open by naming the idea so the viewer knows it's the sequel",
+      "kept_at_10pct": 101,
+      "kept_at_50pct": 45,
+      "kept_at_end": 26,
+      "hook_leak_30s": 52,
+      "slide_per_min": 51.8
     },
     {
       "id": "lYKxN-1yq_o",
@@ -884,7 +884,7 @@
       "title": "7 Silent Signals That Make People Respect You Before You Speak",
       "kind": "explainer short",
       "seconds": 88,
-      "views": 283,
+      "views": 284,
       "avg_watch_s": 44,
       "avg_watch_pct": 50.1,
       "likes_per_100": 1.1,
@@ -1195,12 +1195,12 @@
       "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
       "kind": "long",
       "seconds": 546,
-      "views": 101,
-      "avg_watch_s": 193,
-      "avg_watch_pct": 35.4,
+      "views": 102,
+      "avg_watch_s": 191,
+      "avg_watch_pct": 35.1,
       "likes_per_100": 5.9,
       "shares": 15,
-      "subs_gained": 2,
+      "subs_gained": 3,
       "hook": "",
       "topic": "",
       "kept_at_10pct": 66,
@@ -1208,8 +1208,8 @@
       "kept_at_end": 25,
       "hook_leak_30s": 25,
       "cliff_at_s": 49,
-      "cliff_pct": 6.0,
-      "slide_per_min": 4.1
+      "cliff_pct": 5.9,
+      "slide_per_min": 4.0
     },
     {
       "id": "74Idl5wofJs",
