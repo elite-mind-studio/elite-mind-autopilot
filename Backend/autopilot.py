@@ -229,6 +229,7 @@ def build_payload(topic: str, upload: bool, video_format: str = "short") -> dict
         "ytTitle": yt_title,
         "playlist": options.get("playlist", ""),
         "commentAsk": options.get("ask", ""),
+        "outro": options.get("outro", ""),  # "|| Outro: ..." replaces the spoken ending
         "layout": options.get("layout", "").lower(),  # "versus" = do-this-not-that split screen
         "series": series,
         "format": "short",

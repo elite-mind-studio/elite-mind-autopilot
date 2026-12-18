@@ -285,9 +285,14 @@ def generate_script(
             if part < parts and series.get("next")
             else "This is the final part: end with a strong one-sentence takeaway that sums up the whole series."
         )
+        # "The 48 Laws of Power Explained": one law per part, explained to protect the viewer, never to manipulate
+        law_rule = ("Explain this ONE law in plain words: what it means, one well-documented historical example "
+                    "(the kind Robert Greene uses in The 48 Laws of Power; only real, checkable history), how it shows "
+                    "up in everyday life today, and how to recognise and protect yourself when someone uses it on you. "
+                    "Never tell the viewer to manipulate, deceive or hurt anyone. Do not quote the book word for word.")
         prompt += f"""
             This video is PART {part} OF {parts} of the series "{series['title']}".
-            This part covers: {series.get('episode') or video_subject}. Cover exactly 3 items in it.
+            This part covers: {series.get('episode') or video_subject}. {law_rule if "law" in series['title'].lower() else "Cover exactly 3 items in it."}
             The opening line should mention it is part {part} of {parts}.
             {recap}
             {ending}

@@ -356,8 +356,10 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
     if series and series["part"] < series["parts"]:
         # Series parts end with a reason to follow instead of the generic outro
         call_to_action = (
-            f"Follow Elite Mind Decoder so you don't miss Part {series['part'] + 1} tomorrow!"
+            f"Follow Elite Mind Decoder for more explanations. Part {series['part'] + 1} is tomorrow!"
         )
+    elif series:
+        call_to_action = "Follow Elite Mind Decoder for more explanations."
     # Long videos: the description's one-tap subscribe link is clickable there (not in Shorts)
     if video_format == "long" and os.getenv("YOUTUBE_SUBSCRIBE_LINK", "").strip():
         call_to_action = f"{call_to_action} Tap the subscribe link in the description.".strip()
@@ -369,6 +371,9 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
     if data.get("longTeaser") and video_format == "short":
         call_to_action = ("That's just one part of the story. The full video is linked right below, "
                           "or tap my channel name, it's the newest video there.")
+    # A topic can fix its own outro ("|| Outro: Follow Elite Mind Decoder for more explanations.")
+    if data.get("outro") and video_format == "short":
+        call_to_action = data["outro"]
     if call_to_action:
         script = f"{script.rstrip().rstrip('.')}. {call_to_action}"
     # Kept for the learning loop (autopilot records the hook of each posted video)
