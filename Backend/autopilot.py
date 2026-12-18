@@ -408,6 +408,8 @@ def run_video(
             uploaded.append(message)
 
     payload = build_payload(topic, upload, video_format)
+    if topic.startswith("The 48 Laws of Power"):
+        use_stick_figures()
     if teaser:
         payload["longTeaser"] = {"id": teaser["id"], "title": teaser["title"]}
     # End on a specific promise: the next topic in the same queue ("Coming up next: ...")
@@ -490,6 +492,29 @@ def _teaser_target(max_age_hours: float = 48) -> Optional[dict]:
         print(f"[+] This Short is a teaser for the long video {record['id']}: {title}", flush=True)
         return {"id": record["id"], "title": title, "topic": topic}
     return None
+
+
+STICK_STYLE = (
+    "clean hand-drawn stick figure animation still, simple black stick figures with round heads and expressive faces, "
+    "thick smooth lines, flat soft colors only for a few key objects (gold crowns, red capes, coins, scrolls), plain warm "
+    "off-white paper background, minimal props, like a popular animated explainer channel, vertical composition with "
+    "the action in the center, no text, no letters"
+)
+
+
+def use_stick_figures() -> None:
+    """The 48 Laws of Power series is drawn as stick-figure animation (owner, Dec 18 2026): every law's story
+    (kings, rivals, courtiers, crowds) reads instantly in simple drawings."""
+    import visuals
+
+    os.environ["IMAGE_STYLE"] = STICK_STYLE
+    visuals.IMAGE_STYLE = STICK_STYLE
+    os.environ["IMAGE_PROMPT_KIND"] = "Simple stick figure animation scene on off-white paper"
+    os.environ["STORY_CHARACTER"] = ""
+    os.environ["STORY_CHARACTER_LOOK"] = ""
+    os.environ["STORY_CHARACTER_LOOK_SHORT"] = ""
+    os.environ["PARALLAX"] = "false"  # flat drawings: a gentle zoom, not a 3D depth effect
+    print("[+] Stick-figure style for The 48 Laws of Power", flush=True)
 
 
 def _record_history(record: dict) -> None:
