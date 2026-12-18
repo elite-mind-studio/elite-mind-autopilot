@@ -302,6 +302,7 @@ def post(name: str, script_path: Path, video: Path, long_url: str = "") -> str:
             try:
                 from thumbnail_ai import make as ai_thumbnail
 
+                (ROOT / "channels" / name / "videos").mkdir(parents=True, exist_ok=True)  # new profiles have no folder yet
                 custom = Path(ai_thumbnail(
                     title, str(ROOT / "channels" / name / "videos" / f"{spec['slug']}_ai_thumb.jpg"),
                     context=f"{spec.get('subject', '')} {spec.get('description', '')}",
