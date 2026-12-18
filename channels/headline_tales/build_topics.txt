@@ -1,0 +1,17 @@
+# Build-it-step-by-step engineering Shorts: "You want X. But problem. So you add Y." (checked against Wikipedia)
+How a car works: build a car from nothing, engine, pistons, crankshaft, gearbox, brakes, radiator || wiki: Car; Internal combustion engine
+How an airplane flies: build a plane, wings and lift, engines, flaps, tail, landing gear || wiki: Airplane; Lift (force)
+How a submarine dives and surfaces: ballast tanks, pressure hull, periscope, air || wiki: Submarine
+How an elevator works: cables, counterweight, motor, safety brakes || wiki: Elevator
+How a refrigerator keeps food cold: refrigerant, compressor, coils || wiki: Refrigerator; Vapor-compression refrigeration
+How a skyscraper stands up: foundations, steel frame, elevators, wind dampers || wiki: Skyscraper
+How a dam makes electricity: reservoir, penstock, turbines, generators || wiki: Hydroelectricity
+How a suspension bridge holds up: towers, main cables, hangers, deck || wiki: Suspension bridge
+How a jet engine works: fan, compressor, combustion chamber, turbine || wiki: Jet engine
+How a toilet flushes: tank, siphon, trap, sewer || wiki: Flush toilet
+How a bank vault is built: thick walls, time locks, alarms || wiki: Bank vault
+How a rocket reaches space: fuel, oxidizer, nozzle, stages || wiki: Rocket; Multistage rocket
+How a lighthouse warns ships: lamp, Fresnel lens, rotation || wiki: Lighthouse; Fresnel lens
+How a nuclear power plant works: fuel rods, control rods, steam, turbines, cooling towers || wiki: Nuclear power plant
+How an air conditioner cools a room: refrigerant, evaporator, condenser, fan || wiki: Air conditioning
+How a cruise ship floats: hull, buoyancy, ballast, propellers || wiki: Cruise ship; Buoyancy

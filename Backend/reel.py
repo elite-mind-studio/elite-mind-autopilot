@@ -333,6 +333,64 @@ Return ONLY JSON: {{"title": "the question", "yt_title": "the question as a titl
     return plan
 
 
+BUILD_STYLE = ("clean low-poly 3D render like a simple engineering game, soft daylight, bright friendly colors, toy-like "
+               "models, cutaway views that show the inside parts where useful, plain sky or plain studio background, "
+               "the same object growing step by step, vertical composition with the object in the center, no text, no letters")
+
+
+def write_build(topic: str, channel: str) -> dict:
+    """
+    The build-it-up format ("You want X. But <problem>. So you <fix>. This is the <part>."), for engineering in plain
+    English: by the end the viewer has 'built' a car, a plane or a dam and understands how it works. Facts from the
+    topic's Wikipedia article(s) only.
+    """
+    from news import wikipedia
+
+    thing, _, wiki_titles = topic.partition("|| wiki:")
+    texts, sources = [], []
+    for title in [t.strip() for t in (wiki_titles or thing).split(";") if t.strip()][:2]:
+        wiki = wikipedia(title)
+        if wiki and len(wiki["text"]) > 1200:
+            texts.append(wiki["text"][:6000])
+            sources.append(f"{wiki['source']} - {wiki['link']}")
+    if not texts:
+        raise RuntimeError(f"No solid Wikipedia source for {topic!r}")
+    source = "\n\n".join(texts)
+    plan = _chat_json(f"""Write a 60-100 second animated, narrated YouTube Short in the "build it step by step" format about:
+{thing.strip()}
+
+The format, exactly: the viewer builds the thing from nothing. Every step is a PROBLEM then a FIX:
+"You want to <goal>. But <real problem>. So you add <part>. This is the <part name>."
+11-15 steps, each one shot with 1-2 short captions (grade-5 words, plain English, no jargon without explaining it).
+It ends with: "Congratulations. You've just built <the thing>." Real engineering only: use ONLY facts from the
+source; every number must appear in it; never invent a part or how it works.
+SOURCE:
+{source}
+
+Shot fields: "id" "sNN", "image" (the SAME object at this stage of the build, growing step by step, with the new part
+clearly visible, a cutaway when the part is inside; no text), "label" (the new part in 1-3 words, e.g. "THE RADIATOR"),
+"move" (push, pull, pan_up, pan_down, drift), "fx" (up to 1 of dust, rays, mist, spray), "captions" [...], the key word in
+*stars*. Shot s01 is the hook: "captions": "HOOK" (the hook is the first "You want to..." line, spoken).
+
+Return ONLY JSON: {{"title": "How a <thing> works", "yt_title": "curious title under 55 characters, e.g. How a Car Actually Works",
+"hook": "You want to ...", "hook_keys": ["key word"], "end": {{"title": "2-3 WORDS", "sub": "a short line"}},
+"description": "2 sentence description", "tags": "comma separated", "ask": "first-comment question starting with 👇",
+"shots": [...]}}""")
+    plan = normalize_captions(plan)
+    allowed = re.sub(r"[,\s]", "", source)
+    text = plan["hook"] + " " + " ".join(c for s in plan["shots"] for c in (s["captions"] if isinstance(s["captions"], list) else []))
+    bad = [n for n in re.findall(r"\d[\d,.]*", text) if n.strip(".,").replace(",", "") not in allowed]
+    if bad:
+        raise RuntimeError(f"Numbers not in the source, not posting: {sorted(set(bad))}")
+    for s in plan["shots"]:
+        s.update({"world": False, "cast": []})
+        if s.get("label"):
+            s["stamp"] = str(s.pop("label"))[:22]
+    plan.update({"sources": sources, "accent": ACCENT[channel], "narrate": True, "cast": {}, "people": [],
+                 "card": None, "build_style": True})
+    return plan
+
+
 def moodboard(plan: dict, run: Path) -> None:
     """All pictures on one sheet before rendering (a quick look catches a bad picture early)."""
     files = [str(run / "shots" / f"{s['id']}.png") for s in plan["shots"] if (run / "shots" / f"{s['id']}.png").exists()]
@@ -419,6 +477,8 @@ def main() -> None:
            "REEL_SIZE": "1920x1080" if kind == "whatif" else "1080x1920"}
     if kind == "fact":
         env["REEL_CAP_Y"] = "0.56"  # captions above the mascot in the lower third
+    if kind == "build":
+        env.update({"REEL_STAMP_FONT": "Inter.ttf", "REEL_STAMP_SIZE": "96"})  # big chunky step labels
     os.environ.update(env)
     make_pictures(plan, run, kind)
     moodboard(plan, run)
@@ -430,12 +490,14 @@ def main() -> None:
 def new_plan(topic: str, kind: str, channel: str):
     if kind == "fact" and not any(mascot_dir(channel).glob("*.png")):
         make_mascot(channel)
-    plan = normalize_captions({"reel": write_reel, "whatif": write_whatif, "fact": write_fact}[kind](topic, channel))
+    plan = normalize_captions({"reel": write_reel, "whatif": write_whatif, "fact": write_fact,
+                               "build": write_build}[kind](topic, channel))
     plan["topic"] = topic
-    plan.update({"style": STYLE.replace("Vertical 9:16 frame", "Horizontal 16:9 frame" if kind == "whatif" else "Vertical 9:16 frame"),
+    plan.update({"style": BUILD_STYLE if kind == "build" else
+                 STYLE.replace("Vertical 9:16 frame", "Horizontal 16:9 frame" if kind == "whatif" else "Vertical 9:16 frame"),
                  "voice": VOICE, "music": {"key": "D", "bpm": 78, "mood": "eerie"}, "refs": {},
                  "cast_sheet": ""})
-    slug = f"{dict(whatif='wi', reel='rl', fact='fc')[kind]}_{datetime.utcnow():%Y%m%d}_{_slug(plan['title'])}"
+    slug = f"{dict(whatif='wi', reel='rl', fact='fc', build='bd')[kind]}_{datetime.utcnow():%Y%m%d}_{_slug(plan['title'])}"
     run = PROJECT_ROOT / "reels" / slug
     run.mkdir(parents=True, exist_ok=True)
     (run / "plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False), encoding="utf-8")

@@ -30,6 +30,8 @@ BLOCK = re.compile(
 FALLBACK = {
     "elite": ["psychology", "selfimprovement", "bodylanguage", "mindset", "confidence", "darkpsychology",
               "psychologyfacts", "humanbehavior", "socialskills", "selfrespect", "stoicism", "emotionalintelligence"],
+    "engineering": ["engineering", "howitworks", "science", "explained", "mechanicalengineering", "physics",
+                    "stem", "education", "howthingswork", "learning", "technology", "didyouknow"],
     "headline": ["truecrime", "mystery", "history", "aviation", "heist", "truestory", "unsolvedmysteries",
                  "documentary", "crime", "conartist", "planecrash", "historyfacts"],
 }
