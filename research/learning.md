@@ -1,22 +1,22 @@
-# What our own videos teach us - 2026-12-18
+# What our own videos teach us - 2026-12-19
 
-The most successful videos are those with engaging hooks, such as 'I bet you didn't know this,' and topics related to earning respect, money habits, and psychology tricks, which tend to have higher watch percentages and likes. In contrast, videos with slower pacing, less attention-grabbing hooks, and topics that may not resonate as strongly with the audience tend to perform poorly, with significant viewer drop-off in the first 30 seconds or at specific cliff points.
+The most successful videos are those that have engaging hooks, are concise and to the point, and cover topics related to social power psychology, such as earning respect and manipulating conversations. On the other hand, videos with weak hooks, slow pacing, and less relevant topics tend to lose viewers quickly and have lower engagement.
 
 ## Average % watched by format
-- explainer short: 56.2%
+- explainer short: 56.1%
 - series short: 49.7%
-- long: 40.2%
+- long: 40.0%
 
 ## Script tips
-- Start with a hook that grabs the viewer's attention, such as 'I bet you didn't know this' or a thought-provoking question.
-- Keep the pacing of the video engaging, with a mix of interesting facts and concise explanations to maintain viewer interest.
-- Aim for a video length between 60-90 seconds, as these tend to have higher watch percentages and engagement.
-- End the video with a memorable takeaway or a call to action to encourage viewers to like, comment, or subscribe.
+- Start with a strong hook that grabs the viewer's attention within the first 10 seconds, such as 'I bet you didn't know this' or a thought-provoking question.
+- Keep the pacing fast and engaging, with a mix of interesting facts and concise explanations to maintain viewer interest throughout the video.
+- Aim for a length of 60-90 seconds, as videos within this range tend to have higher watch percentages and engagement.
+- End with a memorable takeaway or call-to-action to encourage viewers to like, comment, and subscribe.
 
 ## Topic tips
-- Choose topics that are closely related to social power psychology, respect, and money habits, as these tend to resonate strongly with the audience.
-- Select topics that have a clear, actionable takeaway or a surprising fact that will pique the viewer's interest.
-- Consider using titles that include phrases like 'Silent Signals' or 'Psychology Tricks' to create a sense of intrigue and curiosity.
+- Focus on topics related to social power psychology, such as body language, conversation skills, and earning respect, as these tend to be more engaging and relevant to the target audience.
+- Use attention-grabbing titles that include action words or phrases, such as 'Instantly Earn Respect' or 'Silent Signals That Make People Respect You'
+- Explore topics that are backed by real studies or expert opinions, as this adds credibility and interest to the content.
 
 ## More like
 - How to Stay Calm When Family Pushes Your Buttons This Thanksgiving
@@ -24,8 +24,8 @@ The most successful videos are those with engaging hooks, such as 'I bet you did
 - 7 Silent Psychology Tricks That Instantly Earn You Respect
 
 ## Less like
-- Discipline Trumps Motivation: The Secret to Success #Shorts
 - Why Some People Never Call Family: The Psychology Behind Social Silence
+- Discipline Trumps Motivation: The Secret to Success #Shorts
 - 5 Illegal-Feeling Body Language Hacks That Make People Respect You
 
 ## Videos (best watch % first)
@@ -49,11 +49,12 @@ The most successful videos are those with engaging hooks, such as 'I bet you did
 | [This Famous Socrates Quote Is Fake](https://youtu.be/ctHQxh_0aKY) | explainer short | 21 | 68.4% (62s) | 114% / 64% / 29% | +1 |
 | [Why Almost Every Price Ends in .99](https://youtu.be/enjz1JTkYQ4) | explainer short | 578 | 67.7% (35s) | 121% / 63% / 28% | +1 |
 | [5 Illegal-Feeling Eye-Contact Hacks to Instantly Boost Your Charisma](https://youtu.be/d7uh2Hru3cI) | explainer short | 145 | 65.0% (17s) | 126% / 59% / 31% | +0 |
-| [3 Illegal-Feeling Eye Contact Hacks That Instantly Boost Your Charisma](https://youtu.be/Y0PAx--o7fw) | explainer short | 1290 | 64.6% (56s) | 102% / 57% / 33% | +8 |
+| [3 Illegal-Feeling Eye Contact Hacks That Instantly Boost Your Charisma](https://youtu.be/Y0PAx--o7fw) | explainer short | 1291 | 64.6% (56s) | 102% / 57% / 33% | +8 |
 | [4 Timeless Old-Money Rules the Rich Still Live By](https://youtu.be/WV2JgalzcrA) | explainer short | 159 | 64.5% (41s) | 113% / 61% / 27% | +2 |
 | [The 7 Levels of Manipulation (Most People Only Spot the First Two) #shorts](https://youtu.be/uXVEshAiRp8) | explainer short | 119 | 64.5% (79s) | 76% / 61% / 55% | +1 |
 | [4 Things the Ultra-Rich Never Waste Money On – Shocking Money Hacks!](https://youtu.be/A-pPM2WxEp4) | explainer short | 89 | 64.5% (41s) | 105% / 68% / 15% | +1 |
 | [Psychology tricks to control any room (Part 4/4): Eye contact, names and leading the conversation (t](https://youtu.be/to9YHOwUz5s) | series short | 57 | 62.4% (37s) | 103% / 58% / 22% | +0 |
+| [3 Body Language Signals That Read as Confidence](https://youtu.be/rnLVFVneqQ8) | explainer short | 43 | 62.4% (44s) | 108% / 54% / 23% | +0 |
 | [Why Las Vegas Casinos Have No Clocks or Windows](https://youtu.be/UdJu7YiqOT4) | explainer short | 108 | 59.2% (31s) | 113% / 58% / 28% | +0 |
 | [4 Silent Secrets: 4 Ways to Instantly Boost Your Charisma!](https://youtu.be/2HmsHbn3Eok) | explainer short | 44 | 59.0% (39s) | 91% / 64% / 32% | +0 |
 | [Plutarch Said Cleopatra's Real Weapon Was Her Voice](https://youtu.be/vjUM9k_ut6w) | explainer short | 40 | 58.0% (31s) | 116% / 63% / 26% | +0 |
@@ -82,6 +83,7 @@ The most successful videos are those with engaging hooks, such as 'I bet you did
 | [6 Sneaky Money Habits Keeping You Broke](https://youtu.be/G8tYhGSZXsQ) | explainer short | 604 | 49.2% (72s) | 90% / 41% / 26% | +5 |
 | [7 Pricing Tricks Stores Use](https://youtu.be/nbn940uE_y8) | explainer short | 326 | 47.1% (80s) | 79% / 39% / 31% | +2 |
 | [Never Explain Yourself to These 5 Types of People](https://youtu.be/BM-KUKN9avA) | explainer short | 1116 | 46.2% (61s) | 80% / 41% / 19% | +1 |
+| [Silent Signals: 5 New Cues](https://youtu.be/rhzJ5Dmtxw0) | explainer short | 20 | 45.8% (32s) | 91% / 36% / 18% | +0 |
 | [Test Your Confidence: What Would You Do in These 3 Situations? #shorts](https://youtu.be/w-crrMTyh5c) | explainer short | 228 | 45.4% (55s) | 78% / 43% / 17% | +2 |
 | [Psychology tricks to control any room (Part 1/5): First impressions](https://youtu.be/h-zS09wLJNI) | series short | 69 | 45.2% (32s) | 88% / 38% / 15% | +1 |
 | [The Placebo Effect, Explained in 60 Seconds](https://youtu.be/07H1UvFfzPQ) | explainer short | 131 | 42.0% (27s) | 83% / 35% / 18% | +1 |
@@ -92,11 +94,11 @@ The most successful videos are those with engaging hooks, such as 'I bet you did
 | [5 Surprising Reasons Your Salary Never Feels Enough – Must-Watch Money Hacks!](https://youtu.be/CL9F0ijZscI) | explainer short | 128 | 37.8% (27s) | 88% / 29% / 10% | +0 |
 | [4 Hidden Mind Traps That Make Even Geniuses Lose Money Fast](https://youtu.be/IraYHURtERM) | explainer short | 1013 | 36.8% (25s) | 83% / 26% / 18% | +0 |
 | [Socrates' Money Rule That Rich People Follow](https://youtu.be/AN-pim5ZK7k) | explainer short | 42 | 36.0% (22s) | 84% / 32% / 4% | +0 |
-| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 102 | 35.1% (191s) | 66% / 28% / 25% | +3 |
 | [Socrates' Rule for People Who Hurt You](https://youtu.be/74Idl5wofJs) | explainer short | 22 | 34.9% (24s) | 77% / 31% / 15% | +0 |
 | [4 Body Language Hacks That Instantly Earn Respect 🚀](https://youtu.be/lXFeWwou4Lc) | explainer short | 78 | 34.8% (27s) | 64% / 33% / 12% | +0 |
+| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 103 | 34.7% (189s) | 65% / 28% / 25% | +3 |
 | [Master the Art of Conversation: Keep Everyone Hooked on Your Words!](https://youtu.be/Vzx0CNlsccE) | long | 25 | 34.1% (102s) | -% / -% / -% | +0 |
-| [The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol](https://youtu.be/FRtJM_5pMBs) | explainer short | 1174 | 33.4% (23s) | 73% / 28% / 7% | +1 |
+| [The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol](https://youtu.be/FRtJM_5pMBs) | explainer short | 1175 | 33.4% (23s) | 73% / 28% / 7% | +1 |
 | [Psychology tricks to control any room (Part 3/5): Voice and silence](https://youtu.be/kddpwG303S8) | series short | 750 | 32.8% (25s) | 78% / 28% / 5% | +3 |
 | [Speak like you own the room (Part 4/5): Speak slower, sound richer](https://youtu.be/Q-vEGCwvlG0) | series short | 103 | 30.8% (19s) | 72% / 24% / 7% | +0 |
 | [A Stranger Texts You: "$800 Tonight or I Send Your Photos." Do This Instead #shorts](https://youtu.be/o8FaqU4rdtc) | explainer short | 44 | 30.3% (26s) | 61% / 25% / 4% | +0 |

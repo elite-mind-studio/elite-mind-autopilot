@@ -1,15 +1,15 @@
 {
-  "summary": "The most successful videos are those with engaging hooks, such as 'I bet you didn't know this,' and topics related to earning respect, money habits, and psychology tricks, which tend to have higher watch percentages and likes. In contrast, videos with slower pacing, less attention-grabbing hooks, and topics that may not resonate as strongly with the audience tend to perform poorly, with significant viewer drop-off in the first 30 seconds or at specific cliff points.",
+  "summary": "The most successful videos are those that have engaging hooks, are concise and to the point, and cover topics related to social power psychology, such as earning respect and manipulating conversations. On the other hand, videos with weak hooks, slow pacing, and less relevant topics tend to lose viewers quickly and have lower engagement.",
   "script_tips": [
-    "Start with a hook that grabs the viewer's attention, such as 'I bet you didn't know this' or a thought-provoking question.",
-    "Keep the pacing of the video engaging, with a mix of interesting facts and concise explanations to maintain viewer interest.",
-    "Aim for a video length between 60-90 seconds, as these tend to have higher watch percentages and engagement.",
-    "End the video with a memorable takeaway or a call to action to encourage viewers to like, comment, or subscribe."
+    "Start with a strong hook that grabs the viewer's attention within the first 10 seconds, such as 'I bet you didn't know this' or a thought-provoking question.",
+    "Keep the pacing fast and engaging, with a mix of interesting facts and concise explanations to maintain viewer interest throughout the video.",
+    "Aim for a length of 60-90 seconds, as videos within this range tend to have higher watch percentages and engagement.",
+    "End with a memorable takeaway or call-to-action to encourage viewers to like, comment, and subscribe."
   ],
   "topic_tips": [
-    "Choose topics that are closely related to social power psychology, respect, and money habits, as these tend to resonate strongly with the audience.",
-    "Select topics that have a clear, actionable takeaway or a surprising fact that will pique the viewer's interest.",
-    "Consider using titles that include phrases like 'Silent Signals' or 'Psychology Tricks' to create a sense of intrigue and curiosity."
+    "Focus on topics related to social power psychology, such as body language, conversation skills, and earning respect, as these tend to be more engaging and relevant to the target audience.",
+    "Use attention-grabbing titles that include action words or phrases, such as 'Instantly Earn Respect' or 'Silent Signals That Make People Respect You'",
+    "Explore topics that are backed by real studies or expert opinions, as this adds credibility and interest to the content."
   ],
   "more_like": [
     "How to Stay Calm When Family Pushes Your Buttons This Thanksgiving",
@@ -17,15 +17,15 @@
     "7 Silent Psychology Tricks That Instantly Earn You Respect"
   ],
   "less_like": [
-    "Discipline Trumps Motivation: The Secret to Success #Shorts",
     "Why Some People Never Call Family: The Psychology Behind Social Silence",
+    "Discipline Trumps Motivation: The Secret to Success #Shorts",
     "5 Illegal-Feeling Body Language Hacks That Make People Respect You"
   ],
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "avg_watch_pct_by_kind": {
-    "explainer short": 56.2,
+    "explainer short": 56.1,
     "series short": 49.7,
-    "long": 40.2
+    "long": 40.0
   },
   "videos": [
     {
@@ -355,7 +355,7 @@
       "title": "3 Illegal-Feeling Eye Contact Hacks That Instantly Boost Your Charisma",
       "kind": "explainer short",
       "seconds": 88,
-      "views": 1290,
+      "views": 1291,
       "avg_watch_s": 56,
       "avg_watch_pct": 64.6,
       "likes_per_100": 2.5,
@@ -450,6 +450,27 @@
       "cliff_at_s": 55,
       "cliff_pct": 5.5,
       "slide_per_min": 41.7
+    },
+    {
+      "id": "rnLVFVneqQ8",
+      "title": "3 Body Language Signals That Read as Confidence",
+      "kind": "explainer short",
+      "seconds": 72,
+      "views": 43,
+      "avg_watch_s": 44,
+      "avg_watch_pct": 62.4,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "I’m going to show you the two body positions Black used before board meetings and stage entrances.",
+      "topic": "A Short on Amy Cuddy’s power posing research plus later replication debate, focused on posture, stance, and how people read confidence signals. || Title: 3 Body Language Signals That Read as Confidence",
+      "kept_at_10pct": 108,
+      "kept_at_50pct": 54,
+      "kept_at_end": 23,
+      "hook_leak_30s": 42,
+      "cliff_at_s": 70,
+      "cliff_pct": 7.7,
+      "slide_per_min": 64.1
     },
     {
       "id": "UdJu7YiqOT4",
@@ -996,6 +1017,27 @@
       "slide_per_min": 25.5
     },
     {
+      "id": "rhzJ5Dmtxw0",
+      "title": "Silent Signals: 5 New Cues",
+      "kind": "explainer short",
+      "seconds": 71,
+      "views": 20,
+      "avg_watch_s": 32,
+      "avg_watch_pct": 45.8,
+      "likes_per_100": 5.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "I bet you didn't know this.",
+      "topic": "A follow-up to our Short 'Silent Signals: 5 New Cues', which is taking off: go deeper on the same idea with new points, grounded in a different real study, book or person; open by naming the idea so the viewer knows it's the sequel",
+      "kept_at_10pct": 91,
+      "kept_at_50pct": 36,
+      "kept_at_end": 18,
+      "hook_leak_30s": 64,
+      "cliff_at_s": 63,
+      "cliff_pct": 9.1,
+      "slide_per_min": 64.0
+    },
+    {
       "id": "w-crrMTyh5c",
       "title": "Test Your Confidence: What Would You Do in These 3 Situations? #shorts",
       "kind": "explainer short",
@@ -1191,27 +1233,6 @@
       "slide_per_min": 57.1
     },
     {
-      "id": "52FS4tErEeM",
-      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
-      "kind": "long",
-      "seconds": 546,
-      "views": 102,
-      "avg_watch_s": 191,
-      "avg_watch_pct": 35.1,
-      "likes_per_100": 5.9,
-      "shares": 15,
-      "subs_gained": 3,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 66,
-      "kept_at_50pct": 28,
-      "kept_at_end": 25,
-      "hook_leak_30s": 25,
-      "cliff_at_s": 49,
-      "cliff_pct": 5.9,
-      "slide_per_min": 4.0
-    },
-    {
       "id": "74Idl5wofJs",
       "title": "Socrates' Rule for People Who Hurt You",
       "kind": "explainer short",
@@ -1254,6 +1275,27 @@
       "slide_per_min": 42.7
     },
     {
+      "id": "52FS4tErEeM",
+      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
+      "kind": "long",
+      "seconds": 546,
+      "views": 103,
+      "avg_watch_s": 189,
+      "avg_watch_pct": 34.7,
+      "likes_per_100": 5.8,
+      "shares": 17,
+      "subs_gained": 3,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 65,
+      "kept_at_50pct": 28,
+      "kept_at_end": 25,
+      "hook_leak_30s": 25,
+      "cliff_at_s": 49,
+      "cliff_pct": 5.8,
+      "slide_per_min": 4.0
+    },
+    {
       "id": "Vzx0CNlsccE",
       "title": "Master the Art of Conversation: Keep Everyone Hooked on Your Words!",
       "kind": "long",
@@ -1272,7 +1314,7 @@
       "title": "The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol",
       "kind": "explainer short",
       "seconds": 71,
-      "views": 1174,
+      "views": 1175,
       "avg_watch_s": 23,
       "avg_watch_pct": 33.4,
       "likes_per_100": 2.1,
@@ -1283,8 +1325,8 @@
       "kept_at_10pct": 73,
       "kept_at_50pct": 28,
       "kept_at_end": 7,
-      "hook_leak_30s": 67,
-      "slide_per_min": 40.9
+      "hook_leak_30s": 68,
+      "slide_per_min": 41.0
     },
     {
       "id": "kddpwG303S8",

@@ -2,6 +2,9 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
+United Airlines Flight 232, the DC-10 that lost all hydraulics and was landed by improvisation alone || wiki: United Airlines Flight 232
+Özcan and Mehmet? no—The Maze prison escape, the breakout plan that used a hidden tunnel and stunned authorities || wiki: Maze Prison escape
+The wreck of Pan Am Flight 7, the missing airliner that was found decades later with a mystery still attached || wiki: Pan Am Flight 7
 The Dunbar Armored robbery: the insider who planned a perfect cash heist in Los Angeles || wiki: Dunbar Armored robbery
 The Loomis Fargo robbery: a vault guard drove off with 17 million dollars || wiki: 1997 Loomis Fargo & Company robbery
 The United California Bank burglary: the safecrackers who flew in from Ohio || wiki: United California Bank burglary
