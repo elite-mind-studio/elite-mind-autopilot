@@ -1,29 +1,29 @@
 {
-  "summary": "The most successful videos are those that have engaging hooks, are concise and to the point, and cover topics related to social power psychology, such as earning respect and manipulating conversations. On the other hand, videos with weak hooks, slow pacing, and less relevant topics tend to lose viewers quickly and have lower engagement.",
+  "summary": "The most successful videos are those with engaging hooks, relevant topics, and concise lengths, such as 'How to Stay Calm When Family Pushes Your Buttons This Thanksgiving' and '5 Sneaky Supermarket Mind Tricks That Make You Spend More', which have high watch percentages and likes. In contrast, videos with poor hooks, slow pacing, or uninteresting topics, such as 'Never Look Down When You Break Eye Contact. Do This Instead' and 'Discipline Trumps Motivation: The Secret to Success #Shorts', have low engagement and high drop-off rates.",
   "script_tips": [
-    "Start with a strong hook that grabs the viewer's attention within the first 10 seconds, such as 'I bet you didn't know this' or a thought-provoking question.",
-    "Keep the pacing fast and engaging, with a mix of interesting facts and concise explanations to maintain viewer interest throughout the video.",
-    "Aim for a length of 60-90 seconds, as videos within this range tend to have higher watch percentages and engagement.",
-    "End with a memorable takeaway or call-to-action to encourage viewers to like, comment, and subscribe."
+    "Start with a hook that grabs the viewer's attention, such as 'I bet you didn't know this' or a thought-provoking question, to increase engagement and reduce drop-off in the first 30 seconds.",
+    "Keep the pacing concise and engaging, with a mix of interesting facts and practical tips, to maintain viewer interest throughout the video.",
+    "Aim for a video length of 60-90 seconds, as this seems to be the sweet spot for engagement and watch time, with many successful videos falling within this range.",
+    "End with a call-to-action or a thought-provoking question to encourage viewers to engage with the content and increase the likelihood of re-watches and shares."
   ],
   "topic_tips": [
-    "Focus on topics related to social power psychology, such as body language, conversation skills, and earning respect, as these tend to be more engaging and relevant to the target audience.",
-    "Use attention-grabbing titles that include action words or phrases, such as 'Instantly Earn Respect' or 'Silent Signals That Make People Respect You'",
-    "Explore topics that are backed by real studies or expert opinions, as this adds credibility and interest to the content."
+    "Focus on topics that are relevant and interesting to the target audience, such as social power psychology, body language, and manipulation, which have proven to be popular and engaging.",
+    "Use attention-grabbing titles that include keywords and phrases, such as 'mind tricks' and 'psychology hacks', to increase click-through rates and engagement.",
+    "Explore topics that offer practical tips and advice, such as 'How to Stay Calm When Family Pushes Your Buttons This Thanksgiving', which have proven to be popular and shareable."
   ],
   "more_like": [
     "How to Stay Calm When Family Pushes Your Buttons This Thanksgiving",
     "5 Sneaky Supermarket Mind Tricks That Make You Spend More",
-    "7 Silent Psychology Tricks That Instantly Earn You Respect"
+    "The 8-Page Playbook They Use to Control People #shorts"
   ],
   "less_like": [
-    "Why Some People Never Call Family: The Psychology Behind Social Silence",
+    "Never Look Down When You Break Eye Contact. Do This Instead",
     "Discipline Trumps Motivation: The Secret to Success #Shorts",
-    "5 Illegal-Feeling Body Language Hacks That Make People Respect You"
+    "Socrates Warned Us: The Best Speaker Beats the Smartest Person in the Room"
   ],
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "avg_watch_pct_by_kind": {
-    "explainer short": 56.1,
+    "explainer short": 55.6,
     "series short": 49.7,
     "long": 40.0
   },
@@ -321,7 +321,7 @@
       "title": "Why Almost Every Price Ends in .99",
       "kind": "explainer short",
       "seconds": 53,
-      "views": 578,
+      "views": 579,
       "avg_watch_s": 35,
       "avg_watch_pct": 67.7,
       "likes_per_100": 1.4,
@@ -332,6 +332,27 @@
       "kept_at_10pct": 121,
       "kept_at_50pct": 63,
       "kept_at_end": 28
+    },
+    {
+      "id": "rnLVFVneqQ8",
+      "title": "3 Body Language Signals That Read as Confidence",
+      "kind": "explainer short",
+      "seconds": 72,
+      "views": 54,
+      "avg_watch_s": 47,
+      "avg_watch_pct": 65.8,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "I’m going to show you the two body positions Black used before board meetings and stage entrances.",
+      "topic": "A Short on Amy Cuddy’s power posing research plus later replication debate, focused on posture, stance, and how people read confidence signals. || Title: 3 Body Language Signals That Read as Confidence",
+      "kept_at_10pct": 110,
+      "kept_at_50pct": 61,
+      "kept_at_end": 26,
+      "hook_leak_30s": 35,
+      "cliff_at_s": 70,
+      "cliff_pct": 6.5,
+      "slide_per_min": 67.2
     },
     {
       "id": "d7uh2Hru3cI",
@@ -450,27 +471,6 @@
       "cliff_at_s": 55,
       "cliff_pct": 5.5,
       "slide_per_min": 41.7
-    },
-    {
-      "id": "rnLVFVneqQ8",
-      "title": "3 Body Language Signals That Read as Confidence",
-      "kind": "explainer short",
-      "seconds": 72,
-      "views": 43,
-      "avg_watch_s": 44,
-      "avg_watch_pct": 62.4,
-      "likes_per_100": 0.0,
-      "shares": 0,
-      "subs_gained": 0,
-      "hook": "I’m going to show you the two body positions Black used before board meetings and stage entrances.",
-      "topic": "A Short on Amy Cuddy’s power posing research plus later replication debate, focused on posture, stance, and how people read confidence signals. || Title: 3 Body Language Signals That Read as Confidence",
-      "kept_at_10pct": 108,
-      "kept_at_50pct": 54,
-      "kept_at_end": 23,
-      "hook_leak_30s": 42,
-      "cliff_at_s": 70,
-      "cliff_pct": 7.7,
-      "slide_per_min": 64.1
     },
     {
       "id": "UdJu7YiqOT4",
@@ -905,7 +905,7 @@
       "title": "7 Silent Signals That Make People Respect You Before You Speak",
       "kind": "explainer short",
       "seconds": 88,
-      "views": 284,
+      "views": 285,
       "avg_watch_s": 44,
       "avg_watch_pct": 50.1,
       "likes_per_100": 1.1,
@@ -1279,10 +1279,10 @@
       "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
       "kind": "long",
       "seconds": 546,
-      "views": 103,
+      "views": 109,
       "avg_watch_s": 189,
       "avg_watch_pct": 34.7,
-      "likes_per_100": 5.8,
+      "likes_per_100": 5.5,
       "shares": 17,
       "subs_gained": 3,
       "hook": "",
@@ -1314,7 +1314,7 @@
       "title": "The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol",
       "kind": "explainer short",
       "seconds": 71,
-      "views": 1175,
+      "views": 1176,
       "avg_watch_s": 23,
       "avg_watch_pct": 33.4,
       "likes_per_100": 2.1,
@@ -1424,6 +1424,20 @@
       "kept_at_10pct": 68,
       "kept_at_50pct": 16,
       "kept_at_end": 5
+    },
+    {
+      "id": "kiTtpcES2A8",
+      "title": "Never Look Down When You Break Eye Contact. Do This Instead",
+      "kind": "explainer short",
+      "seconds": 65,
+      "views": 23,
+      "avg_watch_s": 11,
+      "avg_watch_pct": 17.3,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "I have a question for you.",
+      "topic": "The eye contact rule that makes you look confident: hold eye contact while you finish a sentence, look away to the side (not down) when breaking it, and the triangle gaze for warmth; why looking down reads as submission || Title: Never Look Down When You Break Eye Contact. Do This Instead"
     },
     {
       "id": "iKcbonsKOvM",
