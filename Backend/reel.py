@@ -8,7 +8,7 @@ dark-history-reel skill: elite-mind-studio/reel-kit) and posted through channel.
 
 Pictures: free Cloudflare for reels; free Kaggle GPU in one batch for episodes (about 100+ pictures), then
 Cloudflare for any gaps. OpenAI is used for text and thumbnails only, never for video pictures (owner's rule).
-Narrator: Brian (Microsoft neural voice, free).
+Narrator: Brian on Elite; Headline rotates 8 Microsoft neural voices (free), see HEADLINE_VOICES.
 
     python Backend/reel.py elite_reel reel [--topic "..."] [--publish-at 2026-12-15T20:00:00Z] [--no-upload]
     python Backend/reel.py elite_whatif whatif
@@ -39,6 +39,17 @@ if not (KIT / "scripts" / "build.py").exists():
     KIT = (PROJECT_ROOT.parent / "reel-kit").resolve()
 STYLE = json.loads((KIT / "plan.example.json").read_text(encoding="utf-8"))["style"] if KIT.exists() else ""
 VOICE = {"provider": "edge", "name": os.getenv("REEL_VOICE", "en-US-BrianNeural"), "rate": "-3%"}
+# Headline rotates narrators video to video (men and women, US and UK) instead of one voice for everything
+HEADLINE_VOICES = ["en-US-AndrewNeural", "en-US-AvaNeural", "en-GB-RyanNeural", "en-US-EmmaNeural",
+                   "en-US-ChristopherNeural", "en-GB-SoniaNeural", "en-US-BrianNeural", "en-US-AriaNeural"]
+
+
+def pick_voice(kind: str, channel: str) -> dict:
+    if channel != "headline" or os.getenv("REEL_VOICE"):
+        return VOICE
+    # Moves on one voice per day, and fact and build Shorts on the same day sit half the list apart
+    i = datetime.utcnow().toordinal() + (len(HEADLINE_VOICES) // 2 if kind == "build" else 0)
+    return {**VOICE, "name": HEADLINE_VOICES[i % len(HEADLINE_VOICES)]}
 ACCENT = {"elite": "#F2B33D", "headline": "#F0563A"}
 
 
@@ -504,7 +515,7 @@ def new_plan(topic: str, kind: str, channel: str):
     plan["topic"] = topic
     plan.update({"style": BUILD_STYLE if kind == "build" else
                  STYLE.replace("Vertical 9:16 frame", "Horizontal 16:9 frame" if kind == "whatif" else "Vertical 9:16 frame"),
-                 "voice": VOICE, "music": {"key": "D", "bpm": 78, "mood": "eerie"}, "refs": {},
+                 "voice": pick_voice(kind, channel), "music": {"key": "D", "bpm": 78, "mood": "eerie"}, "refs": {},
                  "cast_sheet": ""})
     slug = f"{dict(whatif='wi', reel='rl', fact='fc', build='bd')[kind]}_{datetime.utcnow():%Y%m%d}_{_slug(plan['title'])}"
     run = PROJECT_ROOT / "reels" / slug
