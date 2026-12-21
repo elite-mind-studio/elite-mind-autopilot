@@ -1,32 +1,32 @@
-# What our own videos teach us - 2026-12-20
+# What our own videos teach us - 2026-12-21
 
-The most successful videos are those with engaging hooks, relevant topics, and concise lengths, such as 'How to Stay Calm When Family Pushes Your Buttons This Thanksgiving' and '5 Sneaky Supermarket Mind Tricks That Make You Spend More', which have high watch percentages and likes. In contrast, videos with poor hooks, slow pacing, or uninteresting topics, such as 'Never Look Down When You Break Eye Contact. Do This Instead' and 'Discipline Trumps Motivation: The Secret to Success #Shorts', have low engagement and high drop-off rates.
+The most successful videos tend to have engaging hooks, focus on practical psychology tips, and are concise in length, whereas the less successful ones often have weak hooks, meandering pacing, and fail to retain viewer interest. By analyzing the metrics, it's possible to identify key factors that contribute to a video's success and apply these insights to future content creation.
 
 ## Average % watched by format
-- explainer short: 55.6%
+- explainer short: 55.5%
 - series short: 49.7%
-- long: 40.0%
+- long: 39.7%
 
 ## Script tips
-- Start with a hook that grabs the viewer's attention, such as 'I bet you didn't know this' or a thought-provoking question, to increase engagement and reduce drop-off in the first 30 seconds.
-- Keep the pacing concise and engaging, with a mix of interesting facts and practical tips, to maintain viewer interest throughout the video.
-- Aim for a video length of 60-90 seconds, as this seems to be the sweet spot for engagement and watch time, with many successful videos falling within this range.
-- End with a call-to-action or a thought-provoking question to encourage viewers to engage with the content and increase the likelihood of re-watches and shares.
+- Start with a strong, curiosity-driven hook that grabs the viewer's attention within the first few seconds
+- Maintain a brisk pace and avoid meandering or overly complex explanations to keep viewers engaged
+- Aim for a video length between 60-90 seconds, as this seems to be the sweet spot for retaining viewer interest
+- End with a thought-provoking statement or a call to action to encourage viewers to rewatch or engage with the content
 
 ## Topic tips
-- Focus on topics that are relevant and interesting to the target audience, such as social power psychology, body language, and manipulation, which have proven to be popular and engaging.
-- Use attention-grabbing titles that include keywords and phrases, such as 'mind tricks' and 'psychology hacks', to increase click-through rates and engagement.
-- Explore topics that offer practical tips and advice, such as 'How to Stay Calm When Family Pushes Your Buttons This Thanksgiving', which have proven to be popular and shareable.
+- Focus on topics that offer practical, actionable advice on psychology, social dynamics, and personal development
+- Use attention-grabbing titles that incorporate phrases like 'I bet you didn't know' or 'You won't believe' to pique viewer interest
+- Explore topics related to respect, body language, and manipulation, as these seem to be particularly popular and engaging for the audience
 
 ## More like
 - How to Stay Calm When Family Pushes Your Buttons This Thanksgiving
 - 5 Sneaky Supermarket Mind Tricks That Make You Spend More
-- The 8-Page Playbook They Use to Control People #shorts
+- 7 Silent Psychology Tricks That Instantly Earn You Respect
 
 ## Less like
-- Never Look Down When You Break Eye Contact. Do This Instead
+- Socrates Said This Right Before They Sentenced Him to Death
 - Discipline Trumps Motivation: The Secret to Success #Shorts
-- Socrates Warned Us: The Best Speaker Beats the Smartest Person in the Room
+- Never Look Down When You Break Eye Contact. Do This Instead
 
 ## Videos (best watch % first)
 
@@ -35,8 +35,8 @@ The most successful videos are those with engaging hooks, relevant topics, and c
 | [How to Stay Calm When Family Pushes Your Buttons This Thanksgiving](https://youtu.be/ULj_1y4CHcQ) | explainer short | 132 | 132.2% (92s) | 178% / 132% / 98% | +1 |
 | [5 Sneaky Supermarket Mind Tricks That Make You Spend More](https://youtu.be/VcTQsR5HMZE) | explainer short | 60 | 106.5% (67s) | 156% / 97% / 67% | +0 |
 | [He Offers You $1 Million a Year… Then the Cleaner Whispers "Don't Sign" #shorts](https://youtu.be/bp8YOmHJBvk) | explainer short | 44 | 87.6% (125s) | 106% / 89% / 61% | +0 |
+| [The 8-Page Playbook They Use to Control People #shorts](https://youtu.be/jFmJIeCIyAQ) | explainer short | 1057 | 84.4% (49s) | 127% / 81% / 52% | +19 |
 | [4 Brain Hacks That Keep You Broke (And How to Stop Them)](https://youtu.be/pej4QAiBc0s) | explainer short | 46 | 84.4% (48s) | 129% / 88% / 46% | +0 |
-| [The 8-Page Playbook They Use to Control People #shorts](https://youtu.be/jFmJIeCIyAQ) | explainer short | 1055 | 84.3% (49s) | 127% / 81% / 52% | +19 |
 | [7 Silent Psychology Tricks That Instantly Earn You Respect 🚀](https://youtu.be/iBdodg4iZ44) | explainer short | 1146 | 81.2% (64s) | 116% / 77% / 50% | +14 |
 | [5 Money Traps That Look Like Smart Financial Moves](https://youtu.be/HI-yifDmNlk) | explainer short | 39 | 81% (53s) | 110% / 81% / 43% | +0 |
 | [Rich vs Poor: Same Salary, Worlds Apart Life in 60 Seconds!](https://youtu.be/qjbvMOrB8t0) | explainer short | 292 | 74.3% (40s) | 119% / 75% / 35% | +0 |
@@ -48,13 +48,13 @@ The most successful videos are those with engaging hooks, relevant topics, and c
 | [Everyone in the Room Gave the Wrong Answer. Would You Go Along? #shorts](https://youtu.be/Hg8A9DnE80g) | explainer short | 26 | 68.9% (50s) | 82% / 64% / 64% | +0 |
 | [This Famous Socrates Quote Is Fake](https://youtu.be/ctHQxh_0aKY) | explainer short | 21 | 68.4% (62s) | 114% / 64% / 29% | +1 |
 | [Why Almost Every Price Ends in .99](https://youtu.be/enjz1JTkYQ4) | explainer short | 579 | 67.7% (35s) | 121% / 63% / 28% | +1 |
-| [3 Body Language Signals That Read as Confidence](https://youtu.be/rnLVFVneqQ8) | explainer short | 54 | 65.8% (47s) | 110% / 61% / 26% | +0 |
 | [5 Illegal-Feeling Eye-Contact Hacks to Instantly Boost Your Charisma](https://youtu.be/d7uh2Hru3cI) | explainer short | 145 | 65.0% (17s) | 126% / 59% / 31% | +0 |
 | [3 Illegal-Feeling Eye Contact Hacks That Instantly Boost Your Charisma](https://youtu.be/Y0PAx--o7fw) | explainer short | 1291 | 64.6% (56s) | 102% / 57% / 33% | +8 |
 | [4 Timeless Old-Money Rules the Rich Still Live By](https://youtu.be/WV2JgalzcrA) | explainer short | 159 | 64.5% (41s) | 113% / 61% / 27% | +2 |
 | [The 7 Levels of Manipulation (Most People Only Spot the First Two) #shorts](https://youtu.be/uXVEshAiRp8) | explainer short | 119 | 64.5% (79s) | 76% / 61% / 55% | +1 |
 | [4 Things the Ultra-Rich Never Waste Money On – Shocking Money Hacks!](https://youtu.be/A-pPM2WxEp4) | explainer short | 89 | 64.5% (41s) | 105% / 68% / 15% | +1 |
 | [Psychology tricks to control any room (Part 4/4): Eye contact, names and leading the conversation (t](https://youtu.be/to9YHOwUz5s) | series short | 57 | 62.4% (37s) | 103% / 58% / 22% | +0 |
+| [3 Body Language Signals That Read as Confidence](https://youtu.be/rnLVFVneqQ8) | explainer short | 61 | 62.1% (44s) | 103% / 58% / 24% | +0 |
 | [Why Las Vegas Casinos Have No Clocks or Windows](https://youtu.be/UdJu7YiqOT4) | explainer short | 108 | 59.2% (31s) | 113% / 58% / 28% | +0 |
 | [4 Silent Secrets: 4 Ways to Instantly Boost Your Charisma!](https://youtu.be/2HmsHbn3Eok) | explainer short | 44 | 59.0% (39s) | 91% / 64% / 32% | +0 |
 | [Plutarch Said Cleopatra's Real Weapon Was Her Voice](https://youtu.be/vjUM9k_ut6w) | explainer short | 40 | 58.0% (31s) | 116% / 63% / 26% | +0 |
@@ -96,8 +96,8 @@ The most successful videos are those with engaging hooks, relevant topics, and c
 | [Socrates' Money Rule That Rich People Follow](https://youtu.be/AN-pim5ZK7k) | explainer short | 42 | 36.0% (22s) | 84% / 32% / 4% | +0 |
 | [Socrates' Rule for People Who Hurt You](https://youtu.be/74Idl5wofJs) | explainer short | 22 | 34.9% (24s) | 77% / 31% / 15% | +0 |
 | [4 Body Language Hacks That Instantly Earn Respect 🚀](https://youtu.be/lXFeWwou4Lc) | explainer short | 78 | 34.8% (27s) | 64% / 33% / 12% | +0 |
-| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 109 | 34.7% (189s) | 65% / 28% / 25% | +3 |
 | [Master the Art of Conversation: Keep Everyone Hooked on Your Words!](https://youtu.be/Vzx0CNlsccE) | long | 25 | 34.1% (102s) | -% / -% / -% | +0 |
+| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 118 | 33.6% (183s) | 64% / 27% / 23% | +3 |
 | [The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol](https://youtu.be/FRtJM_5pMBs) | explainer short | 1176 | 33.4% (23s) | 73% / 28% / 7% | +1 |
 | [Psychology tricks to control any room (Part 3/5): Voice and silence](https://youtu.be/kddpwG303S8) | series short | 750 | 32.8% (25s) | 78% / 28% / 5% | +3 |
 | [Speak like you own the room (Part 4/5): Speak slower, sound richer](https://youtu.be/Q-vEGCwvlG0) | series short | 103 | 30.8% (19s) | 72% / 24% / 7% | +0 |

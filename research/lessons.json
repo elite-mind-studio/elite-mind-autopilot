@@ -1,31 +1,31 @@
 {
-  "summary": "The most successful videos are those with engaging hooks, relevant topics, and concise lengths, such as 'How to Stay Calm When Family Pushes Your Buttons This Thanksgiving' and '5 Sneaky Supermarket Mind Tricks That Make You Spend More', which have high watch percentages and likes. In contrast, videos with poor hooks, slow pacing, or uninteresting topics, such as 'Never Look Down When You Break Eye Contact. Do This Instead' and 'Discipline Trumps Motivation: The Secret to Success #Shorts', have low engagement and high drop-off rates.",
+  "summary": "The most successful videos tend to have engaging hooks, focus on practical psychology tips, and are concise in length, whereas the less successful ones often have weak hooks, meandering pacing, and fail to retain viewer interest. By analyzing the metrics, it's possible to identify key factors that contribute to a video's success and apply these insights to future content creation.",
   "script_tips": [
-    "Start with a hook that grabs the viewer's attention, such as 'I bet you didn't know this' or a thought-provoking question, to increase engagement and reduce drop-off in the first 30 seconds.",
-    "Keep the pacing concise and engaging, with a mix of interesting facts and practical tips, to maintain viewer interest throughout the video.",
-    "Aim for a video length of 60-90 seconds, as this seems to be the sweet spot for engagement and watch time, with many successful videos falling within this range.",
-    "End with a call-to-action or a thought-provoking question to encourage viewers to engage with the content and increase the likelihood of re-watches and shares."
+    "Start with a strong, curiosity-driven hook that grabs the viewer's attention within the first few seconds",
+    "Maintain a brisk pace and avoid meandering or overly complex explanations to keep viewers engaged",
+    "Aim for a video length between 60-90 seconds, as this seems to be the sweet spot for retaining viewer interest",
+    "End with a thought-provoking statement or a call to action to encourage viewers to rewatch or engage with the content"
   ],
   "topic_tips": [
-    "Focus on topics that are relevant and interesting to the target audience, such as social power psychology, body language, and manipulation, which have proven to be popular and engaging.",
-    "Use attention-grabbing titles that include keywords and phrases, such as 'mind tricks' and 'psychology hacks', to increase click-through rates and engagement.",
-    "Explore topics that offer practical tips and advice, such as 'How to Stay Calm When Family Pushes Your Buttons This Thanksgiving', which have proven to be popular and shareable."
+    "Focus on topics that offer practical, actionable advice on psychology, social dynamics, and personal development",
+    "Use attention-grabbing titles that incorporate phrases like 'I bet you didn't know' or 'You won't believe' to pique viewer interest",
+    "Explore topics related to respect, body language, and manipulation, as these seem to be particularly popular and engaging for the audience"
   ],
   "more_like": [
     "How to Stay Calm When Family Pushes Your Buttons This Thanksgiving",
     "5 Sneaky Supermarket Mind Tricks That Make You Spend More",
-    "The 8-Page Playbook They Use to Control People #shorts"
+    "7 Silent Psychology Tricks That Instantly Earn You Respect"
   ],
   "less_like": [
-    "Never Look Down When You Break Eye Contact. Do This Instead",
+    "Socrates Said This Right Before They Sentenced Him to Death",
     "Discipline Trumps Motivation: The Secret to Success #Shorts",
-    "Socrates Warned Us: The Best Speaker Beats the Smartest Person in the Room"
+    "Never Look Down When You Break Eye Contact. Do This Instead"
   ],
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "avg_watch_pct_by_kind": {
-    "explainer short": 55.6,
+    "explainer short": 55.5,
     "series short": 49.7,
-    "long": 40.0
+    "long": 39.7
   },
   "videos": [
     {
@@ -92,6 +92,23 @@
       "slide_per_min": 15.5
     },
     {
+      "id": "jFmJIeCIyAQ",
+      "title": "The 8-Page Playbook They Use to Control People #shorts",
+      "kind": "explainer short",
+      "seconds": 59,
+      "views": 1057,
+      "avg_watch_s": 49,
+      "avg_watch_pct": 84.4,
+      "likes_per_100": 3.5,
+      "shares": 17,
+      "subs_gained": 19,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 127,
+      "kept_at_50pct": 81,
+      "kept_at_end": 52
+    },
+    {
       "id": "pej4QAiBc0s",
       "title": "4 Brain Hacks That Keep You Broke (And How to Stop Them)",
       "kind": "explainer short",
@@ -107,23 +124,6 @@
       "kept_at_10pct": 129,
       "kept_at_50pct": 88,
       "kept_at_end": 46
-    },
-    {
-      "id": "jFmJIeCIyAQ",
-      "title": "The 8-Page Playbook They Use to Control People #shorts",
-      "kind": "explainer short",
-      "seconds": 59,
-      "views": 1055,
-      "avg_watch_s": 49,
-      "avg_watch_pct": 84.3,
-      "likes_per_100": 3.5,
-      "shares": 17,
-      "subs_gained": 19,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 127,
-      "kept_at_50pct": 81,
-      "kept_at_end": 52
     },
     {
       "id": "iBdodg4iZ44",
@@ -334,27 +334,6 @@
       "kept_at_end": 28
     },
     {
-      "id": "rnLVFVneqQ8",
-      "title": "3 Body Language Signals That Read as Confidence",
-      "kind": "explainer short",
-      "seconds": 72,
-      "views": 54,
-      "avg_watch_s": 47,
-      "avg_watch_pct": 65.8,
-      "likes_per_100": 0.0,
-      "shares": 0,
-      "subs_gained": 0,
-      "hook": "I’m going to show you the two body positions Black used before board meetings and stage entrances.",
-      "topic": "A Short on Amy Cuddy’s power posing research plus later replication debate, focused on posture, stance, and how people read confidence signals. || Title: 3 Body Language Signals That Read as Confidence",
-      "kept_at_10pct": 110,
-      "kept_at_50pct": 61,
-      "kept_at_end": 26,
-      "hook_leak_30s": 35,
-      "cliff_at_s": 70,
-      "cliff_pct": 6.5,
-      "slide_per_min": 67.2
-    },
-    {
       "id": "d7uh2Hru3cI",
       "title": "5 Illegal-Feeling Eye-Contact Hacks to Instantly Boost Your Charisma",
       "kind": "explainer short",
@@ -471,6 +450,27 @@
       "cliff_at_s": 55,
       "cliff_pct": 5.5,
       "slide_per_min": 41.7
+    },
+    {
+      "id": "rnLVFVneqQ8",
+      "title": "3 Body Language Signals That Read as Confidence",
+      "kind": "explainer short",
+      "seconds": 72,
+      "views": 61,
+      "avg_watch_s": 44,
+      "avg_watch_pct": 62.1,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "I’m going to show you the two body positions Black used before board meetings and stage entrances.",
+      "topic": "A Short on Amy Cuddy’s power posing research plus later replication debate, focused on posture, stance, and how people read confidence signals. || Title: 3 Body Language Signals That Read as Confidence",
+      "kept_at_10pct": 103,
+      "kept_at_50pct": 58,
+      "kept_at_end": 24,
+      "hook_leak_30s": 39,
+      "cliff_at_s": 70,
+      "cliff_pct": 6.1,
+      "slide_per_min": 63.1
     },
     {
       "id": "UdJu7YiqOT4",
@@ -1275,27 +1275,6 @@
       "slide_per_min": 42.7
     },
     {
-      "id": "52FS4tErEeM",
-      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
-      "kind": "long",
-      "seconds": 546,
-      "views": 109,
-      "avg_watch_s": 189,
-      "avg_watch_pct": 34.7,
-      "likes_per_100": 5.5,
-      "shares": 17,
-      "subs_gained": 3,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 65,
-      "kept_at_50pct": 28,
-      "kept_at_end": 25,
-      "hook_leak_30s": 25,
-      "cliff_at_s": 49,
-      "cliff_pct": 5.8,
-      "slide_per_min": 4.0
-    },
-    {
       "id": "Vzx0CNlsccE",
       "title": "Master the Art of Conversation: Keep Everyone Hooked on Your Words!",
       "kind": "long",
@@ -1308,6 +1287,27 @@
       "subs_gained": 0,
       "hook": "Why do some conversations feel like magnets while others crumble like sand?",
       "topic": "How to talk so people want to keep listening to you: the complete guide"
+    },
+    {
+      "id": "52FS4tErEeM",
+      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
+      "kind": "long",
+      "seconds": 546,
+      "views": 118,
+      "avg_watch_s": 183,
+      "avg_watch_pct": 33.6,
+      "likes_per_100": 5.1,
+      "shares": 17,
+      "subs_gained": 3,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 64,
+      "kept_at_50pct": 27,
+      "kept_at_end": 23,
+      "hook_leak_30s": 24,
+      "cliff_at_s": 49,
+      "cliff_pct": 5.4,
+      "slide_per_min": 4.0
     },
     {
       "id": "FRtJM_5pMBs",
