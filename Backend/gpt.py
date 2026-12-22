@@ -8,14 +8,16 @@ from logstream import log
 from typing import Tuple, List, Optional
 from utils import ENV_FILE
 
-# Scroll-stopping openers; the model picks one that is honestly true for the video
+# The hook names the payoff straight away. Elite Shorts opening on stock lines ("I bet you didn't know
+# this.", 22 videos) averaged ~200 views; ones stating the topic ("Eye contact hacks that feel illegal...")
+# got 750-1,300 (Dec 2026), and YouTube Studio says the first 2 seconds decide whether viewers stay.
 HOOK_OPENERS = (
-    'Pick the opener from these (or a close variation), and only one that is honestly true for the video: '
-    '"I shouldn\'t be saying this." / "I have a question for you." / "What would happen if...?" / '
-    '"I almost didn\'t post this." / "I bet you didn\'t know this." / "This could cost you money." '
-    '(only for money topics) / "Most of you will skip this." / "Nobody tells you this." / '
-    '"You won\'t believe this one." / "Here is something most people get wrong." '
-    'Never use the same opener as the title, and never promise something the video does not deliver.'
+    'The opener is the hook, spoken in under 3 seconds (5-12 words), and it states the exact payoff of THIS '
+    'video with its key words, with the number of items when the video is a list, e.g. "7 silent moves that '
+    'make people respect you instantly." / "Eye contact tricks that feel illegal to know." / "If people talk '
+    'over you, this is why." A bold claim or a direct question about this topic. Never open with a generic line '
+    'that could start any video ("I bet you didn\'t know this.", "You won\'t believe this.", "I have a question '
+    'for you.", "Nobody tells you this."), never greet, and never promise something the video does not deliver.'
 )
 
 # Load environment variables
@@ -251,8 +253,8 @@ def generate_script(
     # opener, then the main point, then the explanation
     if not customPrompt:
         prompt += f"""
-            Paragraph 1 is ONLY two sentences: a short opener of 3-7 words, then one sentence
-            that states the main point of the video. {HOOK_OPENERS}
+            Paragraph 1 is ONLY two sentences: the hook, then one sentence that raises the
+            stakes or makes the viewer need the answer. {HOOK_OPENERS}
             The main-point sentence must use the key words of the subject (the named effect,
             person, study or place), so the viewer instantly knows the video is what its title promised,
             and it must promise the payoff (what they will learn or see), not a slow introduction.
@@ -962,6 +964,9 @@ def generate_metadata(
     # Build prompt for title
     title_prompt = f"""
     Generate a catchy and SEO-friendly title for a YouTube shorts video about {video_subject}.
+    Start with what people would type into YouTube search (e.g. "How to Make People Respect You"), then a
+    specific benefit or a surprising question; use a number when the video is a list. Under 60 characters
+    is best (the phone feed cuts long titles).
     Return ONLY the title itself on a single line, under 90 characters.
     No options, no explanation, no quotes, no markdown.
     """

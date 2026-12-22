@@ -293,7 +293,7 @@ STRICT RULES:
 SOURCES:
 {_sources_block(sources)}
 
-- Paragraph 1 is ONLY two sentences: a short opener of 3-7 words, then the most staggering true fact.
+- Paragraph 1 is ONLY two sentences: the hook, then the most staggering true fact.
   {HOOK_OPENERS}
 - Name the case, person or place from the title in the first two sentences, so the viewer instantly knows
   this is the story the title promised; no slow scene-setting before the payoff.
@@ -445,7 +445,7 @@ STRICT RULES:
 SOURCES:
 {_sources_block(sources)}
 
-- Paragraph 1 is ONLY two sentences: a short opener of 3-7 words, then the most staggering true fact.
+- Paragraph 1 is ONLY two sentences: the hook, then the most staggering true fact.
   {HOOK_OPENERS}
 - Name the case, person or place from the title in the first two sentences, so the viewer instantly knows
   this is the story the title promised; no slow scene-setting before the payoff.

@@ -189,7 +189,9 @@ the middle is slow; above 100% at the end means people rewatch). Only claim what
 
 Return ONLY JSON with these keys:
 "summary": 2 sentences on what is working and what is not,
-"script_tips": 4 concrete instructions for writing the next scripts (hook, pacing, length, ending),
+"script_tips": 4 concrete instructions for writing the next scripts (hook, pacing, length, ending); the hook
+tip must say to open by stating this video's own payoff (with its number if it is a list), never a stock
+line like "I bet you didn't know this" (those openers did far worse than ones naming the topic),
 "topic_tips": 3 concrete instructions for choosing the next topics and titles,
 "more_like": up to 3 of our titles that we should make more videos like,
 "less_like": up to 3 of our titles whose style we should avoid.

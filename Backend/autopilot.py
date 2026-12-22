@@ -119,7 +119,10 @@ def _generate_topics(used: List[str], video_format: str = "short") -> List[str]:
             "(e.g. '12 Psychology Effects That Secretly Control Your Life'); a famous person's habits or ideas "
             "from their real writings (e.g. 'How the Stoics Handled Anger, Criticism and Fear'); a protect-yourself "
             "playbook (e.g. 'Why Smart People Fall for Scams'); or a set of classic parables with modern lessons. "
-            "Only well-documented facts; never POV stories"
+            "Only well-documented facts; never POV stories. Titles name a specific benefit or a surprising "
+            "question and start with the phrase people search (e.g. 'How to Make People Respect You: 10 Silent "
+            "Habits', 'Being Ignored Hurts Like a Punch. Here's Why'), never vague ones like 'Why Some People "
+            "Grow Up Hard to Impress' (long videos got 2.8% clicks, Dec 2026). No money topics"
         )
     else:
         kind = (
@@ -128,8 +131,12 @@ def _generate_topics(used: List[str], video_format: str = "short") -> List[str]:
             "|| Title: 7 Silent Signals That Make People Respect You Before You Speak'. Mostly social power psychology "
             "(the channel's winners, Dec 2026): earning respect, charisma, eye contact and body language, spotting "
             "manipulation, staying calm under pressure, and famous thinkers like Socrates or Marcus Aurelius; each "
-            "point practical and grounded in a real study, book or person. Money topics at most one in five. "
-            "Titles under 60 characters with the subject and hook in the first 40 (the mobile Shorts feed cuts there)"
+            "point practical and grounded in a real study, book or person. No money topics (their Shorts lose "
+            "three in four viewers in the first seconds). Favor what US viewers search most (Dec 2026): how to make "
+            "people respect you, how to read people, charisma, how to be more confident, how to talk to anyone, how to "
+            "make people like you, why people hate you for no reason. Mostly numbered lists with a clear promise. "
+            "Titles under 60 characters that START with the searched phrase or the number and promise "
+            "(e.g. 'How to Read People: 3 Signs Most Miss'), subject and hook in the first 40 (the mobile Shorts feed cuts there)"
         )
     prompt = (
         f"Generate {NEW_TOPICS_BATCH} new, specific, catchy {kind}, "
