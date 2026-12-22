@@ -1,30 +1,30 @@
-# What our own videos teach us - 2026-12-21
+# What our own videos teach us - 2026-12-22
 
-The most successful videos tend to have engaging hooks, focus on practical psychology tips, and are concise in length, whereas the less successful ones often have weak hooks, meandering pacing, and fail to retain viewer interest. By analyzing the metrics, it's possible to identify key factors that contribute to a video's success and apply these insights to future content creation.
+The most successful videos have hooks that start with 'I bet you didn't know this' or 'I have a question for you', and are typically shorter in length, while the least successful videos have higher drop-off rates and steeper slides per minute, indicating poor pacing and hooks. The data suggests that topics related to psychology, respect, and money habits are well-received, while videos with vague or uninteresting titles and hooks tend to perform poorly.
 
 ## Average % watched by format
-- explainer short: 55.5%
-- series short: 49.7%
-- long: 39.7%
+- explainer short: 55.8%
+- series short: 82.7%
+- long: 39.1%
 
 ## Script tips
-- Start with a strong, curiosity-driven hook that grabs the viewer's attention within the first few seconds
-- Maintain a brisk pace and avoid meandering or overly complex explanations to keep viewers engaged
-- Aim for a video length between 60-90 seconds, as this seems to be the sweet spot for retaining viewer interest
-- End with a thought-provoking statement or a call to action to encourage viewers to rewatch or engage with the content
+- Start with a hook that begins with 'I bet you didn't know this' or 'I have a question for you' to grab the viewer's attention
+- Keep the video concise and engaging, aiming for a length of 60-90 seconds to minimize drop-off
+- Use a mix of interesting and informative content to maintain a steady pace and keep viewers engaged
+- End with a thought-provoking question or a call-to-action to encourage re-watching and engagement
 
 ## Topic tips
-- Focus on topics that offer practical, actionable advice on psychology, social dynamics, and personal development
-- Use attention-grabbing titles that incorporate phrases like 'I bet you didn't know' or 'You won't believe' to pique viewer interest
-- Explore topics related to respect, body language, and manipulation, as these seem to be particularly popular and engaging for the audience
+- Choose topics related to psychology, respect, and money habits, as these tend to perform well with the audience
+- Use specific and attention-grabbing titles that include relevant keywords and phrases
+- Select topics that can be explained in a concise and easy-to-understand manner, avoiding complex or vague subjects
 
 ## More like
-- How to Stay Calm When Family Pushes Your Buttons This Thanksgiving
+- The 8-Page Playbook They Use to Control People #shorts
+- 7 Silent Psychology Tricks That Instantly Earn You Respect 
 - 5 Sneaky Supermarket Mind Tricks That Make You Spend More
-- 7 Silent Psychology Tricks That Instantly Earn You Respect
 
 ## Less like
-- Socrates Said This Right Before They Sentenced Him to Death
+- Why Some People Never Call Family: The Psychology Behind Social Silence
 - Discipline Trumps Motivation: The Secret to Success #Shorts
 - Never Look Down When You Break Eye Contact. Do This Instead
 
@@ -32,6 +32,7 @@ The most successful videos tend to have engaging hooks, focus on practical psych
 
 | Video | Format | Views | Watched | Kept at 10% / half / end | Subs |
 |---|---|---|---|---|---|
+| [The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to](https://youtu.be/pfnxb9kDB_4) | series short | 34 | 314.3% (179s) | 319% / 294% / 256% | +0 |
 | [How to Stay Calm When Family Pushes Your Buttons This Thanksgiving](https://youtu.be/ULj_1y4CHcQ) | explainer short | 132 | 132.2% (92s) | 178% / 132% / 98% | +1 |
 | [5 Sneaky Supermarket Mind Tricks That Make You Spend More](https://youtu.be/VcTQsR5HMZE) | explainer short | 60 | 106.5% (67s) | 156% / 97% / 67% | +0 |
 | [He Offers You $1 Million a Year… Then the Cleaner Whispers "Don't Sign" #shorts](https://youtu.be/bp8YOmHJBvk) | explainer short | 44 | 87.6% (125s) | 106% / 89% / 61% | +0 |
@@ -55,6 +56,7 @@ The most successful videos tend to have engaging hooks, focus on practical psych
 | [4 Things the Ultra-Rich Never Waste Money On – Shocking Money Hacks!](https://youtu.be/A-pPM2WxEp4) | explainer short | 89 | 64.5% (41s) | 105% / 68% / 15% | +1 |
 | [Psychology tricks to control any room (Part 4/4): Eye contact, names and leading the conversation (t](https://youtu.be/to9YHOwUz5s) | series short | 57 | 62.4% (37s) | 103% / 58% / 22% | +0 |
 | [3 Body Language Signals That Read as Confidence](https://youtu.be/rnLVFVneqQ8) | explainer short | 61 | 62.1% (44s) | 103% / 58% / 24% | +0 |
+| [Most People Who Hurt You Weren't Plotting](https://youtu.be/BI_2gbHmt7c) | explainer short | 81 | 59.7% (42s) | 108% / 51% / 27% | +0 |
 | [Why Las Vegas Casinos Have No Clocks or Windows](https://youtu.be/UdJu7YiqOT4) | explainer short | 108 | 59.2% (31s) | 113% / 58% / 28% | +0 |
 | [4 Silent Secrets: 4 Ways to Instantly Boost Your Charisma!](https://youtu.be/2HmsHbn3Eok) | explainer short | 44 | 59.0% (39s) | 91% / 64% / 32% | +0 |
 | [Plutarch Said Cleopatra's Real Weapon Was Her Voice](https://youtu.be/vjUM9k_ut6w) | explainer short | 40 | 58.0% (31s) | 116% / 63% / 26% | +0 |
@@ -87,7 +89,6 @@ The most successful videos tend to have engaging hooks, focus on practical psych
 | [Test Your Confidence: What Would You Do in These 3 Situations? #shorts](https://youtu.be/w-crrMTyh5c) | explainer short | 228 | 45.4% (55s) | 78% / 43% / 17% | +2 |
 | [Psychology tricks to control any room (Part 1/5): First impressions](https://youtu.be/h-zS09wLJNI) | series short | 69 | 45.2% (32s) | 88% / 38% / 15% | +1 |
 | [The Placebo Effect, Explained in 60 Seconds](https://youtu.be/07H1UvFfzPQ) | explainer short | 131 | 42.0% (27s) | 83% / 35% / 18% | +1 |
-| [Socrates Said This Right Before They Sentenced Him to Death](https://youtu.be/nnPWcMySTPw) | explainer short | 1059 | 40.1% (24s) | 89% / 34% / 11% | +6 |
 | [4 Sneaky Subscription Hacks That Are Emptying Your Wallet Fast](https://youtu.be/A_eI8BsgjwI) | explainer short | 29 | 39.1% (25s) | 83% / 33% / 11% | +0 |
 | [Socrates Warned Us: The Best Speaker Beats the Smartest Person in the Room](https://youtu.be/o2hUAQj3HVg) | explainer short | 235 | 38.6% (30s) | 83% / 30% / 10% | +0 |
 | [6 Signs Someone Secretly Feels Intimidated by You](https://youtu.be/6TqJdnjg-bQ) | explainer short | 20 | 38.0% (30s) | -% / -% / -% | +0 |
@@ -97,9 +98,9 @@ The most successful videos tend to have engaging hooks, focus on practical psych
 | [Socrates' Rule for People Who Hurt You](https://youtu.be/74Idl5wofJs) | explainer short | 22 | 34.9% (24s) | 77% / 31% / 15% | +0 |
 | [4 Body Language Hacks That Instantly Earn Respect 🚀](https://youtu.be/lXFeWwou4Lc) | explainer short | 78 | 34.8% (27s) | 64% / 33% / 12% | +0 |
 | [Master the Art of Conversation: Keep Everyone Hooked on Your Words!](https://youtu.be/Vzx0CNlsccE) | long | 25 | 34.1% (102s) | -% / -% / -% | +0 |
-| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 118 | 33.6% (183s) | 64% / 27% / 23% | +3 |
 | [The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol](https://youtu.be/FRtJM_5pMBs) | explainer short | 1176 | 33.4% (23s) | 73% / 28% / 7% | +1 |
 | [Psychology tricks to control any room (Part 3/5): Voice and silence](https://youtu.be/kddpwG303S8) | series short | 750 | 32.8% (25s) | 78% / 28% / 5% | +3 |
+| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 125 | 32.0% (174s) | 62% / 25% / 22% | +3 |
 | [Speak like you own the room (Part 4/5): Speak slower, sound richer](https://youtu.be/Q-vEGCwvlG0) | series short | 103 | 30.8% (19s) | 72% / 24% / 7% | +0 |
 | [A Stranger Texts You: "$800 Tonight or I Send Your Photos." Do This Instead #shorts](https://youtu.be/o8FaqU4rdtc) | explainer short | 44 | 30.3% (26s) | 61% / 25% / 4% | +0 |
 | [Discipline Trumps Motivation: The Secret to Success #Shorts](https://youtu.be/s4BrPRcxadQ) | explainer short | 100 | 25.2% (21s) | 70% / 15% / 10% | +3 |
