@@ -2,6 +2,9 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
+Frank Abagnale Jr., the con man who slipped through prison, forged identities, and lived like a master impersonator || wiki: Frank Abagnale Jr.
+The Texas Seven, prisoners who tunneled and slipped away in one of the most infamous modern escapes in the U.S. || wiki: Texas Seven
+United Airlines Flight 811, the cargo-door blowout that changed aircraft safety and became a landmark aviation investigation || wiki: United Airlines Flight 811
 The Alcatraz escape attempt and the famous breakout that may have succeeded using a homemade raft and clever decoys || wiki: June 1962 Alcatraz escape attempt
 The wreck of the de Havilland Comet G-ALYP and how investigators solved the mystery that changed airline design forever || wiki: BOAC Flight 781
 The 1994 FedEx Flight 705 attempted hijacking and the terrifying cockpit attack that a crew member survived and fought off || wiki: Federal Express Flight 705

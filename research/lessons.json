@@ -1,31 +1,31 @@
 {
-  "summary": "The most successful videos have hooks that start with 'I bet you didn't know this' or 'I have a question for you', and are typically shorter in length, while the least successful videos have higher drop-off rates and steeper slides per minute, indicating poor pacing and hooks. The data suggests that topics related to psychology, respect, and money habits are well-received, while videos with vague or uninteresting titles and hooks tend to perform poorly.",
+  "summary": "Videos that perform well have hooks that directly state the payoff, such as 'The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to', and topics related to social power psychology, respect, and body language, whereas videos with generic hooks like 'I bet you didn't know this' tend to perform poorly. The data suggests that videos with a clear and direct payoff in the title and hook tend to retain viewers better, with a higher average watch percentage and more likes per view.",
   "script_tips": [
-    "Open by stating this video's own payoff in under 3 seconds, with its number if it is a list (e.g. '7 silent moves that make people respect you instantly'); never a stock line like 'I bet you didn't know this', which averaged about 200 views against 750-1,300 for openers that named the topic.",
-    "Keep the video concise and engaging, aiming for a length of 60-90 seconds to minimize drop-off",
-    "Use a mix of interesting and informative content to maintain a steady pace and keep viewers engaged",
-    "End with a thought-provoking question or a call-to-action to encourage re-watching and engagement"
+    "Open the video by stating the payoff, such as 'Here are the 5 Silent Psychology Tricks That Make You Spend More', to immediately grab the viewer's attention and provide a clear idea of what the video will cover.",
+    "Keep the pacing of the video engaging, with a mix of interesting facts and explanations, to maintain viewer interest and prevent a steep slide in viewership per minute.",
+    "Keep the video length concise, ideally between 60-90 seconds, to maximize viewer retention and minimize drop-off, as seen in the top-performing videos.",
+    "End the video with a thought-provoking question or a call to action, such as 'What would you do in this situation?', to encourage viewers to engage with the content and increase the likelihood of rewatches."
   ],
   "topic_tips": [
-    "Choose social power psychology topics (respect, reading people, charisma, confidence, body language); no money topics, their Shorts lose three in four viewers early.",
-    "Start titles with the exact phrase people search (how to make people respect you, how to read people, charisma, how to be more confident, how to talk to anyone) in the first 40 characters, plus a number when it is a list.",
-    "Select topics that can be explained in a concise and easy-to-understand manner, avoiding complex or vague subjects"
+    "Focus on topics related to social power psychology, respect, and body language, as these tend to perform well and resonate with the target audience.",
+    "Use specific and attention-grabbing titles that clearly convey the topic and payoff of the video, such as 'The 7 Levels of Manipulation (Most People Only Spot the First Two)'",
+    "Explore topics that provide actionable advice or insights, such as '5 Sneaky Supermarket Mind Tricks That Make You Spend More', to help viewers apply the knowledge in their daily lives."
   ],
   "more_like": [
-    "The 8-Page Playbook They Use to Control People #shorts",
-    "7 Silent Psychology Tricks That Instantly Earn You Respect ",
+    "The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to",
+    "7 Silent Psychology Tricks That Instantly Earn You Respect",
     "5 Sneaky Supermarket Mind Tricks That Make You Spend More"
   ],
   "less_like": [
     "Why Some People Never Call Family: The Psychology Behind Social Silence",
-    "Discipline Trumps Motivation: The Secret to Success #Shorts",
-    "Never Look Down When You Break Eye Contact. Do This Instead"
+    "Never Look Down When You Break Eye Contact. Do This Instead",
+    "Discipline Trumps Motivation: The Secret to Success #Shorts"
   ],
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "avg_watch_pct_by_kind": {
-    "explainer short": 55.8,
-    "series short": 82.7,
-    "long": 39.1
+    "explainer short": 55.1,
+    "series short": 76.5,
+    "long": 39.3
   },
   "videos": [
     {
@@ -33,21 +33,21 @@
       "title": "The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to",
       "kind": "series short",
       "seconds": 75,
-      "views": 34,
-      "avg_watch_s": 179,
-      "avg_watch_pct": 314.3,
-      "likes_per_100": 8.8,
-      "shares": 0,
+      "views": 46,
+      "avg_watch_s": 159,
+      "avg_watch_pct": 264.0,
+      "likes_per_100": 8.7,
+      "shares": 2,
       "subs_gained": 0,
       "hook": "I have a question for you.",
       "topic": "The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to Use Enemies | Next: Law 3: Conceal Your Intentions",
-      "kept_at_10pct": 319,
-      "kept_at_50pct": 294,
-      "kept_at_end": 256,
-      "hook_leak_30s": -194,
+      "kept_at_10pct": 242,
+      "kept_at_50pct": 215,
+      "kept_at_end": 173,
+      "hook_leak_30s": -115,
       "cliff_at_s": 45,
-      "cliff_pct": 12.5,
-      "slide_per_min": 50.0
+      "cliff_pct": 7.7,
+      "slide_per_min": 41.0
     },
     {
       "id": "ULj_1y4CHcQ",
@@ -113,23 +113,6 @@
       "slide_per_min": 15.5
     },
     {
-      "id": "jFmJIeCIyAQ",
-      "title": "The 8-Page Playbook They Use to Control People #shorts",
-      "kind": "explainer short",
-      "seconds": 59,
-      "views": 1057,
-      "avg_watch_s": 49,
-      "avg_watch_pct": 84.4,
-      "likes_per_100": 3.5,
-      "shares": 17,
-      "subs_gained": 19,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 127,
-      "kept_at_50pct": 81,
-      "kept_at_end": 52
-    },
-    {
       "id": "pej4QAiBc0s",
       "title": "4 Brain Hacks That Keep You Broke (And How to Stop Them)",
       "kind": "explainer short",
@@ -145,6 +128,23 @@
       "kept_at_10pct": 129,
       "kept_at_50pct": 88,
       "kept_at_end": 46
+    },
+    {
+      "id": "jFmJIeCIyAQ",
+      "title": "The 8-Page Playbook They Use to Control People #shorts",
+      "kind": "explainer short",
+      "seconds": 59,
+      "views": 1059,
+      "avg_watch_s": 49,
+      "avg_watch_pct": 84.3,
+      "likes_per_100": 3.5,
+      "shares": 17,
+      "subs_gained": 19,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 127,
+      "kept_at_50pct": 81,
+      "kept_at_end": 52
     },
     {
       "id": "iBdodg4iZ44",
@@ -391,25 +391,6 @@
       "slide_per_min": 54.2
     },
     {
-      "id": "WV2JgalzcrA",
-      "title": "4 Timeless Old-Money Rules the Rich Still Live By",
-      "kind": "explainer short",
-      "seconds": 64,
-      "views": 159,
-      "avg_watch_s": 41,
-      "avg_watch_pct": 64.5,
-      "likes_per_100": 4.4,
-      "shares": 2,
-      "subs_gained": 2,
-      "hook": "I bet you didn't know this.",
-      "topic": "4 old money rules the rich still follow",
-      "kept_at_10pct": 113,
-      "kept_at_50pct": 61,
-      "kept_at_end": 27,
-      "hook_leak_30s": 38,
-      "slide_per_min": 82.0
-    },
-    {
       "id": "uXVEshAiRp8",
       "title": "The 7 Levels of Manipulation (Most People Only Spot the First Two) #shorts",
       "kind": "explainer short",
@@ -452,6 +433,25 @@
       "slide_per_min": 62.6
     },
     {
+      "id": "WV2JgalzcrA",
+      "title": "4 Timeless Old-Money Rules the Rich Still Live By",
+      "kind": "explainer short",
+      "seconds": 64,
+      "views": 161,
+      "avg_watch_s": 40,
+      "avg_watch_pct": 64.0,
+      "likes_per_100": 4.3,
+      "shares": 2,
+      "subs_gained": 2,
+      "hook": "I bet you didn't know this.",
+      "topic": "4 old money rules the rich still follow",
+      "kept_at_10pct": 113,
+      "kept_at_50pct": 61,
+      "kept_at_end": 26,
+      "hook_leak_30s": 38,
+      "slide_per_min": 81.2
+    },
+    {
       "id": "to9YHOwUz5s",
       "title": "Psychology tricks to control any room (Part 4/4): Eye contact, names and leading the conversation (t",
       "kind": "series short",
@@ -492,27 +492,6 @@
       "cliff_at_s": 70,
       "cliff_pct": 6.1,
       "slide_per_min": 63.1
-    },
-    {
-      "id": "BI_2gbHmt7c",
-      "title": "Most People Who Hurt You Weren't Plotting",
-      "kind": "explainer short",
-      "seconds": 71,
-      "views": 81,
-      "avg_watch_s": 42,
-      "avg_watch_pct": 59.7,
-      "likes_per_100": 4.9,
-      "shares": 1,
-      "subs_gained": 0,
-      "hook": "You won't believe this one.",
-      "topic": "Hanlon's razor: never attribute to malice what is adequately explained by stupidity (or carelessness); the surprising claim that most people who hurt you weren't plotting, and why assuming plots makes you angrier and less effective; one practical way to use it || Title: Most People Who Hurt You Weren't Plotting",
-      "kept_at_10pct": 108,
-      "kept_at_50pct": 51,
-      "kept_at_end": 27,
-      "hook_leak_30s": 43,
-      "cliff_at_s": 56,
-      "cliff_pct": 4.1,
-      "slide_per_min": 60.4
     },
     {
       "id": "UdJu7YiqOT4",
@@ -585,6 +564,27 @@
       "kept_at_10pct": 109,
       "kept_at_50pct": 49,
       "kept_at_end": 28
+    },
+    {
+      "id": "BI_2gbHmt7c",
+      "title": "Most People Who Hurt You Weren't Plotting",
+      "kind": "explainer short",
+      "seconds": 71,
+      "views": 89,
+      "avg_watch_s": 40,
+      "avg_watch_pct": 57.4,
+      "likes_per_100": 4.5,
+      "shares": 1,
+      "subs_gained": 0,
+      "hook": "You won't believe this one.",
+      "topic": "Hanlon's razor: never attribute to malice what is adequately explained by stupidity (or carelessness); the surprising claim that most people who hurt you weren't plotting, and why assuming plots makes you angrier and less effective; one practical way to use it || Title: Most People Who Hurt You Weren't Plotting",
+      "kept_at_10pct": 106,
+      "kept_at_50pct": 48,
+      "kept_at_end": 25,
+      "hook_leak_30s": 46,
+      "cliff_at_s": 66,
+      "cliff_pct": 3.8,
+      "slide_per_min": 65.0
     },
     {
       "id": "bTLVLt6rrTc",
@@ -864,7 +864,7 @@
     },
     {
       "id": "wBEQduzzO-k",
-      "title": "10 Silent Habits That Make People Respect You (Psychology Explained)",
+      "title": "How to Make People Respect You: 10 Silent Habits",
       "kind": "long",
       "seconds": 281,
       "views": 40,
@@ -1141,6 +1141,25 @@
       "slide_per_min": 44.8
     },
     {
+      "id": "nnPWcMySTPw",
+      "title": "Socrates Said This Right Before They Sentenced Him to Death",
+      "kind": "explainer short",
+      "seconds": 61,
+      "views": 1059,
+      "avg_watch_s": 24,
+      "avg_watch_pct": 40.1,
+      "likes_per_100": 1.9,
+      "shares": 4,
+      "subs_gained": 6,
+      "hook": "Why do you let your days drift by without ever asking why?",
+      "topic": "Socrates Decoded series: quote the exact line, say where it comes from, explain it in plain modern words with one real-life example, give one practical lesson. End with: 'Subscribe for the next Socrates lesson.' #1 'The unexamined life is not worth living' (Plato, Apology 38a, said at his own trial in 399 BC, facing death). Lesson: the 10-minute daily self-question habit. || Title: Socrates Said This Right Before They Sentenced Him to Death || Playlist: Socrates Decoded || Ask: 👇 Which Socrates quote should we decode next? Drop it in the comments.",
+      "kept_at_10pct": 89,
+      "kept_at_50pct": 34,
+      "kept_at_end": 11,
+      "hook_leak_30s": 66,
+      "slide_per_min": 49.3
+    },
+    {
       "id": "A_eI8BsgjwI",
       "title": "4 Sneaky Subscription Hacks That Are Emptying Your Wallet Fast",
       "kind": "explainer short",
@@ -1316,7 +1335,7 @@
       "title": "The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol",
       "kind": "explainer short",
       "seconds": 71,
-      "views": 1176,
+      "views": 1177,
       "avg_watch_s": 23,
       "avg_watch_pct": 33.4,
       "likes_per_100": 2.1,
@@ -1328,7 +1347,7 @@
       "kept_at_50pct": 28,
       "kept_at_end": 7,
       "hook_leak_30s": 68,
-      "slide_per_min": 41.0
+      "slide_per_min": 41.1
     },
     {
       "id": "kddpwG303S8",
@@ -1354,21 +1373,40 @@
       "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
       "kind": "long",
       "seconds": 546,
-      "views": 125,
-      "avg_watch_s": 174,
-      "avg_watch_pct": 32.0,
-      "likes_per_100": 4.8,
+      "views": 131,
+      "avg_watch_s": 178,
+      "avg_watch_pct": 32.6,
+      "likes_per_100": 4.6,
       "shares": 17,
       "subs_gained": 3,
       "hook": "",
       "topic": "",
-      "kept_at_10pct": 62,
-      "kept_at_50pct": 25,
-      "kept_at_end": 22,
-      "hook_leak_30s": 25,
+      "kept_at_10pct": 63,
+      "kept_at_50pct": 26,
+      "kept_at_end": 23,
+      "hook_leak_30s": 24,
       "cliff_at_s": 38,
-      "cliff_pct": 5.0,
-      "slide_per_min": 3.9
+      "cliff_pct": 4.9,
+      "slide_per_min": 3.8
+    },
+    {
+      "id": "YrcMB2zyuGw",
+      "title": "Marshmallow Test: Self-Control Wins",
+      "kind": "explainer short",
+      "seconds": 73,
+      "views": 172,
+      "avg_watch_s": 22,
+      "avg_watch_pct": 30.9,
+      "likes_per_100": 1.2,
+      "shares": 1,
+      "subs_gained": 1,
+      "hook": "I bet you didn't know this.",
+      "topic": "The single most surprising idea from our full video 'Why Some People Never Beg for Approval': 8–12 minute explainer on status, restraint, and self-reliance: intro on why some people become emotionally self-contained; chapter 1 on child praise and independence using Haim Ginott and Carol Dweck; chapter 2 on delayed reward and self-control with Walter Mischel’s marshmallow research; chapter 3 on respect through competence with Cialdini’s influence principles; chapter 4 on stoic restraint with Marcus Aurelius and Epictetus; chapter 5 on how social comparison changes identity with Leon Festinger; closing on what makes people trust calm, low-need behavior.. Tell just that one idea with its real study, person or story, and leave the rest for the full video",
+      "kept_at_10pct": 70,
+      "kept_at_50pct": 21,
+      "kept_at_end": 12,
+      "hook_leak_30s": 74,
+      "slide_per_min": 40.4
     },
     {
       "id": "Q-vEGCwvlG0",
