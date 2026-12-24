@@ -649,8 +649,11 @@ Plain spoken English, paragraphs separated by blank lines, no headings, no markd
 Topic: {data['videoSubject']}
 Script: {script[:1500]}
 Rules: {'under 50 characters with the key words in the first 40' if video_format == 'short' else '40 to 60 characters'};
-a concrete number, name or date when the script has one; no vague hype words (amazing, insane, secret, ultimate);
-the subject in the first three words; curiosity without lying; American English.
+start with the plain words people would type into YouTube search, or a specific benefit or surprising question
+for the viewer (e.g. "How to Read People: 3 Signs Most Miss", "Never Praised as a Kid? Here's What It Did");
+a number only when the script really is a list of that many things (never "1 Idea"); no jargon labels like
+"Praise Scarcity" and no study names up front; no vague hype words (amazing, insane, secret, ultimate);
+curiosity without lying; American English.
 Return ONLY JSON: {{"titles": ["...", "...", "...", "..."]}}""")
             options = json.loads(re.search(r"\{.*\}", reply, re.DOTALL).group(0))["titles"]
             title = pick_title([title] + list(options), short=video_format == "short",
