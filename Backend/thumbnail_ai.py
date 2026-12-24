@@ -50,8 +50,38 @@ def _key() -> str:
     return key
 
 
+def reference_thumbnails(count: int = 3) -> list:
+    """
+    The most-viewed English long videos' thumbnails from the daily niche research (research/report.json), so the
+    art director learns from what gets clicked now instead of guessing (the Thumbmagic idea, Dec 2026).
+    """
+    report = Path(__file__).resolve().parent.parent / "research" / "report.json"
+    try:
+        rows = json.loads(report.read_text(encoding="utf-8")).get("top", [])
+    except (OSError, ValueError):
+        return []
+    english = [r for r in rows if r.get("type") == "long" and r.get("thumbnail")
+               and all(ord(ch) < 0x250 for ch in r.get("title", ""))]
+    return [r["thumbnail"] for r in sorted(english, key=lambda r: -r.get("views", 0))[:count]]
+
+
 def design(title: str, context: str = "", look: str = "") -> dict:
     """Art-director step: one concept for this video. Returns {"words", "scene", "accent"}."""
+    brief = f"Video title: {title}\nTopic: {context[:1500]}\nChannel look: {look or 'dark, premium, gold accents'}"
+    refs = reference_thumbnails()
+    if refs:
+        brief += ("\n\nThe images are the most-clicked thumbnails in this niche right now. Learn WHY they get clicked "
+                  "(composition, emotion, contrast, how few words, where the eye goes) and apply those principles; "
+                  "never copy their scene, person, text or layout.")
+        try:
+            return _design_call([{"type": "text", "text": brief}]
+                                + [{"type": "image_url", "image_url": {"url": u}} for u in refs], title)
+        except RuntimeError as err:
+            print(f"[-] Thumbnail concept with references failed, retrying without: {err}", flush=True)
+    return _design_call(brief, title)
+
+
+def _design_call(user_content, title: str) -> dict:
     response = requests.post(
         f"{API}/chat/completions",
         headers={"Authorization": f"Bearer {_key()}"},
@@ -74,7 +104,7 @@ def design(title: str, context: str = "", look: str = "") -> dict:
                     "{\"words\": \"2-3 WORDS\", \"scene\": \"one detailed paragraph: the subject, its exaggerated "
                     "emotion, the visual twist, camera angle and composition, lighting and colors\", "
                     "\"accent\": \"one accent color\"}.")},
-                {"role": "user", "content": f"Video title: {title}\nTopic: {context[:1500]}\nChannel look: {look or 'dark, premium, gold accents'}"},
+                {"role": "user", "content": user_content},
             ],
         },
         timeout=90,

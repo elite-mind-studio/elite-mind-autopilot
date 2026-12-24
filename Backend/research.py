@@ -550,6 +550,21 @@ def main():
     if "--headline" in sys.argv:
         headline_research()
         return
+    if "--news" in sys.argv:
+        # Daily, no YouTube quota: today's US trends -> same-day news Shorts at the front of the queue
+        trends = us_trends()
+        news = news_ideas(trends)
+        OUT_DIR.mkdir(exist_ok=True)
+        (OUT_DIR / "news.md").write_text(
+            f"# US trends {datetime.now(timezone.utc):%Y-%m-%d}\n\n"
+            + "".join(f"- {t['trend']} ({t['traffic']}): {t['headline']}\n" for t in trends)
+            + "\n## News Shorts picked\n" + "".join(f"- {n}\n" for n in news), encoding="utf-8")
+        if "--apply" in sys.argv and news:
+            queue = PROJECT_ROOT / "topics.txt"
+            existing = [l for l in queue.read_text(encoding="utf-8").splitlines() if l.strip()] if queue.exists() else []
+            queue.write_text("\n".join(news + [l for l in existing if l not in news]) + "\n", encoding="utf-8")
+        print(f"[+] {len(news)} news Shorts from {len(trends)} US trends")
+        return
 
     queries = [q.strip() for q in os.getenv("RESEARCH_QUERIES", "").split(",") if q.strip()] or DEFAULT_QUERIES
     raw_file = OUT_DIR / "raw.json"
@@ -607,19 +622,8 @@ def main():
         ]
     (OUT_DIR / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    trends = us_trends()
-    news = news_ideas(trends)
-    with (OUT_DIR / "report.md").open("a", encoding="utf-8") as report_md:
-        report_md.write("\n## US trends today\n" + "".join(f"- {t['trend']} ({t['traffic']}): {t['headline']}\n" for t in trends)
-                        + "\n## News Shorts picked\n" + "".join(f"- {n}\n" for n in news))
     if "--apply" in sys.argv:
         print("Added to queues:", apply_ideas(insights, [r["title"] for r in rows]))
-        if news:
-            # Same-day news goes to the very front: it is only worth posting while people search for it
-            queue = PROJECT_ROOT / "topics.txt"
-            existing = [l for l in queue.read_text(encoding="utf-8").splitlines() if l.strip()] if queue.exists() else []
-            queue.write_text("\n".join(news + existing) + "\n", encoding="utf-8")
-            print(f"Added {len(news)} news Shorts to the front of topics.txt")
     print(f"Analysed {len(rows)} videos; report in research/report.md")
 
 

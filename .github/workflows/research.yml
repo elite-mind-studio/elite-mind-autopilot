@@ -55,13 +55,18 @@ jobs:
         if: contains(fromJSON('["Tue","Thu","Fri","Sun"]'), env.DAY)
         run: uv run python Backend/research.py --apply
 
-      # Comment replies (yt-comment playbook): questions answered, corrections thanked, a few specific
-      # thank-yous, bait ignored; at most 5 replies per channel (50 quota units each), on the lighter days
+      # Elite's comment replies run every 4 hours in takeoff.yml (fast replies, the MePersona idea); Headline's here
       - name: Reply to comments
         if: contains(fromJSON('["Tue","Thu","Fri","Sun"]'), env.DAY)
-        run: |
-          uv run python Backend/comments.py || true
-          uv run python Backend/comments.py --headline || true
+        run: uv run python Backend/comments.py --headline || true
+
+      # Every day, no YouTube quota: same-day "psychology of the news" Shorts from Google Trends US
+      - name: News Shorts
+        run: uv run python Backend/research.py --news --apply || true
+
+      # Every day: one weak long video (3-14 days old) gets a clearer title and a new thumbnail (Growati idea)
+      - name: Repackage a weak long video
+        run: uv run python Backend/repackage.py || true
 
       - name: Headline Tales research (new proven cases, trending hashtags)
         if: contains(fromJSON('["Mon","Wed","Sat"]'), env.DAY)
@@ -72,7 +77,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in research/demand.json research/comments_elite.json research/comments_headline.json research/report.md research/hashtags.json research/hashtags_headline.json research/report_headline.md channels/headline_tales/cases.txt research/lessons.json research/learning.md topics.txt topics_long.txt topics_series.txt; do [ -e "$f" ] && git add "$f"; done
+          for f in research/demand.json research/news.md research/repackaged.json research/comments_elite.json research/comments_headline.json research/report.md research/hashtags.json research/hashtags_headline.json research/report_headline.md channels/headline_tales/cases.txt research/lessons.json research/learning.md topics.txt topics_long.txt topics_series.txt; do [ -e "$f" ] && git add "$f"; done
           git commit -m "research: daily viral report, remakes and hashtags" || exit 0
           git pull --rebase --autostash  # other files the run touched must not block the commit
           git push

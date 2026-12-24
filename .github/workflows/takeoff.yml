@@ -20,6 +20,11 @@ jobs:
     timeout-minutes: 10
     env:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # comment replies
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      TEXT_PROVIDERS: "groq,cloudflare"
+      COMMENT_MAX_REPLIES: "3"   # 6 runs a day x 3 replies x 50 quota units = 900 units at most
     steps:
       - uses: actions/checkout@v4
 
@@ -44,11 +49,15 @@ jobs:
           uv run python Backend/takeoff.py
           uv run python Backend/takeoff.py --headline || true
 
+      # Fast replies (the MePersona idea): new comments on Elite videos get answered within ~4 hours, not a day
+      - name: Reply to new comments
+        run: uv run python Backend/comments.py || true
+
       - name: Save snapshots and topics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in research/views.json research/views_headline.json topics.txt; do [ -e "$f" ] && git add "$f"; done
+          for f in research/views.json research/views_headline.json research/comments_elite.json topics.txt; do [ -e "$f" ] && git add "$f"; done
           git commit -m "takeoff: views-per-hour check" || exit 0
           git pull --rebase --autostash
           git push
