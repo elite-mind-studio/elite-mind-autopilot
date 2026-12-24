@@ -7,15 +7,17 @@ const REPO = "elite-mind-studio/elite-mind-autopilot";
 // UTC slot, optional weekday (0 = Sunday), workflow file, inputs. Same times as dashboard/vercel.json,
 // rounded to the 15-minute tick (posts land in US Eastern prime time).
 const SLOTS = [
+  // 4 Elite Shorts a day from Dec 24 2026 (owner): 9:30 am, 11:30 am, 3 pm explainers and the 7 pm series
+  { at: "14:30", workflow: "autopilot.yml", inputs: { format: "short", series: "false", random_delay: "false" } }, // Elite 9:30 am ET
   { at: "16:30", workflow: "autopilot.yml", inputs: { format: "short", series: "false", random_delay: "false" } }, // Elite 11:30 am ET
-  { at: "20:00", workflow: "autopilot.yml", inputs: { format: "short", series: "false", random_delay: "false" } }, // Elite 3 pm ET (off in recovery mode)
+  { at: "20:00", workflow: "autopilot.yml", inputs: { format: "short", series: "false", random_delay: "false" } }, // Elite 3 pm ET (on: repo variable ELITE_THREE_A_DAY=true)
   { at: "00:00", workflow: "autopilot.yml", inputs: { format: "short", series: "true", random_delay: "false" } },  // Elite 7 pm ET series
   // Elite long video every day at 6 pm ET: after the day's Shorts and just before the free picture
   // allowance resets (00:00 UTC), so the Shorts keep their pictures
   { at: "23:00", workflow: "autopilot.yml", inputs: { format: "long", series: "false", random_delay: "false" } },
-  { at: "15:45", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline morning Short
+  // Headline morning slot (15:45) off: back on Jan 1 2027 with 1 Short a day (repo variable HEADLINE_RESUME_ON)
   // 20:15 Headline slot off since Dec 10 2026 (revival: 2 better Shorts a day instead of 3 weak ones)
-  { at: "23:30", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline evening Short
+  { at: "23:30", workflow: "headline.yml", inputs: { mode: "short" } },  // Headline evening Short, 6:30 pm ET
   // Every day: analytics lessons, million-view remakes, trending hashtags (owner, Dec 12)
   { at: "04:30", workflow: "research.yml", inputs: {} },
   // Every 4 hours: views-per-hour takeoff check (phone alert + follow-up queued first)

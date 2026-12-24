@@ -142,8 +142,10 @@ jobs:
           else
             # Headline Tales paused (owner, Dec 12 2026: every Short got 0 views, the channel looks throttled).
             # Hand-made Elite renders above still run. Unpause: set the repo variable HEADLINE_PAUSED=false
-            if [ "${{ vars.HEADLINE_PAUSED }}" = "true" ]; then
-              echo "Headline Tales is paused (repo variable HEADLINE_PAUSED=true)."; exit 0
+            # HEADLINE_RESUME_ON (YYYY-MM-DD) lifts the pause by itself from that UTC date (owner: back on Jan 1 2027)
+            resume_on="${{ vars.HEADLINE_RESUME_ON }}"
+            if [ "${{ vars.HEADLINE_PAUSED }}" = "true" ] && { [ -z "$resume_on" ] || [[ "$(date -u +%F)" < "$resume_on" ]]; }; then
+              echo "Headline Tales is paused (repo variable HEADLINE_PAUSED=true${resume_on:+, back on $resume_on})."; exit 0
             fi
             mode=auto
             if [ "${{ github.event.schedule }}" = "41 15 * * *" ] || [ "${{ github.event.schedule }}" = "23 23 * * *" ] || [ "${{ inputs.mode }}" = "short" ]; then
