@@ -52,9 +52,46 @@ async function dispatch(env, slot) {
   if (!r.ok) console.log(await r.text());
 }
 
+// Early-comment alerts (owner, Dec 24 2026): big channels in our niche. When one posts, a phone alert says
+// "comment now"; the owner writes the comment by hand (automated comments get flagged as spam).
+const WATCH = {
+  "UCU_W0oE_ock8bWKjALiGs8Q": "Charisma on Command", "UCkJEpR7JmS36tajD34Gp4VA": "Psych2Go",
+  "UCGq-a57w-aPwyi3pW7XLiHw": "The Diary Of A CEO", "UCIaH-gZIVC432YRjNVvnyCA": "Chris Williamson",
+  "UCL_f53ZEJxp8TtlOkHwMV9Q": "Jordan B Peterson", "UC2D2CMWXMOVWx7giW1n3LIg": "Andrew Huberman",
+  "UCybBViio_TH_uiFFDJuz5tg": "Einzelganger", "UCiRiQGCHGjDLT9FQXFW0I3A": "Academy of Ideas",
+  "UCtUId5WFnN82GdDy7DgaQ7w": "Better Ideas", "UCBIt1VN5j37PVM8LLSuTTlw": "Improvement Pill",
+  "UCir93b_ftqInEaDpsWYbo_g": "Practical Psychology", "UCvQECJukTDE2i6aCoMnS-Vg": "Big Think",
+  "UC-qsP49Ai2GymJgyKX38l1w": "Robert Greene",
+};
+
+async function newUploads(since) {
+  // Each channel's free RSS feed (no API quota); videos published since the previous tick
+  const found = [];
+  await Promise.all(Object.entries(WATCH).map(async ([id, name]) => {
+    try {
+      const xml = await (await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${id}`)).text();
+      for (const entry of xml.split("<entry>").slice(1, 4)) {
+        const vid = (entry.match(/<yt:videoId>([^<]+)/) || [])[1];
+        const title = (entry.match(/<title>([^<]+)/) || [])[1] || "";
+        const published = Date.parse((entry.match(/<published>([^<]+)/) || [])[1] || "");
+        if (vid && published >= since) found.push({ name, title, url: `https://youtu.be/${vid}` });
+      }
+    } catch (err) {
+      console.log(`feed ${name} failed: ${err}`);
+    }
+  }));
+  return found;
+}
+
 export default {
   async scheduled(event, env, ctx) {
     for (const slot of due(event.scheduledTime)) ctx.waitUntil(dispatch(env, slot));
+    ctx.waitUntil((async () => {
+      for (const v of await newUploads(event.scheduledTime - 15 * 60000)) {
+        await dispatch(env, { at: "alert", workflow: "comment_alert.yml",
+                              inputs: { channel: v.name, title: v.title.slice(0, 200), url: v.url } });
+      }
+    })());
   },
   // Health check only: shows what runs next. It never starts a workflow (no secret needed to view it).
   async fetch() {

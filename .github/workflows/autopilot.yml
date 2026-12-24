@@ -196,6 +196,10 @@ jobs:
             [ "${{ inputs.upload }}" = "false" ] && args="$args --no-upload"
             [ "${{ inputs.format }}" = "long" ] && args="$args --long"
             [ "${{ inputs.series }}" = "true" ] && args="$args --series"
+            # The 9:30 am ET slot (14:30 UTC) is the second series: "How to Read People (Part N/30)"
+            if [ "${{ inputs.format }}" != "long" ] && [ "${{ inputs.series }}" != "true" ] && [ "$(date -u +%H)" = "14" ]; then
+              args="$args --series2"
+            fi
           elif [ "${{ github.event.schedule }}" = "29 15 * * 5" ]; then
             args="--long"
           elif [ "${{ github.event.schedule }}" = "0 0 * * *" ]; then

@@ -948,7 +948,7 @@ Return ONLY JSON: {{"titles": ["...", "...", "...", "..."]}}""")
                     try:
                         playlist_id = add_to_playlist(video_response.get("id"), playlist_title)
                         emit(f"[+] Added to playlist: {playlist_title}", "success")
-                        if playlist_title == data.get("playlist"):
+                        if playlist_title == data.get("playlist") or (series and playlist_title == series["title"].title()):
                             binge_link = f"📚 Watch every {playlist_title} episode: https://www.youtube.com/playlist?list={playlist_id}"
                     except Exception as playlist_err:
                         emit(f"[-] Could not add to playlist: {playlist_err}", "warning")

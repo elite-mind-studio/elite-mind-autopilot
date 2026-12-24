@@ -1,0 +1,34 @@
+# Phone alert: a big channel in our niche just posted. Started by the Cloudflare scheduler (scheduler/worker.js)
+# within 15 minutes of the upload, so the owner can write an early, useful comment from the Elite Mind account
+# by hand (automated comments get flagged as spam).
+name: Comment alert
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        type: string
+        required: true
+      title:
+        type: string
+        required: true
+      url:
+        type: string
+        required: true
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send the phone alert
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          CHANNEL: ${{ inputs.channel }}
+          TITLE: ${{ inputs.title }}
+          URL: ${{ inputs.url }}
+        run: |
+          [ -z "$NTFY_TOPIC" ] && { echo "NTFY_TOPIC secret missing"; exit 0; }
+          curl -s -H "Title: Comment now: $CHANNEL just posted" -H "Click: $URL" -H "Tags: speech_balloon" \
+            -d "$TITLE - be one of the first comments: add a useful point from the Elite Mind account (no links, no self-promo). $URL" \
+            "https://ntfy.sh/$NTFY_TOPIC"

@@ -71,6 +71,9 @@ LONG_TOPICS_FILE = PROJECT_ROOT / "topics_long.txt"
 LONG_USED_TOPICS_FILE = PROJECT_ROOT / "topics_long_used.txt"
 SERIES_TOPICS_FILE = PROJECT_ROOT / "topics_series.txt"
 SERIES_USED_TOPICS_FILE = PROJECT_ROOT / "topics_series_used.txt"
+# A second series runs alongside (the 9:30 am ET slot): "How to Read People (Part N/30)", Dec 2026
+SERIES2_TOPICS_FILE = PROJECT_ROOT / "topics_series2.txt"
+SERIES2_USED_TOPICS_FILE = PROJECT_ROOT / "topics_series2_used.txt"
 STATE_FILE = PROJECT_ROOT / "autopilot_state.json"
 
 # Posting windows for `tick`: each day one random time is picked inside each
@@ -103,6 +106,8 @@ def _topic_files(video_format: str = "short"):
         return LONG_TOPICS_FILE, LONG_USED_TOPICS_FILE
     if video_format == "series":
         return SERIES_TOPICS_FILE, SERIES_USED_TOPICS_FILE
+    if video_format == "series2":
+        return SERIES2_TOPICS_FILE, SERIES2_USED_TOPICS_FILE
     return TOPICS_FILE, USED_TOPICS_FILE
 
 
@@ -159,6 +164,12 @@ def peek_topic(video_format: str = "short") -> str:
     """Return the next topic without consuming it, generating more if needed."""
     topics_file, used_file = _topic_files(video_format)
     topics = _read_lines(topics_file)
+    # Same-day news topics ("|| Expires: YYYY-MM-DD") are dropped once their day has passed
+    today = datetime.utcnow().strftime("%Y-%m-%d")
+    fresh = [t for t in topics if not (m := re.search(r"\|\|\s*Expires:\s*(\d{4}-\d{2}-\d{2})", t)) or m.group(1) >= today]
+    if len(fresh) != len(topics):
+        topics_file.write_text("\n".join(fresh) + "\n", encoding="utf-8")
+        topics = fresh
 
     if not topics:
         print(f"[*] {topics_file.name} is empty, generating new topics...")
@@ -399,7 +410,7 @@ def run_video(
     # The "series" queue holds "Part N/M" Shorts; when it runs dry, fall back
     # to the regular explainer queue
     queue = queue or video_format
-    if queue == "series" and not _read_lines(SERIES_TOPICS_FILE):
+    if queue in ("series", "series2") and not _read_lines(_topic_files(queue)[0]):
         queue = "short"
     # After a new long video, the next regular Short is its teaser (same topic, sends viewers to it)
     teaser = _teaser_target() if queue == "short" else None
@@ -420,7 +431,7 @@ def run_video(
     if teaser:
         payload["longTeaser"] = {"id": teaser["id"], "title": teaser["title"]}
     # End on a specific promise: the next topic in the same queue ("Coming up next: ...")
-    elif video_format == "short" and queue != "series":
+    elif video_format == "short" and queue not in ("series", "series2"):
         upcoming = _read_lines(_topic_files(queue)[0])[1:2]
         if upcoming:
             line, _, fixed = upcoming[0].partition("|| Title:")
@@ -615,7 +626,7 @@ if __name__ == "__main__":
         run_video(
             allow_upload="--no-upload" not in sys.argv[2:],
             video_format=video_format,
-            queue="series" if "--series" in sys.argv[2:] else None,
+            queue="series2" if "--series2" in sys.argv[2:] else "series" if "--series" in sys.argv[2:] else None,
         )
     elif command == "mark-posted":
         mark_posted()

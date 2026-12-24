@@ -93,6 +93,72 @@ def distinct_phrases(demand, count=10) -> list:
     return picked
 
 
+def us_trends() -> list:
+    """Google Trends' live US list (free RSS): [{"trend", "traffic", "headline", "source", "link"}]."""
+    import xml.etree.ElementTree as ET
+
+    import requests
+
+    ns = {"ht": "https://trends.google.com/trending/rss"}
+    try:
+        root = ET.fromstring(requests.get("https://trends.google.com/trending/rss?geo=US", timeout=20).content)
+    except Exception as err:
+        print(f"[-] US trends unavailable: {err}", flush=True)
+        return []
+    out = []
+    for item in root.iter("item"):
+        news = item.find("ht:news_item", ns)
+        out.append({
+            "trend": item.findtext("title", ""),
+            "traffic": item.findtext("ht:approx_traffic", "", ns),
+            "headline": news.findtext("ht:news_item_title", "", ns) if news is not None else "",
+            "source": news.findtext("ht:news_item_source", "", ns) if news is not None else "",
+            "link": news.findtext("ht:news_item_url", "", ns) if news is not None else "",
+        })
+    return out
+
+
+def news_ideas(trends: list) -> list:
+    """
+    Up to 2 "psychology of the news" Short topics from today's US trends, ready for the front of topics.txt.
+    They expire after a day (a news Short is only worth posting while people are searching for it).
+    """
+    if not trends:
+        return []
+    listing = "\n".join(f'- {t["trend"]} ({t["traffic"]} searches): "{t["headline"]}" ({t["source"]})' for t in trends)
+    reply = _chat(f"""You pick news for "Elite Mind Decoder", a psychology YouTube Shorts channel for US adults (social power,
+respect, body language, confidence, influence, how people behave). Today's US Google Trends with one headline each:
+{listing}
+
+Pick AT MOST 2 trends that have a strong human-behavior angle our viewers would search for: a viral argument or
+confrontation, a public feud, a comeback, someone keeping their cool under pressure, a famous person's habit or
+mindset, a crowd reaction. Skip weather, sports scores, stocks, deaths and tragedies, crimes, accusations,
+politics, health, anything featuring children, and anything where the headline alone does not tell you what happened.
+For each, the Short explains the PSYCHOLOGY behind it with one real, named study or concept, using ONLY what the
+headline says about the event. Never diagnose, insult or accuse a real person; talk about the behavior, not
+their character. Return ONLY JSON: {{"picks": [{{"trend": "...", "event": "one plain sentence of what happened,
+from the headline only", "psychology": "the named study or concept that explains it", "title": "under 60
+characters, names the person or event first, then the psychology hook"}}]}} (an empty list if nothing fits).""")
+    match = re.search(r"\{.*\}", reply or "", re.DOTALL)
+    try:
+        picks = json.loads(match.group(0)).get("picks", [])[:2] if match else []
+    except json.JSONDecodeError:
+        return []
+    expires = (datetime.now(timezone.utc) + timedelta(days=1)).strftime("%Y-%m-%d")
+    by_trend = {t["trend"].lower(): t for t in trends}
+    lines = []
+    for p in picks:
+        src = by_trend.get(str(p.get("trend", "")).lower(), {})
+        if not (p.get("event") and p.get("title")):
+            continue
+        lines.append(
+            f"In the news today: {p['event']} (reported by {src.get('source', 'the news')}: \"{src.get('headline', '')}\"). "
+            f"Explain the psychology behind it through {p.get('psychology', '')}, using only the reported facts; "
+            f"talk about the behavior, never diagnose or accuse anyone || Title: {p['title']} || Expires: {expires}"
+        )
+    return lines
+
+
 def phrase_heat(rows) -> list:
     """Per searched phrase: median views per day of the videos found for it (how hot the topic is right now)."""
     by_query = {}
@@ -541,8 +607,19 @@ def main():
         ]
     (OUT_DIR / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
+    trends = us_trends()
+    news = news_ideas(trends)
+    with (OUT_DIR / "report.md").open("a", encoding="utf-8") as report_md:
+        report_md.write("\n## US trends today\n" + "".join(f"- {t['trend']} ({t['traffic']}): {t['headline']}\n" for t in trends)
+                        + "\n## News Shorts picked\n" + "".join(f"- {n}\n" for n in news))
     if "--apply" in sys.argv:
         print("Added to queues:", apply_ideas(insights, [r["title"] for r in rows]))
+        if news:
+            # Same-day news goes to the very front: it is only worth posting while people search for it
+            queue = PROJECT_ROOT / "topics.txt"
+            existing = [l for l in queue.read_text(encoding="utf-8").splitlines() if l.strip()] if queue.exists() else []
+            queue.write_text("\n".join(news + existing) + "\n", encoding="utf-8")
+            print(f"Added {len(news)} news Shorts to the front of topics.txt")
     print(f"Analysed {len(rows)} videos; report in research/report.md")
 
 
