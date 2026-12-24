@@ -72,7 +72,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in research/comments_elite.json research/comments_headline.json research/report.md research/hashtags.json research/hashtags_headline.json research/report_headline.md channels/headline_tales/cases.txt research/lessons.json research/learning.md topics.txt topics_long.txt topics_series.txt; do [ -e "$f" ] && git add "$f"; done
+          for f in research/demand.json research/comments_elite.json research/comments_headline.json research/report.md research/hashtags.json research/hashtags_headline.json research/report_headline.md channels/headline_tales/cases.txt research/lessons.json research/learning.md topics.txt topics_long.txt topics_series.txt; do [ -e "$f" ] && git add "$f"; done
           git commit -m "research: daily viral report, remakes and hashtags" || exit 0
           git pull --rebase --autostash  # other files the run touched must not block the commit
           git push

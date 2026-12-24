@@ -33,6 +33,74 @@ DEFAULT_QUERIES = [
     "signs someone is manipulating you", "dark psychology tricks", "how to be more confident psychology",
     "stoicism marcus aurelius", "socrates lesson", "psychology experiment explained", "social psychology facts",
 ]
+# Live search demand: YouTube's US autocomplete for these seeds (plus a-z) shows what people type right now.
+# It is free (no API quota); the top phrases then become the day's outlier searches.
+DEMAND_SEEDS = [
+    "how to be respected", "how to make people respect you", "how to read people", "body language", "charisma",
+    "how to be more confident", "how to talk to anyone", "how to make people like you", "psychology facts",
+    "psychology tricks", "dark psychology", "manipulation tactics", "signs someone", "eye contact", "stoicism",
+    "why people", "how to deal with", "48 laws of power", "social skills", "how to get respect",
+]
+NICHE_WORDS = ("respect", "people", "psycholog", "body language", "charisma", "confident", "confidence", "talk",
+               "manipulat", "eye contact", "stoic", "read", "signs", "social", "power", "like you", "narcissist",
+               "lie", "lying", "jealous", "attractive", "silent", "mind", "deal with", "hate you", "ignore")
+JUNK_WORDS = ("song", "lyrics", "roblox", "movie", "kids", "game", "fnf", "remix", "slowed", "minecraft", "fortnite",
+              "nigerian", "yoruba", "dance", "trend", "meme", "filter", "album", "audiobook", "toddler", "autism",
+              "school", "crush", "girl", "boys", "feminine", "seattle", "anesthesia", "photoshop", "spm", "ft.",
+              "podcast", "asleep", "for women", "anxiety", "depression")
+
+
+def search_demand(seeds=DEMAND_SEEDS, top=40) -> list:
+    """[(phrase, score)]: what US viewers type into YouTube search in our lane, most popular first."""
+    import string
+    from collections import Counter
+    from concurrent.futures import ThreadPoolExecutor
+
+    import requests
+
+    def suggest(query):
+        try:
+            reply = requests.get("https://suggestqueries.google.com/complete/search",
+                                 params={"client": "firefox", "ds": "yt", "q": query, "gl": "US", "hl": "en"}, timeout=10)
+            return [s.lower() for s in reply.json()[1] if isinstance(s, str)]
+        except Exception:
+            return []
+
+    queries = list(seeds) + [f"{s} {c}" for s in seeds for c in string.ascii_lowercase]
+    with ThreadPoolExecutor(16) as pool:
+        replies = list(pool.map(suggest, queries))
+    score = Counter()
+    for query, phrases in zip(queries, replies):
+        weight = 1.0 if query in seeds else 0.35  # a phrase ranked high for the bare seed is the strongest signal
+        for rank, phrase in enumerate(phrases):
+            if (2 <= len(phrase.split()) <= 7 and any(w in phrase for w in NICHE_WORDS)
+                    and not any(w in phrase for w in JUNK_WORDS)):
+                score[phrase] += weight * (10 - rank)
+    return [(p, round(s, 1)) for p, s in score.most_common(top)]
+
+
+def distinct_phrases(demand, count=10) -> list:
+    """The most popular phrases, skipping near-repeats ("how to be respected" / "... by others") so each search is new."""
+    stop = {"how", "to", "be", "by", "you", "the", "a", "of", "people", "others", "make", "get"}
+    picked, seen = [], []
+    for phrase, _ in demand:
+        words = set(phrase.split()) - stop
+        if words and not any(len(words & s) / len(words) >= 0.5 for s in seen):
+            picked.append(phrase)
+            seen.append(words)
+        if len(picked) == count:
+            break
+    return picked
+
+
+def phrase_heat(rows) -> list:
+    """Per searched phrase: median views per day of the videos found for it (how hot the topic is right now)."""
+    by_query = {}
+    for r in rows:
+        by_query.setdefault(r["query"], []).append(r["views_per_day"])
+    return sorted(((q, round(statistics.median(v)), len(v)) for q, v in by_query.items()), key=lambda x: -x[1])
+
+
 # "Proven" = at least this many views; these topics already showed they can reach millions
 PROVEN_VIEWS = int(os.getenv("RESEARCH_PROVEN_VIEWS", "1000000"))
 # Long explainers (4+ minutes) reach fewer views, so a lower bar counts as proven for them
@@ -148,7 +216,7 @@ def _chat(prompt: str) -> str:
         return hosted_chat(prompt)
 
 
-def ai_insights(top, patterns):
+def ai_insights(top, patterns, demand=(), heat=()):
 
     listing = "\n".join(
         f'- "{r["title"]}" | {r["views"]:,} views | {r["outlier"]}x channel size | {r["seconds"]}s | like rate {r["like_rate"]}%'
@@ -176,6 +244,8 @@ def ai_insights(top, patterns):
         for r in sorted(top, key=lambda r: r["views"], reverse=True)
         if r["views"] >= PROVEN_LONG_VIEWS and r["seconds"] >= 240
     )[:4000] or "(none this week)"
+    demand_block = "\n".join(f"- {p} (popularity {s})" for p, s in demand[:30]) or "(not available today)"
+    heat_block = "\n".join(f"- {q}: new videos get a median {v:,} views a day ({n} found)" for q, v, n in heat) or "(none)"
     prompt = f"""
 You are a YouTube growth analyst for "Elite Mind Decoder", a faceless psychology channel for a mostly
 US adult audience. What wins on OUR channel: 1-1.5 minute Shorts on social power psychology (earning
@@ -194,6 +264,15 @@ Recent videos that outperformed their channel size the most:
 Title stats: {json.dumps(patterns)}
 {own}
 
+WHAT US VIEWERS ARE TYPING INTO YOUTUBE SEARCH RIGHT NOW (live autocomplete, most popular first):
+{demand_block}
+
+HOW HOT EACH SEARCH IS (videos from the last 90 days):
+{heat_block}
+
+Aim most ideas at the most popular and hottest searches above: the title STARTS with the searched phrase or
+its exact promise (e.g. "How to Read People: 3 Signs Most Miss"), and the video opens by stating that payoff.
+
 Make OUR OWN videos on proven topics. Take the topic and the promise to the viewer, NEVER their words:
 write a brand-new title, and build each idea on a real, checkable source (a named study, book, or person).
 Never copy or lightly reword another video's title, script or hook. Skip anything you cannot ground in a
@@ -203,7 +282,7 @@ Return ONLY JSON with these keys:
 "patterns": 6 short bullet strings on what the proven winners have in common (topic, angle, emotion, title formula),
 "title_formulas": 5 reusable title templates,
 "hooks": 5 opening lines in that style, in our own words,
-"shorts": 8 objects {{"from": "<the exact PROVEN title it is our version of>", "topic": "<what our Short covers, naming the real study, book or person behind it>", "title": "<our own curiosity title>"}}. Every one must take on a PROVEN topic (same subject and promise, e.g. reading liars, body language confidence, resisting manipulation, earning respect, learned helplessness), stay in our lane, and never be generic self-help (no gratitude, productivity or morning-routine hacks). Titles: specific and curious like our winners ("7 Silent Signals That Make People Respect You Before You Speak", "Socrates Said This Right Before They Sentenced Him to Death"), never "#1 Way" or "Will Change Your Life", under 60 characters with the subject and hook in the first 40 (the mobile Shorts feed cuts there),
+"shorts": 12 objects {{"from": "<the exact PROVEN title it is our version of>", "topic": "<what our Short covers, naming the real study, book or person behind it>", "title": "<our own curiosity title>", "search": "<the searched phrase above it targets, or empty>"}}. Every one must take on a PROVEN topic or a top search (same subject and promise, e.g. reading liars, body language confidence, resisting manipulation, earning respect, learned helplessness), stay in our lane, and never be generic self-help (no gratitude, productivity or morning-routine hacks). Titles: specific and curious like our winners ("7 Silent Signals That Make People Respect You Before You Speak", "Socrates Said This Right Before They Sentenced Him to Death"), never "#1 Way" or "Will Change Your Life", under 60 characters with the subject and hook in the first 40 (the mobile Shorts feed cuts there),
 "clay": 3 real psychology experiments that would make a great "In this town..." claymation story (name, year, researcher, the result),
 "long": 3 objects {{"from": "<the exact PROVEN LONG title it is our version of>", "topic": "<an 8-12 minute explainer: the chapters it covers, each built on a named real study, book or person>", "title": "<our own curiosity title>"}}, same subject and promise as the proven long video, deeper and better sourced, in our lane (no POV, no generic self-help).
 """
@@ -285,7 +364,7 @@ def apply_ideas(insights, sources=()):
 
     shorts = [t for t in (_line(x) for x in insights.get("shorts", [])) if t and ours(t)]
     added = {
-        "shorts": interleave("topics.txt", shorts[:6]),
+        "shorts": interleave("topics.txt", shorts[:10]),
         "long": interleave("topics_long.txt", [t for t in (_line(x) for x in insights.get("long", [])) if t and ours(t)][:2], every=1),
     }
     series_file = PROJECT_ROOT / "topics_series.txt"
@@ -414,26 +493,42 @@ def main():
         rows = json.loads(raw_file.read_text(encoding="utf-8"))
     else:
         youtube = get_authenticated_service()
-        rows = collect(youtube, queries)
+        if not os.getenv("RESEARCH_QUERIES"):
+            # The day's searches come from live demand: the 10 most-typed phrases in our lane, last 90 days
+            # (10 phrases x 2 lengths = 2,000 quota units, the same as the old fixed list)
+            demand = search_demand()
+            if len(demand) >= 5:
+                queries = distinct_phrases(demand)
+            (OUT_DIR / "demand.json").write_text(json.dumps(demand, indent=1), encoding="utf-8")
+        rows = collect(youtube, queries, days=90 if queries != DEFAULT_QUERIES else 365)
         raw_file.write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
     if any("hashtags" in r for r in rows):
         from hashtags import save as save_hashtags
 
         save_hashtags(rows)
     patterns = title_patterns(rows[:100])
-    insights = ai_insights(rows, patterns)
+    demand_file = OUT_DIR / "demand.json"
+    demand = [tuple(x) for x in json.loads(demand_file.read_text(encoding="utf-8"))] if demand_file.exists() else []
+    heat = phrase_heat(rows)
+    insights = ai_insights(rows, patterns, demand, heat)
 
     OUT_DIR.mkdir(exist_ok=True)
     report = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "queries": queries,
         "patterns": patterns,
+        "demand": demand,
+        "heat": heat,
         "insights": insights,
         "top": rows[:40],
     }
     (OUT_DIR / "report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    lines = [f"# Viral research - {report['generated']}", "", "## Top outliers"]
+    lines = [f"# Viral research - {report['generated']}", "", "## What US viewers are searching (live)"]
+    lines += [f"- {p} ({sc})" for p, sc in demand[:25]]
+    lines += ["", "## How hot each search is (last 90 days, median views a day)"]
+    lines += [f"- {q}: {v:,}/day ({n} videos)" for q, v, n in heat]
+    lines += ["", "## Top outliers"]
     lines += [f"- **{r['outlier']}x** | {r['views']:,} views | {r['seconds']}s | [{r['title']}](https://youtu.be/{r['id']})" for r in rows[:20]]
     lines += ["", "## Title stats", "```", json.dumps(patterns, indent=2), "```"]
     lines += ["", f"## Proven ({PROVEN_VIEWS:,}+ views)"]
