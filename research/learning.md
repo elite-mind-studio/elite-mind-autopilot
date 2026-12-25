@@ -1,27 +1,27 @@
-# What our own videos teach us - 2026-12-24
+# What our own videos teach us - 2026-12-25
 
-The most successful videos are those that clearly state their payoff in the hook, have a concise and engaging title, and are around 1-2 minutes long, while the least successful ones often start with generic hooks, have slower pacing, and fail to retain viewers. The data suggests that videos with specific, attention-grabbing hooks and topics related to social power psychology, manipulation, and respect tend to perform better.
+Videos that clearly state their payoff in the hook, have a mix of psychology and practical application, and are concise tend to perform better, while those with generic hooks, slow pacing, and lack of clear payoff struggle to retain viewers. The data suggests that focusing on specific, actionable topics and using attention-grabbing hooks that deliver on their promise can lead to increased engagement and viewer retention.
 
 ## Average % watched by format
 - explainer short: 55.3%
-- series short: 68.7%
-- long: 39.5%
+- series short: 68.0%
+- long: 40.0%
 
 ## Script tips
-- Open your video by stating the specific payoff or benefit that viewers can expect to gain, such as 'Learn the 5 Sneaky Supermarket Mind Tricks That Make You Spend More'
-- Keep your pacing engaging and concise, aiming for a length of around 1-2 minutes to maximize viewer retention
-- Avoid using generic hooks like 'I bet you didn't know this' and instead focus on creating a clear and compelling title that accurately reflects the content of the video
-- End your video with a strong call-to-action or a thought-provoking question to encourage viewers to rewatch and engage with the content
+- Open the video by stating the specific payoff, such as 'Here are the 5 silent signals that make people respect you' to immediately convey the value of the video.
+- Keep the pacing concise and focused, aiming for a length of 60-90 seconds to maintain viewer engagement.
+- Use a clear and direct tone, avoiding generic hooks and instead opting for a straightforward presentation of the topic.
+- End the video with a clear call-to-action or a thought-provoking question to encourage viewers to rewatch or engage with the content further.
 
 ## Topic tips
-- Focus on topics related to social power psychology, manipulation, and respect, as these tend to perform well with our audience
-- Use specific and attention-grabbing titles that clearly convey the content and benefit of the video
-- Explore topics that are grounded in real studies or experiments, as these tend to be more engaging and credible for our viewers
+- Choose topics that have a clear, practical application, such as '5 Sneaky Supermarket Mind Tricks That Make You Spend More' or '7 Silent Psychology Tricks That Instantly Earn You Respect'.
+- Focus on specific, actionable advice rather than general or theoretical concepts, as these tend to resonate more with viewers.
+- Use attention-grabbing titles that accurately reflect the content of the video, avoiding clickbait or misleading titles that may deter viewers.
 
 ## More like
 - The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to
 - 7 Silent Psychology Tricks That Instantly Earn You Respect
-- The 8-Page Playbook They Use to Control People #shorts
+- 5 Sneaky Supermarket Mind Tricks That Make You Spend More
 
 ## Less like
 - Why Some People Never Call Family: The Psychology Behind Social Silence
@@ -32,22 +32,23 @@ The most successful videos are those that clearly state their payoff in the hook
 
 | Video | Format | Views | Watched | Kept at 10% / half / end | Subs |
 |---|---|---|---|---|---|
-| [The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to](https://youtu.be/pfnxb9kDB_4) | series short | 49 | 201.8% (151s) | 232% / 204% / 161% | +0 |
+| [The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to](https://youtu.be/pfnxb9kDB_4) | series short | 50 | 196.7% (147s) | 228% / 200% / 155% | +0 |
 | [How to Stay Calm When Family Pushes Your Buttons This Thanksgiving](https://youtu.be/ULj_1y4CHcQ) | explainer short | 132 | 132.2% (92s) | 178% / 132% / 98% | +1 |
 | [5 Sneaky Supermarket Mind Tricks That Make You Spend More](https://youtu.be/VcTQsR5HMZE) | explainer short | 60 | 106.5% (67s) | 156% / 97% / 67% | +0 |
 | [He Offers You $1 Million a Year… Then the Cleaner Whispers "Don't Sign" #shorts](https://youtu.be/bp8YOmHJBvk) | explainer short | 44 | 87.6% (125s) | 106% / 89% / 61% | +0 |
 | [4 Brain Hacks That Keep You Broke (And How to Stop Them)](https://youtu.be/pej4QAiBc0s) | explainer short | 46 | 84.4% (48s) | 129% / 88% / 46% | +0 |
-| [The 8-Page Playbook They Use to Control People #shorts](https://youtu.be/jFmJIeCIyAQ) | explainer short | 1063 | 84.0% (49s) | 126% / 81% / 52% | +19 |
+| [The 8-Page Playbook They Use to Control People #shorts](https://youtu.be/jFmJIeCIyAQ) | explainer short | 1064 | 84.0% (49s) | 126% / 81% / 52% | +19 |
 | [7 Silent Psychology Tricks That Instantly Earn You Respect 🚀](https://youtu.be/iBdodg4iZ44) | explainer short | 1146 | 81.2% (64s) | 116% / 77% / 50% | +14 |
 | [5 Money Traps That Look Like Smart Financial Moves](https://youtu.be/HI-yifDmNlk) | explainer short | 39 | 81% (53s) | 110% / 81% / 43% | +0 |
 | [Rich vs Poor: Same Salary, Worlds Apart Life in 60 Seconds!](https://youtu.be/qjbvMOrB8t0) | explainer short | 292 | 74.3% (40s) | 119% / 75% / 35% | +0 |
 | [Psychology tricks to control any room (Part 2/5): Body language of power](https://youtu.be/CTGUZ1Den70) | series short | 162 | 74.3% (54s) | 99% / 75% / 39% | +3 |
+| [4 Timeless Money Secrets from The Richest Man in Babylon 🚀💰](https://youtu.be/GOck2koQh8A) | explainer short | 78 | 71.9% (44s) | 116% / 74% / 30% | +0 |
 | [How Socrates Won Every Argument Without Shouting](https://youtu.be/Zk14qKqgGvE) | explainer short | 67 | 70.6% (35s) | 113% / 67% / 33% | +0 |
 | [Socrates: Speak, So That I May See You](https://youtu.be/Eh3vT4xq9ug) | explainer short | 26 | 70.2% (44s) | -% / -% / -% | +0 |
 | [Billionaire for a Day: My Wild POV as Their Assistant in 60 Seconds!](https://youtu.be/wjPPclTm13Q) | explainer short | 37 | 69.4% (36s) | 125% / 75% / 50% | +0 |
 | [Everyone in the Room Gave the Wrong Answer. Would You Go Along? #shorts](https://youtu.be/Hg8A9DnE80g) | explainer short | 26 | 68.9% (50s) | 82% / 64% / 64% | +0 |
 | [This Famous Socrates Quote Is Fake](https://youtu.be/ctHQxh_0aKY) | explainer short | 21 | 68.4% (62s) | 114% / 64% / 29% | +1 |
-| [Why Almost Every Price Ends in .99](https://youtu.be/enjz1JTkYQ4) | explainer short | 579 | 67.7% (35s) | 121% / 63% / 28% | +1 |
+| [Why Almost Every Price Ends in .99](https://youtu.be/enjz1JTkYQ4) | explainer short | 580 | 67.5% (35s) | 121% / 63% / 28% | +1 |
 | [The 7 Levels of Manipulation (Most People Only Spot the First Two) #shorts](https://youtu.be/uXVEshAiRp8) | explainer short | 120 | 65.3% (80s) | 74% / 62% / 56% | +1 |
 | [5 Illegal-Feeling Eye-Contact Hacks to Instantly Boost Your Charisma](https://youtu.be/d7uh2Hru3cI) | explainer short | 145 | 65.0% (17s) | 126% / 59% / 31% | +0 |
 | [3 Illegal-Feeling Eye Contact Hacks That Instantly Boost Your Charisma](https://youtu.be/Y0PAx--o7fw) | explainer short | 1291 | 64.6% (56s) | 102% / 57% / 33% | +8 |
@@ -93,17 +94,18 @@ The most successful videos are those that clearly state their payoff in the hook
 | [Socrates Warned Us: The Best Speaker Beats the Smartest Person in the Room](https://youtu.be/o2hUAQj3HVg) | explainer short | 235 | 38.6% (30s) | 83% / 30% / 10% | +0 |
 | [6 Signs Someone Secretly Feels Intimidated by You](https://youtu.be/6TqJdnjg-bQ) | explainer short | 20 | 38.0% (30s) | -% / -% / -% | +0 |
 | [5 Surprising Reasons Your Salary Never Feels Enough – Must-Watch Money Hacks!](https://youtu.be/CL9F0ijZscI) | explainer short | 128 | 37.8% (27s) | 88% / 29% / 10% | +0 |
+| [4 Hidden Mind Traps That Make Even Geniuses Lose Money Fast](https://youtu.be/IraYHURtERM) | explainer short | 1013 | 36.8% (25s) | 83% / 26% / 18% | +0 |
 | [Socrates' Money Rule That Rich People Follow](https://youtu.be/AN-pim5ZK7k) | explainer short | 42 | 36.0% (22s) | 84% / 32% / 4% | +0 |
-| [Socrates' Rule for People Who Hurt You](https://youtu.be/74Idl5wofJs) | explainer short | 22 | 34.9% (24s) | 77% / 31% / 15% | +0 |
+| [Socrates' Rule for People Who Hurt You](https://youtu.be/74Idl5wofJs) | explainer short | 23 | 34.9% (24s) | 77% / 31% / 15% | +0 |
 | [4 Body Language Hacks That Instantly Earn Respect 🚀](https://youtu.be/lXFeWwou4Lc) | explainer short | 78 | 34.8% (27s) | 64% / 33% / 12% | +0 |
+| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 151 | 34.2% (186s) | 62% / 28% / 23% | +3 |
 | [Master the Art of Conversation: Keep Everyone Hooked on Your Words!](https://youtu.be/Vzx0CNlsccE) | long | 25 | 34.1% (102s) | -% / -% / -% | +0 |
 | [The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol](https://youtu.be/FRtJM_5pMBs) | explainer short | 1177 | 33.4% (23s) | 73% / 28% / 7% | +1 |
-| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 139 | 32.9% (179s) | 63% / 26% / 22% | +3 |
 | [Psychology tricks to control any room (Part 3/5): Voice and silence](https://youtu.be/kddpwG303S8) | series short | 750 | 32.8% (25s) | 78% / 28% / 5% | +3 |
-| [Marshmallow Test: Self-Control Wins](https://youtu.be/YrcMB2zyuGw) | explainer short | 175 | 31.7% (23s) | 72% / 22% / 13% | +1 |
+| [Marshmallow Test: Self-Control Wins](https://youtu.be/YrcMB2zyuGw) | explainer short | 174 | 31.2% (22s) | 71% / 21% / 13% | +1 |
 | [Speak like you own the room (Part 4/5): Speak slower, sound richer](https://youtu.be/Q-vEGCwvlG0) | series short | 103 | 30.8% (19s) | 72% / 24% / 7% | +0 |
 | [A Stranger Texts You: "$800 Tonight or I Send Your Photos." Do This Instead #shorts](https://youtu.be/o8FaqU4rdtc) | explainer short | 44 | 30.3% (26s) | 61% / 25% / 4% | +0 |
 | [Discipline Trumps Motivation: The Secret to Success #Shorts](https://youtu.be/s4BrPRcxadQ) | explainer short | 100 | 25.2% (21s) | 70% / 15% / 10% | +3 |
 | [Why Some People Never Call Family: The Psychology Behind Social Silence](https://youtu.be/UNsgrs38Tyk) | explainer short | 814 | 25.1% (14s) | 68% / 16% / 5% | +3 |
-| [Never Look Down When You Break Eye Contact. Do This Instead](https://youtu.be/kiTtpcES2A8) | explainer short | 26 | 24.1% (15s) | 73% / 9% / 9% | +0 |
+| [Never Look Down When You Break Eye Contact. Do This Instead](https://youtu.be/kiTtpcES2A8) | explainer short | 27 | 23.4% (15s) | 75% / 8% / 8% | +0 |
 | [5 Illegal-Feeling Body Language Hacks That Make People Respect You](https://youtu.be/iKcbonsKOvM) | explainer short | 26 | 16.8% (12s) | -% / -% / -% | +0 |
