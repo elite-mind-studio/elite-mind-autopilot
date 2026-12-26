@@ -1,16 +1,16 @@
-# US trends 2026-12-25
+# US trends 2026-12-26
 
-- will anderson jr. (2000+): Big numbers, big performances and a chance at Pro Bowl honors
-- tom brady (500+): Tom Brady’s 3 Lookalike Kids Nearly Towered Over Him in Matching Christmas Pajamas
-- jake elliott (500+): Jake Elliott's 41-yard FG brings Texans-Eagles game into a 10-10 tie
-- octomom (200+): Octomom Lifts the Lid on the Nightmare Behind Her Notoriety
-- kurt russell (500+): Kurt Russell, 75, cuts a stylish figure in snowy Aspen — inside his cherished life with Goldie Hawn
-- sony playstation (500+): FromSoftware is preparing a new PlayStation 6 exclusive that will bring back the brutal magic of Soul Sacrifice.
-- nancy guthrie (500+): Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy
-- michael strahan (200+): ‘GMA’ Fans Rally Around Michael Strahan After Seeing His Major Career News
-- robin williams (500+): Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close
-- los angeles (500+): Administration Sends Money Meant For Blue-State Water Projects to Florida
+- al horford (200+): "We're trading for Moses and Jimmy. And giving nothing up" – Steve Kerr on Warriors' plan amid trade rumors
+- aeropuerto internacional de miami (200+): Aeropuerto de Miami invierte $14,000 millones en renovaciones. Vea qué está cambiando
+- warriors game (5000+): Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game
+- if the rams lose today are they out of the playoffs (1000+): The Rams and Commanders face elimination this weekend
+- tutu atwell (500+): Matthew Stafford 'felt awful' about throw that got Tutu Atwell leveled
+- dante fowler (500+): Seahawks benefitting from veteran edge rusher's encouraging surge
+- ty simpson (200+): Rams' Ty Simpson: Emergency QB again Friday
+- david fincher (500+): Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’
+- matthew stafford wife (200+): Matthew Stafford Says His Family Is Celebrating Christmas a Few Days After the Holiday Due to His Football Game
+- ashton kutcher (200+): Ashton Kutcher lays out 'devil’s advocate' argument against the SaaSpocalypse
 
 ## News Shorts picked
-- In the news today: Octomom spoke about the nightmare behind her notoriety. (reported by Yahoo: "Octomom Lifts the Lid on the Nightmare Behind Her Notoriety"). Explain the psychology behind it through Stigma management theory — when people try to control the social damage of a controversial public identity., using only the reported facts; talk about the behavior, never diagnose or accuse anyone || Title: Octomom and Stigma Management || Expires: 2026-12-26
-- In the news today: Kurt Russell was seen looking stylish in snowy Aspen while the story highlighted his life with Goldie Hawn. (reported by Yahoo: "Kurt Russell, 75, cuts a stylish figure in snowy Aspen — inside his cherished life with Goldie Hawn"). Explain the psychology behind it through Impression formation — people quickly read status, confidence, and social appeal from appearance and setting., using only the reported facts; talk about the behavior, never diagnose or accuse anyone || Title: Kurt Russell and Impression Formation || Expires: 2026-12-26
+- In the news today: Ashton Kutcher laid out a "devil’s advocate" argument against the SaaSpocalypse. (reported by the news: ""). Explain the psychology behind it through Devil’s advocacy: deliberately arguing the other side to reduce groupthink and pressure-test ideas before people settle on a consensus., using only the reported facts; talk about the behavior, never diagnose or accuse anyone || Title: Ashton Kutcher and Devil’s Advocacy || Expires: 2026-12-27
+- In the news today: Matthew Stafford said his family is celebrating Christmas a few days late because of his football game. (reported by the news: ""). Explain the psychology behind it through Commitment and prioritization: people often adapt family routines around a high-stakes role when a deadline or performance pressure is temporarily in control., using only the reported facts; talk about the behavior, never diagnose or accuse anyone || Title: Matthew Stafford and Priority Shifts || Expires: 2026-12-27
