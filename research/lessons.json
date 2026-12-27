@@ -1,33 +1,54 @@
 {
-  "summary": "Videos that clearly state their payoff in the hook, have a mix of psychology and practical application, and are concise tend to perform better, while those with generic hooks, slow pacing, and lack of clear payoff struggle to retain viewers. The data suggests that focusing on specific, actionable topics and using attention-grabbing hooks that deliver on their promise can lead to increased engagement and viewer retention.",
+  "summary": "The most successful videos are those with clear and direct hooks that state the payoff, such as '3 Signs Most Miss' or '5 Sneaky Supermarket Mind Tricks', and have a mix of psychology and self-improvement topics. In contrast, videos with generic hooks like 'I bet you didn't know this' or those that are too long or slow-paced tend to perform poorly.",
   "script_tips": [
-    "Open the video by stating the specific payoff, such as 'Here are the 5 silent signals that make people respect you' to immediately convey the value of the video.",
-    "Keep the pacing concise and focused, aiming for a length of 60-90 seconds to maintain viewer engagement.",
-    "Use a clear and direct tone, avoiding generic hooks and instead opting for a straightforward presentation of the topic.",
-    "End the video with a clear call-to-action or a thought-provoking question to encourage viewers to rewatch or engage with the content further."
+    "Open the video by stating the payoff, such as 'Here are the 3 signs most people miss when trying to read others' or 'You'll learn the 5 sneaky supermarket mind tricks that make you spend more'.",
+    "Keep the pacing of the video engaging, with a mix of interesting facts and explanations, and avoid slow or dry sections that may cause viewers to lose interest.",
+    "Aim for a video length of 60-90 seconds, as videos within this range tend to perform better than those that are too short or too long.",
+    "End the video with a clear call-to-action or a thought-provoking question, and consider adding a cliffhanger or a teaser for the next video to encourage viewers to keep watching."
   ],
   "topic_tips": [
-    "Choose topics that have a clear, practical application, such as '5 Sneaky Supermarket Mind Tricks That Make You Spend More' or '7 Silent Psychology Tricks That Instantly Earn You Respect'.",
-    "Focus on specific, actionable advice rather than general or theoretical concepts, as these tend to resonate more with viewers.",
-    "Use attention-grabbing titles that accurately reflect the content of the video, avoiding clickbait or misleading titles that may deter viewers."
+    "Focus on topics that combine psychology and self-improvement, such as body language, manipulation, and confidence-building, as these tend to be popular and engaging.",
+    "Use specific and attention-grabbing titles that clearly convey the topic and payoff of the video, such as 'How to Read People: 3 Signs Most Miss' or '5 Silent Psychology Tricks That Instantly Earn You Respect'.",
+    "Avoid using generic or clickbait-style titles that may come across as insincere or misleading, and instead opt for titles that are clear, concise, and accurate."
   ],
   "more_like": [
+    "How to Read People: 3 Signs Most Miss",
     "The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to",
-    "7 Silent Psychology Tricks That Instantly Earn You Respect",
-    "5 Sneaky Supermarket Mind Tricks That Make You Spend More"
+    "7 Silent Psychology Tricks That Instantly Earn You Respect"
   ],
   "less_like": [
     "Why Some People Never Call Family: The Psychology Behind Social Silence",
     "Discipline Trumps Motivation: The Secret to Success #Shorts",
     "Never Look Down When You Break Eye Contact. Do This Instead"
   ],
-  "generated": "2026-12-25",
+  "generated": "2026-12-27",
   "avg_watch_pct_by_kind": {
-    "explainer short": 55.3,
-    "series short": 68.0,
-    "long": 40.0
+    "explainer short": 59.1,
+    "series short": 67.4,
+    "long": 39.9
   },
   "videos": [
+    {
+      "id": "2LU8udd35zc",
+      "title": "How to Read People: 3 Signs Most Miss",
+      "kind": "explainer short",
+      "seconds": 67,
+      "views": 28,
+      "avg_watch_s": 157,
+      "avg_watch_pct": 235.4,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "Do you ever wonder why you misread someone's true intentions in just seconds?",
+      "topic": "How to read people: 3 signals research says most people miss, the baseline (notice how someone normally acts before judging a change), clusters of cues rather than one gesture (Joe Navarro, ex-FBI, What Every Body Is Saying), and feet and torso orientation showing where attention really is || Title: How to Read People: 3 Signs Most Miss",
+      "kept_at_10pct": 287,
+      "kept_at_50pct": 260,
+      "kept_at_end": 213,
+      "hook_leak_30s": -160,
+      "cliff_at_s": 36,
+      "cliff_pct": 20.0,
+      "slide_per_min": 29.9
+    },
     {
       "id": "pfnxb9kDB_4",
       "title": "The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to",
@@ -48,6 +69,27 @@
       "cliff_at_s": 45,
       "cliff_pct": 6.9,
       "slide_per_min": 50.6
+    },
+    {
+      "id": "AbnpJQTCS1o",
+      "title": "How to Read Feet Signals: 4 Clues",
+      "kind": "explainer short",
+      "seconds": 64,
+      "views": 115,
+      "avg_watch_s": 85,
+      "avg_watch_pct": 134.3,
+      "likes_per_100": 4.3,
+      "shares": 0,
+      "subs_gained": 1,
+      "hook": "Do you want to decode anyone's true thoughts just by watching their feet?",
+      "topic": "A follow-up to our Short 'How to Read People: Watch the Feet', which is taking off: go deeper on the same idea with new points, grounded in a different real study, book or person; open by naming the idea so the viewer knows it's the sequel",
+      "kept_at_10pct": 183,
+      "kept_at_50pct": 130,
+      "kept_at_end": 99,
+      "hook_leak_30s": -33,
+      "cliff_at_s": 61,
+      "cliff_pct": 4.6,
+      "slide_per_min": 78.1
     },
     {
       "id": "ULj_1y4CHcQ",
@@ -134,7 +176,7 @@
       "title": "The 8-Page Playbook They Use to Control People #shorts",
       "kind": "explainer short",
       "seconds": 59,
-      "views": 1064,
+      "views": 1072,
       "avg_watch_s": 49,
       "avg_watch_pct": 84.0,
       "likes_per_100": 3.5,
@@ -187,6 +229,27 @@
       "cliff_at_s": 61,
       "cliff_pct": 9.5,
       "slide_per_min": 64.9
+    },
+    {
+      "id": "JfD3ZLWRAtU",
+      "title": "The 48 Laws of Power Explained (Part 4/48): Law 4: Always Say Less Than Necessary",
+      "kind": "series short",
+      "seconds": 72,
+      "views": 24,
+      "avg_watch_s": 58,
+      "avg_watch_pct": 80.7,
+      "likes_per_100": 12.5,
+      "shares": 0,
+      "subs_gained": 2,
+      "hook": "You won't believe this.",
+      "topic": "The 48 Laws of Power Explained (Part 4/48): Law 4: Always Say Less Than Necessary | Next: Law 5: So Much Depends on Reputation, Guard It With Your Life",
+      "kept_at_10pct": 118,
+      "kept_at_50pct": 73,
+      "kept_at_end": 45,
+      "hook_leak_30s": 18,
+      "cliff_at_s": 67,
+      "cliff_pct": 9.1,
+      "slide_per_min": 75.7
     },
     {
       "id": "qjbvMOrB8t0",
@@ -265,20 +328,6 @@
       "kept_at_end": 33
     },
     {
-      "id": "Eh3vT4xq9ug",
-      "title": "Socrates: Speak, So That I May See You",
-      "kind": "explainer short",
-      "seconds": 63,
-      "views": 26,
-      "avg_watch_s": 44,
-      "avg_watch_pct": 70.2,
-      "likes_per_100": 3.8,
-      "shares": 0,
-      "subs_gained": 0,
-      "hook": "You won't believe this one.",
-      "topic": "Socrates Decoded series: quote the exact line, say where it comes from, explain it in plain modern words with one real-life example, give one practical lesson. End with: 'Subscribe for the next Socrates lesson.' #3 'Speak, so that I may see you' (attributed to Socrates by the Roman writer Apuleius, Florida 2). Lesson: people judge your mind within seconds of hearing you speak. || Title: Socrates: Speak, So That I May See You || Playlist: Socrates Decoded || Ask: 👇 Which Socrates quote should we decode next? Drop it in the comments."
-    },
-    {
       "id": "wjPPclTm13Q",
       "title": "Billionaire for a Day: My Wild POV as Their Assistant in 60 Seconds!",
       "kind": "explainer short",
@@ -336,6 +385,27 @@
       "cliff_at_s": 37,
       "cliff_pct": 14.3,
       "slide_per_min": 78.5
+    },
+    {
+      "id": "VIn52iaXU44",
+      "title": "The 48 Laws of Power Explained (Part 7/48): Law 7: Get Others to Do the Work for You, but Always Tak",
+      "kind": "series short",
+      "seconds": 102,
+      "views": 22,
+      "avg_watch_s": 68,
+      "avg_watch_pct": 67.6,
+      "likes_per_100": 4.5,
+      "shares": 1,
+      "subs_gained": 1,
+      "hook": "Part 7: Let others work, you claim the glory.",
+      "topic": "The 48 Laws of Power Explained (Part 7/48): Law 7: Get Others to Do the Work for You, but Always Take the Credit | Next: Law 8: Make Other People Come to You",
+      "kept_at_10pct": 119,
+      "kept_at_50pct": 62,
+      "kept_at_end": 38,
+      "hook_leak_30s": 19,
+      "cliff_at_s": 102,
+      "cliff_pct": 12.5,
+      "slide_per_min": 55.1
     },
     {
       "id": "enjz1JTkYQ4",
@@ -397,10 +467,10 @@
       "title": "3 Illegal-Feeling Eye Contact Hacks That Instantly Boost Your Charisma",
       "kind": "explainer short",
       "seconds": 88,
-      "views": 1291,
+      "views": 1292,
       "avg_watch_s": 56,
       "avg_watch_pct": 64.6,
-      "likes_per_100": 2.5,
+      "likes_per_100": 2.6,
       "shares": 1,
       "subs_gained": 8,
       "hook": "Eye contact hacks that feel illegal—master these 3 moves and watch people melt for you.",
@@ -409,7 +479,7 @@
       "kept_at_50pct": 57,
       "kept_at_end": 33,
       "hook_leak_30s": 23,
-      "slide_per_min": 54.2
+      "slide_per_min": 54.3
     },
     {
       "id": "A-pPM2WxEp4",
@@ -452,6 +522,20 @@
       "slide_per_min": 81.2
     },
     {
+      "id": "Eh3vT4xq9ug",
+      "title": "Socrates: Speak, So That I May See You",
+      "kind": "explainer short",
+      "seconds": 63,
+      "views": 30,
+      "avg_watch_s": 39,
+      "avg_watch_pct": 63.0,
+      "likes_per_100": 3.3,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "You won't believe this one.",
+      "topic": "Socrates Decoded series: quote the exact line, say where it comes from, explain it in plain modern words with one real-life example, give one practical lesson. End with: 'Subscribe for the next Socrates lesson.' #3 'Speak, so that I may see you' (attributed to Socrates by the Roman writer Apuleius, Florida 2). Lesson: people judge your mind within seconds of hearing you speak. || Title: Socrates: Speak, So That I May See You || Playlist: Socrates Decoded || Ask: 👇 Which Socrates quote should we decode next? Drop it in the comments."
+    },
+    {
       "id": "to9YHOwUz5s",
       "title": "Psychology tricks to control any room (Part 4/4): Eye contact, names and leading the conversation (t",
       "kind": "series short",
@@ -473,6 +557,27 @@
       "slide_per_min": 41.7
     },
     {
+      "id": "MVXbxBV-es4",
+      "title": "How to Read People: Watch the Feet",
+      "kind": "explainer short",
+      "seconds": 74,
+      "views": 26,
+      "avg_watch_s": 46,
+      "avg_watch_pct": 62.3,
+      "likes_per_100": 3.8,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "Want to spot a liar faster than a detective?",
+      "topic": "The single most surprising idea from our full video 'How to Read People: The Ex-FBI Method Explained': How to read people, the full guide in chapters: Joe Navarro's (ex-FBI, What Every Body Is Saying) baseline and clusters of cues, where the feet and torso point, Eckhard Hess's pupil studies, Paul Ekman's facial expression research and what it can and cannot prove about lying; with a simple practice drill per chapter. Tell just that one idea with its real study, person or story, and leave the rest for the full video",
+      "kept_at_10pct": 100,
+      "kept_at_50pct": 63,
+      "kept_at_end": 26,
+      "hook_leak_30s": 32,
+      "cliff_at_s": 39,
+      "cliff_pct": 5.3,
+      "slide_per_min": 42.7
+    },
+    {
       "id": "rnLVFVneqQ8",
       "title": "3 Body Language Signals That Read as Confidence",
       "kind": "explainer short",
@@ -492,6 +597,27 @@
       "cliff_at_s": 70,
       "cliff_pct": 6.1,
       "slide_per_min": 63.1
+    },
+    {
+      "id": "2HmsHbn3Eok",
+      "title": "4 Silent Secrets: 4 Ways to Instantly Boost Your Charisma!",
+      "kind": "explainer short",
+      "seconds": 67,
+      "views": 45,
+      "avg_watch_s": 40,
+      "avg_watch_pct": 60.4,
+      "likes_per_100": 2.2,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "I bet you didn't know this.",
+      "topic": "4 Ways to Boost Your Charisma Without Saying a Word",
+      "kept_at_10pct": 91,
+      "kept_at_50pct": 65,
+      "kept_at_end": 30,
+      "hook_leak_30s": 35,
+      "cliff_at_s": 54,
+      "cliff_pct": 4.4,
+      "slide_per_min": 45.4
     },
     {
       "id": "BI_2gbHmt7c",
@@ -530,27 +656,6 @@
       "kept_at_10pct": 113,
       "kept_at_50pct": 58,
       "kept_at_end": 28
-    },
-    {
-      "id": "2HmsHbn3Eok",
-      "title": "4 Silent Secrets: 4 Ways to Instantly Boost Your Charisma!",
-      "kind": "explainer short",
-      "seconds": 67,
-      "views": 44,
-      "avg_watch_s": 39,
-      "avg_watch_pct": 59.0,
-      "likes_per_100": 2.3,
-      "shares": 0,
-      "subs_gained": 0,
-      "hook": "I bet you didn't know this.",
-      "topic": "4 Ways to Boost Your Charisma Without Saying a Word",
-      "kept_at_10pct": 91,
-      "kept_at_50pct": 64,
-      "kept_at_end": 32,
-      "hook_leak_30s": 36,
-      "cliff_at_s": 36,
-      "cliff_pct": 4.5,
-      "slide_per_min": 47.5
     },
     {
       "id": "vjUM9k_ut6w",
@@ -1021,6 +1126,27 @@
       "slide_per_min": 23.7
     },
     {
+      "id": "74VCoHv0gqA",
+      "title": "How to Read People (Part 1/30): The Baseline Rule",
+      "kind": "series short",
+      "seconds": 64,
+      "views": 36,
+      "avg_watch_s": 30,
+      "avg_watch_pct": 48.4,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "Why does every conversation feel like a hidden test of your instincts?",
+      "topic": "How to Read People (Part 1/30): The Baseline Rule: notice how someone normally acts before you judge any change (Joe Navarro, ex-FBI) | Next: Clusters, Not Single Signs || Title: How to Read People (Part 1/30): The Baseline Rule",
+      "kept_at_10pct": 105,
+      "kept_at_50pct": 35,
+      "kept_at_end": 20,
+      "hook_leak_30s": 65,
+      "cliff_at_s": 39,
+      "cliff_pct": 5.0,
+      "slide_per_min": 54.7
+    },
+    {
       "id": "nbn940uE_y8",
       "title": "7 Pricing Tricks Stores Use",
       "kind": "explainer short",
@@ -1321,20 +1447,20 @@
       "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
       "kind": "long",
       "seconds": 546,
-      "views": 151,
+      "views": 162,
       "avg_watch_s": 186,
-      "avg_watch_pct": 34.2,
-      "likes_per_100": 4.6,
-      "shares": 17,
+      "avg_watch_pct": 34.1,
+      "likes_per_100": 4.3,
+      "shares": 18,
       "subs_gained": 3,
       "hook": "",
       "topic": "",
-      "kept_at_10pct": 62,
+      "kept_at_10pct": 61,
       "kept_at_50pct": 28,
       "kept_at_end": 23,
-      "hook_leak_30s": 27,
+      "hook_leak_30s": 28,
       "cliff_at_s": 38,
-      "cliff_pct": 5.0,
+      "cliff_pct": 4.5,
       "slide_per_min": 3.5
     },
     {
@@ -1394,19 +1520,19 @@
       "title": "Marshmallow Test: Self-Control Wins",
       "kind": "explainer short",
       "seconds": 73,
-      "views": 174,
-      "avg_watch_s": 22,
-      "avg_watch_pct": 31.2,
+      "views": 175,
+      "avg_watch_s": 23,
+      "avg_watch_pct": 31.9,
       "likes_per_100": 1.1,
       "shares": 1,
       "subs_gained": 1,
       "hook": "I bet you didn't know this.",
       "topic": "The single most surprising idea from our full video 'Why Some People Never Beg for Approval': 8–12 minute explainer on status, restraint, and self-reliance: intro on why some people become emotionally self-contained; chapter 1 on child praise and independence using Haim Ginott and Carol Dweck; chapter 2 on delayed reward and self-control with Walter Mischel’s marshmallow research; chapter 3 on respect through competence with Cialdini’s influence principles; chapter 4 on stoic restraint with Marcus Aurelius and Epictetus; chapter 5 on how social comparison changes identity with Leon Festinger; closing on what makes people trust calm, low-need behavior.. Tell just that one idea with its real study, person or story, and leave the rest for the full video",
-      "kept_at_10pct": 71,
-      "kept_at_50pct": 21,
-      "kept_at_end": 13,
+      "kept_at_10pct": 72,
+      "kept_at_50pct": 22,
+      "kept_at_end": 14,
       "hook_leak_30s": 74,
-      "slide_per_min": 40.4
+      "slide_per_min": 40.1
     },
     {
       "id": "Q-vEGCwvlG0",

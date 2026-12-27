@@ -1,16 +1,15 @@
-# US trends 2026-12-26
+# US trends 2026-12-27
 
-- al horford (200+): "We're trading for Moses and Jimmy. And giving nothing up" – Steve Kerr on Warriors' plan amid trade rumors
-- aeropuerto internacional de miami (200+): Aeropuerto de Miami invierte $14,000 millones en renovaciones. Vea qué está cambiando
-- warriors game (5000+): Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game
-- if the rams lose today are they out of the playoffs (1000+): The Rams and Commanders face elimination this weekend
-- tutu atwell (500+): Matthew Stafford 'felt awful' about throw that got Tutu Atwell leveled
-- dante fowler (500+): Seahawks benefitting from veteran edge rusher's encouraging surge
-- ty simpson (200+): Rams' Ty Simpson: Emergency QB again Friday
-- david fincher (500+): Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’
-- matthew stafford wife (200+): Matthew Stafford Says His Family Is Celebrating Christmas a Few Days After the Holiday Due to His Football Game
-- ashton kutcher (200+): Ashton Kutcher lays out 'devil’s advocate' argument against the SaaSpocalypse
+- vikings nfl standings (10000+): Packers in peril, Bills nearing a new level and other NFL Christmas Day takeaways - The Athletic
+- kristen bell (200+): Kristen Bell’s Beloved Mystery Series Is Making A Netflix Exit In January
+- how can the rams make the playoffs (2000+): McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall
+- new york giants (2000+): Week 16 opponent: What the Giants are saying
+- nfc east (2000+): How far ahead in the NFC East standings are the Giants after the Commanders game?
+- giants record (500+): First-place Giants will be without Deonte Banks, Paulson Adebo against Lions
+- netflix mature thriller weekly views (500+): Netflix's (Very) R-Rated Smash Hit Thriller Scores 812 Million Minutes Viewed in 1 Week
+- k'lavon chaisson (200+): David Blough: “We’ve got three opportunities left, and we’ve got to get it to click a little quicker”
+- brook lopez (200+): Three Clippers Players Who Could Be Playing Their Last Season in LA
+- cam spencer (200+): Miami Heat Should Seriously Consider Trading for Cam Spencer
 
 ## News Shorts picked
-- In the news today: Ashton Kutcher laid out a "devil’s advocate" argument against the SaaSpocalypse. (reported by the news: ""). Explain the psychology behind it through Devil’s advocacy: deliberately arguing the other side to reduce groupthink and pressure-test ideas before people settle on a consensus., using only the reported facts; talk about the behavior, never diagnose or accuse anyone || Title: Ashton Kutcher and Devil’s Advocacy || Expires: 2026-12-27
-- In the news today: Matthew Stafford said his family is celebrating Christmas a few days late because of his football game. (reported by the news: ""). Explain the psychology behind it through Commitment and prioritization: people often adapt family routines around a high-stakes role when a deadline or performance pressure is temporarily in control., using only the reported facts; talk about the behavior, never diagnose or accuse anyone || Title: Matthew Stafford and Priority Shifts || Expires: 2026-12-27
+- In the news today: Kristen Bell’s beloved mystery series is leaving Netflix in January. (reported by ScreenRant: "Kristen Bell’s Beloved Mystery Series Is Making A Netflix Exit In January"). Explain the psychology behind it through The Mere Exposure Effect: people often feel stronger attachment and preference for something they’ve repeatedly watched or encountered., using only the reported facts; talk about the behavior, never diagnose or accuse anyone || Title: Kristen Bell Exit: The Mere Exposure Effect || Expires: 2026-12-28

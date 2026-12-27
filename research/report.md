@@ -1,150 +1,150 @@
-# Viral research - 2026-12-25T04:32+00:00
+# Viral research - 2026-12-27T04:32+00:00
 
 ## What US viewers are searching (live)
 - how to be respected by people (47.6)
-- manipulation tactics (46.7)
 - how to make people respect you (46.0)
-- manipulation tactics examples (45.1)
-- how to be respected by men (42.3)
-- manipulation tactics psychology (37.7)
-- how to be respected by others (37.0)
-- how to be respected (35.6)
+- how to be respected by men (42.7)
+- manipulation tactics (36.2)
 - how to make people like you (34.1)
+- how to be respected by others (33.5)
 - how to make other people respect you (32.6)
+- manipulation tactics examples (31.8)
+- how to be respected (31.4)
+- manipulation tactics psychology (30.7)
 - how to make people like u (21.0)
 - how to people respect you (19.2)
 - how to make people respect you instantly (18.6)
-- how to read people mind (17.5)
-- how to get respect from people (16.9)
+- how to read people mind (17.8)
+- how to read people psychology (16.9)
 - manipulation tactics to get what you want (16.6)
-- how to get respect back (16.4)
-- how to read people psychology (16.3)
 - how to be more confident in yourself (16.0)
-- signs someone likes you (15.2)
-- how to read people (14.6)
-- 48 laws of power hunxho (14.3)
+- how to get respect back (15.4)
+- how to talk to anyone book (14.3)
+- 48 laws of power summary (14.3)
+- how to read people like patrick jane (14.0)
 - how to be respected at work (13.9)
+- how to talk to anyone vinh (13.7)
 - how to make people like you more (13.7)
-- why people lie (13.5)
+- signs someone is lying (13.5)
 
 ## How hot each search is (last 90 days, median views a day)
-- how to read people mind: 16,580/day (44 videos)
-- how to make people like you: 12,174/day (43 videos)
-- how to be respected at work: 8,976/day (8 videos)
-- manipulation tactics: 7,667/day (19 videos)
-- 48 laws of power hunxho: 5,620/day (2 videos)
-- signs someone likes you: 5,522/day (47 videos)
-- why people lie: 4,806/day (35 videos)
-- how to make people respect you: 4,310/day (25 videos)
-- how to be more confident in yourself: 3,587/day (41 videos)
-- how to be respected by people: 3,166/day (31 videos)
+- how to read people mind: 18,931/day (38 videos)
+- how to read people like patrick jane: 17,670/day (38 videos)
+- how to make people like you: 11,042/day (43 videos)
+- how to be respected at work: 9,526/day (8 videos)
+- 48 laws of power summary: 8,426/day (25 videos)
+- how to be respected by people: 6,818/day (32 videos)
+- how to talk to anyone book: 6,222/day (10 videos)
+- manipulation tactics: 6,138/day (19 videos)
+- how to make people respect you: 5,245/day (21 videos)
+- how to be more confident in yourself: 3,242/day (40 videos)
 
 ## Top outliers
-- **666.1x** | 3,290,471 views | 53s | [Why You Keep Biting the Inside of Your Cheek 😬](https://youtu.be/RYRIsDcOE0c)
-- **543.6x** | 983,930 views | 638s | [What If You Could Read Minds?](https://youtu.be/2fDVRWoc6vk)
-- **523.0x** | 988,473 views | 390s | [The Secret Psychology Behind Truly Magnetic People | Robert Green  | Raj Shamani](https://youtu.be/n51oyZCCmL4)
-- **482.1x** | 766,560 views | 114s | [5 Signs She's Secretly In Love With You 🤫❤️](https://youtu.be/M75x2wK0EBk)
-- **332.0x** | 8,035,118 views | 22s | [#Pov: Your crush likes you back 👽💗🔪 #ytshorts#kpopedit#trending#fypシ#explore#crush#100k#viralshorts](https://youtu.be/m4nuB87b4FI)
-- **301.1x** | 301,146 views | 806s | [Matthew McConaughey: Why You Need To Be More Full Of Yourself](https://youtu.be/nBQHDEOIcL8)
-- **264.9x** | 460,871 views | 495s | [Psychology of Charisma: How To Make People Like You Instantly](https://youtu.be/p8M_SIVDHMw)
-- **213.1x** | 7,609,063 views | 62s | [Can I REALLY Read Your Mind? Mind Reading Challenge! #shorts](https://youtu.be/1WnKmyFstls)
-- **210.5x** | 1,526,090 views | 645s | [How To Read People Like Patrick Jane](https://youtu.be/gJiBPHSmed8)
-- **205.9x** | 6,239,784 views | 44s | [What To Do If Your Chair Makes It Sound Like You Farted?](https://youtu.be/tqgVbSQm1SI)
-- **204.3x** | 1,887,844 views | 70s | [6 uncomfortable habits that build real confidence.](https://youtu.be/-1dXKNIEQ6E)
-- **199.2x** | 14,584,493 views | 56s | [Sing  "Love Me Like You Do" from Ellie Goulding with me! 🎹✨](https://youtu.be/Thf9VaoTmB0)
-- **191.9x** | 232,206 views | 458s | [Oz Pearlman READS His Mind in Front of Joe Rogan! 😳](https://youtu.be/qmhaSM81f64)
-- **186.5x** | 186,503 views | 614s | [Lord Krishna's 7 dark manipulation techniques | Dark manipulation ](https://youtu.be/FfRC-s3ODrk)
-- **171.4x** | 171,384 views | 241s | [Signs She Likes You:](https://youtu.be/4EvILq8dP6g)
-- **161.4x** | 161,420 views | 121s | [Lie To Him](https://youtu.be/Iea-2BU5LYw)
-- **153.8x** | 153,801 views | 18s | [#respect from respected people](https://youtu.be/PFGXv-uLkEQ)
-- **147.8x** | 1,041,701 views | 157s | [Why 6,000 People Lie Down to Spell "NOBODY HOME"](https://youtu.be/Tv9AgWQgq1g)
-- **142.0x** | 384,693 views | 61s | [ఒక వ్యక్తి మిమ్మల్ని Secretly ఇష్టపడుతున్నాడా? 😍 7 Hidden Signs | #love#phycology#telugu](https://youtu.be/OUc9ILMgP14)
-- **133.5x** | 1,722,523 views | 71s | [How Patrick Jane Makes People Reveal Their Secrets🧐](https://youtu.be/AS_WRR0HoRQ)
+- **916.0x** | 2,005,996 views | 16s | [Am i right or am i tight? #patrickjane #mentalist](https://youtu.be/-tIrSo3ROXQ)
+- **815.8x** | 1,762,059 views | 25s | [Patrick Jane's Best Read In The Mentalist 🤯](https://youtu.be/VLYtMYCBRFM)
+- **673.9x** | 3,376,063 views | 53s | [Why You Keep Biting the Inside of Your Cheek 😬](https://youtu.be/RYRIsDcOE0c)
+- **543.5x** | 989,122 views | 638s | [What If You Could Read Minds?](https://youtu.be/2fDVRWoc6vk)
+- **525.5x** | 6,937,227 views | 75s | [How Patrick Jane Spots Liars](https://youtu.be/uEQbz6EPgrk)
+- **510.6x** | 1,000,869 views | 390s | [The Secret Psychology Behind Truly Magnetic People | Robert Green  | Raj Shamani](https://youtu.be/n51oyZCCmL4)
+- **449.5x** | 485,495 views | 18s | [#respect from respected people](https://youtu.be/PFGXv-uLkEQ)
+- **388.2x** | 21,737,170 views | 24s | [Patrick Jane Reads Suspects Mind🥶 | The Mentalist #thementalist #patrickjane](https://youtu.be/0LMbPR7nMVw)
+- **277.6x** | 421,931 views | 109s | [The 48 Laws of Power – Robert Greene#lesson#learning #bangalistory](https://youtu.be/ieOPhzeOT7U)
+- **233.2x** | 461,692 views | 495s | [Psychology of Charisma: How To Make People Like You Instantly](https://youtu.be/p8M_SIVDHMw)
+- **213.2x** | 7,611,400 views | 62s | [Can I REALLY Read Your Mind? Mind Reading Challenge! #shorts](https://youtu.be/1WnKmyFstls)
+- **209.6x** | 1,538,732 views | 645s | [How To Read People Like Patrick Jane](https://youtu.be/gJiBPHSmed8)
+- **205.6x** | 1,922,589 views | 70s | [6 uncomfortable habits that build real confidence.](https://youtu.be/-1dXKNIEQ6E)
+- **200.1x** | 1,010,293 views | 180s | [The 48 Laws of Power (Law 38) |দাম কম রেখেও দোকানে খদ্দের আসে না কেন?| Bengali Story #aistorytelling](https://youtu.be/iV1RW9CDMrk)
+- **195.0x** | 194,965 views | 614s | [Lord Krishna's 7 dark manipulation techniques | Dark manipulation ](https://youtu.be/FfRC-s3ODrk)
+- **162.2x** | 6,991,205 views | 44s | [What To Do If Your Chair Makes It Sound Like You Farted?](https://youtu.be/tqgVbSQm1SI)
+- **148.8x** | 178,531 views | 766s | [How to Read People Like Patrick Jane (5 Psychology Techniques)](https://youtu.be/vXhZcNsd2tg)
+- **148.4x** | 460,069 views | 431s | [7 Self-Care Rules You Must Follow in 2027 | Transform Your Life](https://youtu.be/NBl_uGCA8KU)
+- **134.4x** | 1,774,450 views | 71s | [How Patrick Jane Makes People Reveal Their Secrets🧐](https://youtu.be/AS_WRR0HoRQ)
+- **122.2x** | 1,121,350 views | 762s | [Your Odds of Finding Love ?  Explained With Math](https://youtu.be/nsJF-n1NbE8)
 
 ## Title stats
 ```
 {
   "videos_analysed": 100,
-  "starts_with_number_%": 24,
-  "has_number_%": 44,
-  "says_you_%": 54,
-  "pov_%": 1,
-  "why_how_%": 20,
-  "question_%": 17,
-  "all_caps_word_%": 14,
+  "starts_with_number_%": 16,
+  "has_number_%": 41,
+  "says_you_%": 38,
+  "pov_%": 0,
+  "why_how_%": 27,
+  "question_%": 16,
+  "all_caps_word_%": 23,
   "median_title_chars": 60.5,
-  "median_short_seconds": 50.5,
-  "median_long_seconds": 626.0
+  "median_short_seconds": 47.5,
+  "median_long_seconds": 638.0
 }
 ```
 
 ## Proven (1,000,000+ views)
-- 29,691,848 views | 30s | [Does Running Like Naruto Make You Faster? 🤨](https://youtu.be/E147qAF-ze8)
-- 14,584,493 views | 56s | [Sing  "Love Me Like You Do" from Ellie Goulding with me! 🎹✨](https://youtu.be/Thf9VaoTmB0)
-- 12,670,830 views | 45s | [A Strong Man Still Shows Respect. 💪❤️‍🔥#davidgoggins #motivation #shorts](https://youtu.be/JxUIx5_IY4g)
-- 11,222,301 views | 57s | [How does he know, can he read minds? 💀 || MEOW BOSS](https://youtu.be/uwTzrnHCEf4)
-- 9,951,319 views | 52s | [Levels of Confidence](https://youtu.be/pUle1weIEWU)
-- 9,672,288 views | 38s | [I EXPOSED HER CRUSH 😍](https://youtu.be/PKmZAGl_iOs)
-- 8,035,118 views | 22s | [#Pov: Your crush likes you back 👽💗🔪 #ytshorts#kpopedit#trending#fypシ#explore#crush#100k#viralshorts](https://youtu.be/m4nuB87b4FI)
-- 7,609,063 views | 62s | [Can I REALLY Read Your Mind? Mind Reading Challenge! #shorts](https://youtu.be/1WnKmyFstls)
-- 7,552,858 views | 32s | [Adele - Someone Like You Guitar Lesson with 2 FINGER ONLY](https://youtu.be/lFNbWDuicPY)
-- 6,239,784 views | 44s | [What To Do If Your Chair Makes It Sound Like You Farted?](https://youtu.be/tqgVbSQm1SI)
-- 5,054,238 views | 652s | [How to make small talk so fun, people want to keep talking to you](https://youtu.be/XPJuiZAxPJo)
-- 5,037,095 views | 37s | [This girl can read people's mind](https://youtu.be/MMpHOJ8PmRs)
-- 4,771,312 views | 77s | [Trick Yourself Into Learning Juggling 🤹](https://youtu.be/0txQUKO96KY)
-- 4,515,786 views | 90s | [Christmas Mind Reading! 😳](https://youtu.be/645pPaPdJAk)
-- 4,501,824 views | 11s | [when your guy best friend starts hinting that he likes you](https://youtu.be/R_wVvUbhJYw)
-- 4,039,826 views | 35s | [I EXPOSED HER CRUSH 😱](https://youtu.be/QRqXdAFvs3k)
-- 3,312,682 views | 1094s | [Become a Dangerously Good Communicator.](https://youtu.be/lPWeEX5XEpk)
-- 3,290,471 views | 53s | [Why You Keep Biting the Inside of Your Cheek 😬](https://youtu.be/RYRIsDcOE0c)
-- 3,233,860 views | 57s | [He Will Read your mind 🤯 #shorts](https://youtu.be/A5Clkx-GXrg)
-- 3,128,420 views | 567s | [This Is How Charismatic People Handle Conflict](https://youtu.be/2-BjkO6Br_E)
-- 3,118,722 views | 71s | [interview myself from one year ago 🥹](https://youtu.be/QHHvnrW50rM)
-- 2,991,854 views | 42s | [I READ HIS MIND 😱](https://youtu.be/8fKec-Rtifg)
-- 2,789,044 views | 964s | [why you want to do everything so you do nothing, and how to fix it](https://youtu.be/96TOwl10xZs)
-- 2,584,914 views | 110s | [You can read people's mind or heart🤫🎀 #shorts #youtubeshorts #funny](https://youtu.be/VKF-HroH4W4)
-- 2,565,947 views | 158s | [When You Lie You Sneeze Glitter ✨    #shorts](https://youtu.be/rpXXeWOl5bc)
-- 2,344,308 views | 67s | [Remember one… Am I Right? 🤯 #mind #magic #mindreading](https://youtu.be/NUb5WrgZhls)
-- 2,305,153 views | 47s | [How to Make People Respect You in Class #shortsfeed #trendingshorts](https://youtu.be/ADRuy8BEt1Y)
-- 2,133,271 views | 751s | [Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude](https://youtu.be/OUbEeJOxjyw)
-- 2,128,215 views | 64s | [Ai Never Beat Human Mind 🔥🧠 #gemini #ai #yt #tech](https://youtu.be/7BP5CxZdZCE)
-- 2,088,239 views | 638s | [What IF You Could See Who Has a Crush on You?](https://youtu.be/aV7_cA_xVXI)
+- 66,564,279 views | 12s | [Patrick Jane 2250 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/IRS7yEXRTfY)
+- 49,700,655 views | 23s | [Patrick Jane 2750 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/g_xOiFywP50)
+- 29,702,924 views | 30s | [Does Running Like Naruto Make You Faster? 🤨](https://youtu.be/E147qAF-ze8)
+- 27,978,746 views | 14s | [Patrick Jane 2050 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-ZxaIkwZ130)
+- 21,737,170 views | 24s | [Patrick Jane Reads Suspects Mind🥶 | The Mentalist #thementalist #patrickjane](https://youtu.be/0LMbPR7nMVw)
+- 13,083,198 views | 45s | [A Strong Man Still Shows Respect. 💪❤️‍🔥#davidgoggins #motivation #shorts](https://youtu.be/JxUIx5_IY4g)
+- 11,223,696 views | 57s | [How does he know, can he read minds? 💀 || MEOW BOSS](https://youtu.be/uwTzrnHCEf4)
+- 10,067,550 views | 52s | [Levels of Confidence](https://youtu.be/pUle1weIEWU)
+- 8,625,950 views | 47s | [TOP 3 BEST PATRICK JANE EDITS 🥶🔥 | THE MENTALIST part 49](https://youtu.be/YglaEHpii3Q)
+- 7,798,669 views | 32s | [Adele - Someone Like You Guitar Lesson with 2 FINGER ONLY](https://youtu.be/lFNbWDuicPY)
+- 7,611,400 views | 62s | [Can I REALLY Read Your Mind? Mind Reading Challenge! #shorts](https://youtu.be/1WnKmyFstls)
+- 7,081,572 views | 47s | [Did he READ YOUR MIND?..🤯](https://youtu.be/R9R9rIVSKbI)
+- 6,991,205 views | 44s | [What To Do If Your Chair Makes It Sound Like You Farted?](https://youtu.be/tqgVbSQm1SI)
+- 6,937,227 views | 75s | [How Patrick Jane Spots Liars](https://youtu.be/uEQbz6EPgrk)
+- 6,396,283 views | 40s | [Patrick Jane Psychological Tricks are INSANE🥶 | The Mentalist #thementalist #patrickjane](https://youtu.be/azhxqrr3YDE)
+- 5,698,132 views | 991s | [when you cast an actor who can actually read people](https://youtu.be/YtN2hDXf_8w)
+- 5,299,919 views | 29s | [Red John Outsmart Patrick Jane 🔥 | The Mentalist](https://youtu.be/EalkLi9gOsI)
+- 5,204,696 views | 652s | [How to make small talk so fun, people want to keep talking to you](https://youtu.be/XPJuiZAxPJo)
+- 5,043,661 views | 37s | [This girl can read people's mind](https://youtu.be/MMpHOJ8PmRs)
+- 5,020,813 views | 77s | [Trick Yourself Into Learning Juggling 🤹](https://youtu.be/0txQUKO96KY)
+- 4,728,543 views | 27s | [Patrick Jane 2300 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/dkdleUbAxRU)
+- 4,632,031 views | 90s | [Christmas Mind Reading! 😳](https://youtu.be/645pPaPdJAk)
+- 4,298,762 views | 173s | [He reads people like open books.🔥#edit #shorts #foryou](https://youtu.be/yCwS0L9xqCQ)
+- 3,912,560 views | 48s | [Bro Can Pull Any Baddie 💀 Pactrick Jane  Edit | The Mentalist | #patrickjane #thementalist](https://youtu.be/dz378K8iQWs)
+- 3,376,063 views | 53s | [Why You Keep Biting the Inside of Your Cheek 😬](https://youtu.be/RYRIsDcOE0c)
+- 3,317,729 views | 59s | [He Used Magic to Catch the Killer | Patrick Jane "THE MENTALIST" edit](https://youtu.be/lbrcP1XAa8g)
+- 3,235,511 views | 57s | [He Will Read your mind 🤯 #shorts](https://youtu.be/A5Clkx-GXrg)
+- 3,140,803 views | 567s | [This Is How Charismatic People Handle Conflict](https://youtu.be/2-BjkO6Br_E)
+- 3,140,694 views | 90s | [THE 48 LAWS OF POWER by Robert Greene. Law 3 - Conceal Your Intentions](https://youtu.be/uJ00wm2oPxA)
+- 3,120,145 views | 71s | [interview myself from one year ago 🥹](https://youtu.be/QHHvnrW50rM)
 
 ## Patterns
-- - Fast, specific payoff in the first 1–2 seconds: respect, confidence, mind reading, or manipulation.
-- - The best angles feel practical and slightly dangerous, not generic self-help.
-- - Titles use a clear promise plus a concrete mechanism: signs, tricks, rules, or what to say/do next.
-- - Curiosity wins when paired with a real-world reference: a study, famous person, book, or recognizable character.
-- - Strong emotional triggers repeat: respect, crushes, lying, hidden intent, social power, and calm dominance.
-- - Concise, outcome-first framing beats abstract psychology; viewers want usable social advantage right now.
+- - Clear payoff in the first 1-3 words: respect, likeability, reading people, calm, manipulation, confidence.
+- - Best angles feel tactical and observable: signs, rules, tricks, mistakes, signals, scripts.
+- - Social-power emotion wins: 'I can use this today' plus a little danger, mystery, or status tension.
+- - Titles are direct but curious; they promise a concrete social outcome, not vague inspiration.
+- - Proven winners use a named anchor: Patrick Jane, 48 Laws of Power, real study, famous thinker, or recognizable expert.
+- - Shorts do best when they’re short, punchy, and built around one sharp takeaway with a visual demo.
 
 ## Title Formulas
-- How to {goal}: {specific number} {curious social-power signals}
-- {Famous person/book/study} explains why {social behavior} works
-- {Number} {silent/signals/tricks/rules} that make people {respect/like/trust you}
-- What {person/study} really proves about {mind reading / body language / manipulation}
-- How to {read people / earn respect / stay calm}: {unexpected but practical payoff}
+- How to [social outcome]: [3-5 specific signals]
+- [Number] [silent/sneaky/psychology] tricks that [clear payoff]
+- The [book/study/person] rule that makes people [respect/like/listen]
+- [Famous person] did this to [read people/stay calm/earn respect]
+- How to [read people / make people respect you] with [one named cue]
 
 ## Hooks
-- If you want people to take you seriously, the first thing to fix is not your words.
-- This is one of those tiny social behaviors people notice before they even know why.
-- A real study showed that people judge your confidence in seconds, not minutes.
-- Most manipulation works because it feels polite on the surface.
-- You do not need louder energy to seem powerful—you need cleaner signals.
+- If you want more respect, stop trying to look impressive first.
+- People reveal more than they think with one tiny habit.
+- This is the kind of cue Patrick Jane would notice in seconds.
+- The fastest way to lose status is to force it.
+- One calm move can make you look more powerful than talking louder.
 
 ## Shorts
-- How Patrick Jane Reads People So Fast (from: How Does Patrick Jane Know EVERYONE?!💀🧠 #shorts #thementalist) — A short breakdown of Patrick Jane’s observation style using real profiling ideas from Paul Ekman’s work on facial expressions and thin slicing research by Nalini Ambady and Robert Rosenthal.
-- 7 Signs People Reveal Before They Speak (from: How To Read People Like Patrick Jane) — Explaining fast people-reading through Nalini Ambady and Robert Rosenthal’s thin-slicing research plus Paul Ekman’s facial cue studies.
-- The Mind-Reading Trick Your Brain Falls For (from: Can I REALLY Read Your Mind? Mind Reading Challenge! #shorts) — A mind-reading style hook grounded in the Barnum effect and cold reading techniques popularized by mentalists like Derren Brown.
-- How to Earn Respect Without Acting Loud (from: How to Make People Respect You in Class #shortsfeed #trendingshorts) — Respect-building behaviors grounded in Amy Cuddy’s dominance/prestige framing and Erin Meyer’s cross-cultural status cues.
-- How Confident People Sound in 10 Seconds (from: How to look and sound confident | Cara Hale Alter | TED) — A confidence explainer based on Amy Cuddy’s power-pose research, Carney/Cuddy/Yap’s posture studies, and speaker delivery habits from public-speaking research.
-- Strong People Don’t Need to Prove It (from: A Strong Man Still Shows Respect. 💪❤️‍🔥#davidgoggins #motivation #shorts) — Respect under pressure through David Goggins’ public discipline message, paired with research on self-control and status signals from Daniel Goleman and Dacher Keltner.
-- 6 Awkward Habits That Build Real Confidence (from: 6 uncomfortable habits that build real confidence.) — Confidence habits grounded in exposure theory, self-perception theory by Daryl Bem, and social confidence research on posture and eye contact.
-- 7 Hidden Signs Someone Likes You (from: What IF You Could See Who Has a Crush on You?) — How attraction cues show up using body-language research from Joe Navarro and Albert Mehrabian, plus close-range signaling studies on liking and attention.
-- How He Shows He Likes You Without Saying It (from: The Psychology of Boys in Love 😈❤️ | Signs He Likes You #Shorts #psychology #lovepsychology #viral) — Romantic interest cues grounded in the work of David Buss on mating signals and Paul Ekman on microexpressions.
-- Why Stress Shows Up in Your Mouth (from: Why You Keep Biting the Inside of Your Cheek 😬) — A stress and self-regulation short using B.F. Skinner’s habit loop ideas and research on anxiety-related oral habits and body-focused repetitive behaviors.
-- How to Make Small Talk Feel Effortless (from: How to make small talk so fun, people want to keep talking to you) — Small talk that keeps attention using Vanessa Van Edwards’ social warmth research and Arthur Aron’s self-disclosure findings.
-- How Charismatic People Win Conflict Calmly (from: This Is How Charismatic People Handle Conflict) — Charisma in conflict using Robert Cialdini’s influence principles, John Gottman’s repair attempts, and Arthur Brooks’ status-with-warmth framing.
+- How to Spot Lies: 3 Cues Most Miss (from: How Patrick Jane Spots Liars) — Paul Ekman’s research on leakage cues and microexpressions, plus how The Mentalist-style observation works in practice
+- How to Get People Talking: 3 Quiet Moves (from: How Patrick Jane Makes People Reveal Their Secrets🧐) — Robert Cialdini’s reciprocity principle and the Socratic method: asking focused questions that lower defenses
+- How to Earn Respect: 4 Silent Signals (from: How to Make People Respect You in Class #shortsfeed #trendingshorts) — Amy Cuddy’s power posing debate, plus status signals from body language research and classroom norms
+- How to Make People Like You: 3 Easy Habits (from: How to Become Someone Everyone Loves Talking To) — Carl Rogers’ active listening, plus conversation research on follow-up questions and validation
+- How to Stay Calm: 3 Conflict Rules (from: This Is How Charismatic People Handle Conflict) — The Gottman Institute’s conflict research and the Stoic idea of staying regulated under pressure
+- How to Read People: 3 Signs Most Miss (from: How To Read People Like Patrick Jane) — Paul Ekman, Ekman’s Facial Action Coding System, and observational psychology for reading emotion without guessing
+- The Respect Rule Greene Gets Right (from: The 48 Laws of Power (Law 38) |দাম কম রেখেও দোকানে খদ্দের আসে না কেন?| Bengali Story #aistorytelling) — Robert Greene’s Law 38, with status psychology and scarcity effects shown in consumer behavior research
+- How to Sound Confident Without Acting Tough (from: How to Look and Sound Confident | Cara Hale Alter | TED) — Cara Hale Alter’s TED talk, plus vocal confidence research on pace, pauses, and downward inflection
+- How to Talk So People Trust You (from: How to Become Dangerously Good at Communication) — Chris Voss’s tactical empathy from Never Split the Difference and active listening research
+- Why Magnetic People Feel Safe Fast (from: The Secret Psychology Behind Truly Magnetic People | Robert Green  | Raj Shamani) — Robert Greene’s idea of magnetism, plus Cialdini’s liking principle and social warmth research
+- How to Read Minds: What You Can Really See (from: What If You Could Read Minds?) — Daniel Kahneman’s fast-and-slow thinking, Paul Ekman’s deception cues, and why people misread confidence
+- How Stoics Stay Calm When It Matters (from: How to Enjoy Life Without Needing Anyone (Train Your Brain)) — The Stoics—Epictetus and Marcus Aurelius—on control, detachment, and emotional steadiness
 
 ## Clay
 -  (from: ) — 
@@ -152,6 +152,6 @@
 -  (from: ) — 
 
 ## Long
-- How to Make Small Talk People Remember (from: How to make small talk so fun, people want to keep talking to you) — Chapter 1: why small talk works, using Arthur Aron’s self-disclosure research. Chapter 2: the warmth-confidence balance, using Amy Cuddy’s warmth/competence model and Vanessa Van Edwards. Chapter 3: question design that creates momentum, using active-listening studies. Chapter 4: the 3-part follow-up formula that keeps conversations going. Chapter 5: mistakes that kill interest, backed by conversation-analysis research.
-- How to Read People Without Guessing (from: How To Read People Like Patrick Jane) — Chapter 1: thin-slicing with Nalini Ambady and Robert Rosenthal. Chapter 2: facial cues and deception limits from Paul Ekman. Chapter 3: baseline behavior and observation from Joe Navarro. Chapter 4: how context changes meaning, using FBI behavioral analysis caveats. Chapter 5: a practical framework for reading rooms without pretending to be psychic.
-- What Your Brain Mistakes for Mind Reading (from: What If You Could Read Minds?) — Chapter 1: why mind reading feels real, using the Barnum effect and cold reading. Chapter 2: pattern detection and prediction, using predictive-processing ideas. Chapter 3: what mentalists actually do, using Derren Brown and classic stage methods. Chapter 4: the limits of intuition, using research on overconfidence and false certainty. Chapter 5: how to spot when your brain is filling in blanks.
+- How to Make Small Talk People Actually Want (from: How to make small talk so fun, people want to keep talking to you) — Chapter 1: why small talk feels empty, using research on self-disclosure and liking from Arthur Aron; Chapter 2: the questions that create warmth, built on active listening and follow-up question studies; Chapter 3: how to sound interesting without performing, using conversational turn-taking and validation from Carl Rogers; Chapter 4: how confident people leave people wanting more, using pacing, pauses, and social timing research; Chapter 5: real examples from Patrick Jane-style observation and classic social psychology
+- How to Read People Like Patrick Jane (from: How Patrick Jane Reads Minds (Without Magic)) — Chapter 1: what mind reading really is, using Paul Ekman and microexpressions; Chapter 2: reading baseline behavior and spotting leakage cues; Chapter 3: why confidence changes what people notice, using status and nonverbal research; Chapter 4: the limits of reading people, so you don’t overguess; Chapter 5: practical observation drills inspired by The Mentalist and checkable psychology
+- The Psychology of Being Easy to Talk To (from: How to Become Someone Everyone Loves Talking To) — Chapter 1: the warmth-status balance from social psychology; Chapter 2: how active listening changes first impressions, using Rogers and conversation research; Chapter 3: the Cialdini liking principle and why familiarity matters; Chapter 4: how to use stories, questions, and pauses without dominating; Chapter 5: a repeatable framework for being memorable and easy to talk to
