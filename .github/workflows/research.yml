@@ -60,8 +60,10 @@ jobs:
         if: contains(fromJSON('["Tue","Thu","Fri","Sun"]'), env.DAY)
         run: uv run python Backend/comments.py --headline || true
 
-      # Every day, no YouTube quota: same-day "psychology of the news" Shorts from Google Trends US
+      # Same-day "psychology of the news" Shorts from Google Trends US. Off since Dec 27 2026 (celebrity news
+      # Shorts got 2-7 views); set the repo variable NEWS_SHORTS=true to bring them back
       - name: News Shorts
+        if: vars.NEWS_SHORTS == 'true'
         run: uv run python Backend/research.py --news --apply || true
 
       # Every day: one weak long video (3-14 days old) gets a clearer title and a new thumbnail (Growati idea)
