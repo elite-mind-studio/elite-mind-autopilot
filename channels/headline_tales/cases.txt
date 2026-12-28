@@ -2,6 +2,7 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
+Nicky Barnes, where a high-profile drug kingpin lived like a celebrity, outwitted police for years, and then became an informant || wiki: Nicky Barnes
 The Danelo Cavalcante prison escape, when a convicted murderer slipped out of a Pennsylvania prison, stayed on the run for nearly two weeks, and was finally tracked down after an intense manhunt || wiki: Danelo Cavalcante
 The Helios Airways Flight 522 pressurization disaster, when everyone on board was incapacitated and the plane kept flying on autopilot until a fighter pilot saw the shocking scene || wiki: Helios Airways Flight 522
 The Great Gold Robbery of 1855, when a carefully planned theft drained a train shipment of gold and became one of the most famous rail heists ever || wiki: Great Gold Robbery
