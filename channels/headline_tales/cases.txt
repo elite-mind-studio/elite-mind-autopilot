@@ -2,6 +2,11 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
+The escape from Libby Prison, when Union officers dug their way out of a Confederate prison and turned a brutal captivity into one of the Civil War’s most famous breakouts || wiki: Libby Prison escape
+China Eastern Airlines Flight 5735, when a routine flight suddenly plunged from cruising altitude and became one of aviation’s most shocking modern mysteries || wiki: China Eastern Airlines Flight 5735
+Josef Mengele, the fugitive Nazi doctor whose false identities, forged papers, and secret life let him evade capture for years after World War II || wiki: Josef Mengele
+The 1952 Washington, D.C. UFO incident, when radar sightings and pilot reports sparked a famous mystery that people still debate decades later || wiki: 1952 Washington, D.C. UFO incident
+SS Ourang Medan, the ghost ship story that spread worldwide after a distress call and a mysterious abandoned vessel fueled one of the ocean’s strangest legends || wiki: Ourang Medan
 Nicky Barnes, where a high-profile drug kingpin lived like a celebrity, outwitted police for years, and then became an informant || wiki: Nicky Barnes
 The Danelo Cavalcante prison escape, when a convicted murderer slipped out of a Pennsylvania prison, stayed on the run for nearly two weeks, and was finally tracked down after an intense manhunt || wiki: Danelo Cavalcante
 The Helios Airways Flight 522 pressurization disaster, when everyone on board was incapacitated and the plane kept flying on autopilot until a fighter pilot saw the shocking scene || wiki: Helios Airways Flight 522
