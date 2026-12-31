@@ -1,15 +1,15 @@
 {
-  "summary": "The most successful videos are short, informative, and have hooks that directly state the payoff, such as '3 Signs Most Miss' or '5 Sneaky Supermarket Mind Tricks', while the worst videos have generic hooks, slow pacing, and longer lengths. The data suggests that viewers prefer concise, list-style titles and engaging hooks that clearly convey the video's content, with a significant drop-off in viewership when these elements are missing.",
+  "summary": "Videos that perform well have hooks that directly state the payoff, are concise, and have engaging topics such as psychology tricks and body language hacks, whereas videos with generic hooks and slower pacing tend to lose viewers quickly. The data suggests that focusing on creating attention-grabbing hooks, maintaining a fast pace, and choosing topics that resonate with the audience can significantly improve video performance.",
   "script_tips": [
-    "Open the video by stating the payoff, such as 'Here are the 3 signs most people miss when reading others' or 'You'll learn the 5 silent psychology tricks that instantly earn you respect'",
-    "Keep the pacing fast and engaging, with a mix of informative content and interesting examples or anecdotes",
-    "Aim for a video length of 60-90 seconds, as this seems to be the sweet spot for viewer engagement",
-    "End the video with a clear call-to-action or a thought-provoking question, to encourage viewers to rewatch or share the video"
+    "Open your video by stating the payoff, such as 'Here are the 3 signs most people miss when reading others' to immediately convey the value of the video.",
+    "Maintain a fast pace, aiming for a slide per minute of less than 40% to keep viewers engaged throughout the video.",
+    "Keep your video concise, with most successful videos being under 70 seconds long, to cater to the audience's short attention span.",
+    "End your video with a rewatchable moment, such as a surprising fact or a call to action, to encourage viewers to rewatch and share the video."
   ],
   "topic_tips": [
-    "Choose topics that are relevant to social power psychology, such as body language, manipulation, or Stoic philosophy, as these seem to resonate with viewers",
-    "Use list-style titles, such as '3 Signs' or '5 Tricks', as these are more engaging and concise than generic titles",
-    "Select topics that have a clear, actionable takeaway, such as a specific technique or strategy that viewers can apply to their own lives"
+    "Choose topics that are closely related to psychology, social power, and body language, as these have proven to be highly engaging for the audience.",
+    "Select topics that can be presented in a list format, such as '5 Silent Secrets' or '7 Pricing Tricks', as these tend to perform well.",
+    "Focus on topics that offer practical advice or hacks, such as 'How to Read People' or 'How to Stay Calm', as these resonate with the audience's desire for self-improvement."
   ],
   "more_like": [
     "How to Read People: 3 Signs Most Miss",
@@ -18,14 +18,14 @@
   ],
   "less_like": [
     "Why Some People Never Call Family: The Psychology Behind Social Silence",
-    "Discipline Trumps Motivation: The Secret to Success #Shorts",
-    "Never Look Down When You Break Eye Contact. Do This Instead"
+    "Never Look Down When You Break Eye Contact. Do This Instead",
+    "Discipline Trumps Motivation: The Secret to Success #Shorts"
   ],
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "avg_watch_pct_by_kind": {
-    "explainer short": 59.2,
-    "series short": 66.5,
-    "long": 39.1
+    "explainer short": 58.7,
+    "series short": 66.1,
+    "long": 39.0
   },
   "videos": [
     {
@@ -96,10 +96,10 @@
       "title": "How to Read Feet Signals: 4 Clues",
       "kind": "explainer short",
       "seconds": 64,
-      "views": 123,
+      "views": 124,
       "avg_watch_s": 82,
       "avg_watch_pct": 128.5,
-      "likes_per_100": 4.1,
+      "likes_per_100": 4.0,
       "shares": 0,
       "subs_gained": 1,
       "hook": "Do you want to decode anyone's true thoughts just by watching their feet?",
@@ -555,6 +555,27 @@
       "subs_gained": 0,
       "hook": "You won't believe this one.",
       "topic": "Socrates Decoded series: quote the exact line, say where it comes from, explain it in plain modern words with one real-life example, give one practical lesson. End with: 'Subscribe for the next Socrates lesson.' #3 'Speak, so that I may see you' (attributed to Socrates by the Roman writer Apuleius, Florida 2). Lesson: people judge your mind within seconds of hearing you speak. || Title: Socrates: Speak, So That I May See You || Playlist: Socrates Decoded || Ask: 👇 Which Socrates quote should we decode next? Drop it in the comments."
+    },
+    {
+      "id": "FR0stu-ijLQ",
+      "title": "The 48 Laws of Power Explained (Part 10/48): Law 10: Infection: Avoid the Unhappy and Unlucky",
+      "kind": "series short",
+      "seconds": 81,
+      "views": 30,
+      "avg_watch_s": 50,
+      "avg_watch_pct": 62.8,
+      "likes_per_100": 3.3,
+      "shares": 0,
+      "subs_gained": 1,
+      "hook": "Part 10 of the 48 Laws of Power: Infection – Avoid the Unhappy and Unlucky.",
+      "topic": "The 48 Laws of Power Explained (Part 10/48): Law 10: Infection: Avoid the Unhappy and Unlucky | Next: Law 11: Learn to Keep People Dependent on You",
+      "kept_at_10pct": 100,
+      "kept_at_50pct": 60,
+      "kept_at_end": 40,
+      "hook_leak_30s": 40,
+      "cliff_at_s": 46,
+      "cliff_pct": 6.7,
+      "slide_per_min": 41.1
     },
     {
       "id": "to9YHOwUz5s",
@@ -1147,27 +1168,6 @@
       "slide_per_min": 23.7
     },
     {
-      "id": "74VCoHv0gqA",
-      "title": "How to Read People (Part 1/30): The Baseline Rule",
-      "kind": "series short",
-      "seconds": 64,
-      "views": 50,
-      "avg_watch_s": 30,
-      "avg_watch_pct": 47.5,
-      "likes_per_100": 2.0,
-      "shares": 0,
-      "subs_gained": 0,
-      "hook": "Why does every conversation feel like a hidden test of your instincts?",
-      "topic": "How to Read People (Part 1/30): The Baseline Rule: notice how someone normally acts before you judge any change (Joe Navarro, ex-FBI) | Next: Clusters, Not Single Signs || Title: How to Read People (Part 1/30): The Baseline Rule",
-      "kept_at_10pct": 100,
-      "kept_at_50pct": 36,
-      "kept_at_end": 20,
-      "hook_leak_30s": 64,
-      "cliff_at_s": 61,
-      "cliff_pct": 4.0,
-      "slide_per_min": 43.8
-    },
-    {
       "id": "nbn940uE_y8",
       "title": "7 Pricing Tricks Stores Use",
       "kind": "explainer short",
@@ -1204,6 +1204,27 @@
       "kept_at_end": 19,
       "hook_leak_30s": 40,
       "slide_per_min": 25.5
+    },
+    {
+      "id": "74VCoHv0gqA",
+      "title": "How to Read People (Part 1/30): The Baseline Rule",
+      "kind": "series short",
+      "seconds": 64,
+      "views": 52,
+      "avg_watch_s": 29,
+      "avg_watch_pct": 45.9,
+      "likes_per_100": 1.9,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "Why does every conversation feel like a hidden test of your instincts?",
+      "topic": "How to Read People (Part 1/30): The Baseline Rule: notice how someone normally acts before you judge any change (Joe Navarro, ex-FBI) | Next: Clusters, Not Single Signs || Title: How to Read People (Part 1/30): The Baseline Rule",
+      "kept_at_10pct": 96,
+      "kept_at_50pct": 35,
+      "kept_at_end": 19,
+      "hook_leak_30s": 65,
+      "cliff_at_s": 39,
+      "cliff_pct": 3.8,
+      "slide_per_min": 42.1
     },
     {
       "id": "rhzJ5Dmtxw0",
@@ -1482,7 +1503,7 @@
       "title": "The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol",
       "kind": "explainer short",
       "seconds": 71,
-      "views": 1177,
+      "views": 1178,
       "avg_watch_s": 23,
       "avg_watch_pct": 33.4,
       "likes_per_100": 2.1,
@@ -1493,29 +1514,29 @@
       "kept_at_10pct": 73,
       "kept_at_50pct": 28,
       "kept_at_end": 7,
-      "hook_leak_30s": 68,
-      "slide_per_min": 41.1
+      "hook_leak_30s": 67,
+      "slide_per_min": 41.2
     },
     {
       "id": "52FS4tErEeM",
       "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
       "kind": "long",
       "seconds": 546,
-      "views": 170,
-      "avg_watch_s": 182,
-      "avg_watch_pct": 33.3,
-      "likes_per_100": 4.1,
-      "shares": 18,
+      "views": 173,
+      "avg_watch_s": 180,
+      "avg_watch_pct": 33.0,
+      "likes_per_100": 4.0,
+      "shares": 19,
       "subs_gained": 3,
       "hook": "",
       "topic": "",
       "kept_at_10pct": 60,
       "kept_at_50pct": 28,
       "kept_at_end": 22,
-      "hook_leak_30s": 28,
+      "hook_leak_30s": 29,
       "cliff_at_s": 38,
       "cliff_pct": 4.4,
-      "slide_per_min": 3.6
+      "slide_per_min": 3.7
     },
     {
       "id": "kddpwG303S8",
@@ -1596,6 +1617,25 @@
       "cliff_at_s": 66,
       "cliff_pct": 7.1,
       "slide_per_min": 44.6
+    },
+    {
+      "id": "6ePB9G5TTK8",
+      "title": "Charisma Can Be Learned",
+      "kind": "explainer short",
+      "seconds": 119,
+      "views": 622,
+      "avg_watch_s": 33,
+      "avg_watch_pct": 27.9,
+      "likes_per_100": 2.4,
+      "shares": 1,
+      "subs_gained": 4,
+      "hook": "Why does a single habit make anyone instantly magnetic?",
+      "topic": "The single most surprising idea from our full video 'Charisma Can Be Learned: The Tactics Science Proved': Charisma can be learned, in chapters: Olivia Fox Cabane's presence, power and warmth (The Charisma Myth); John Antonakis's research where managers trained in 12 charismatic leadership tactics were rated more charismatic; Klofstad's voice pitch study; with one habit to practice from each. Tell just that one idea with its real study, person or story, and leave the rest for the full video",
+      "kept_at_10pct": 53,
+      "kept_at_50pct": 23,
+      "kept_at_end": 9,
+      "hook_leak_30s": 66,
+      "slide_per_min": 18.6
     },
     {
       "id": "s4BrPRcxadQ",
