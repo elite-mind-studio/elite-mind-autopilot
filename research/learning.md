@@ -1,32 +1,32 @@
-# What our own videos teach us - 2026-12-31
+# What our own videos teach us - 2027-01-01
 
-Videos that perform well have hooks that directly state the payoff, are concise, and have engaging topics such as psychology tricks and body language hacks, whereas videos with generic hooks and slower pacing tend to lose viewers quickly. The data suggests that focusing on creating attention-grabbing hooks, maintaining a fast pace, and choosing topics that resonate with the audience can significantly improve video performance.
+The most successful videos have hooks that directly state the payoff, such as '3 Signs Most Miss' or '5 Sneaky Supermarket Mind Tricks', and are concise, with lengths under 70 seconds, whereas videos with generic hooks like 'I bet you didn't know this' and longer lengths tend to perform poorly. The data suggests that viewers prefer content that gets straight to the point and delivers value quickly, with a significant drop-off in engagement for videos that fail to capture attention within the first 30 seconds or have slow-paced middles.
 
 ## Average % watched by format
-- explainer short: 58.7%
-- series short: 66.1%
+- explainer short: 58.8%
+- series short: 63.8%
 - long: 39.0%
 
 ## Script tips
-- Open your video by stating the payoff, such as 'Here are the 3 signs most people miss when reading others' to immediately convey the value of the video.
-- Maintain a fast pace, aiming for a slide per minute of less than 40% to keep viewers engaged throughout the video.
-- Keep your video concise, with most successful videos being under 70 seconds long, to cater to the audience's short attention span.
-- End your video with a rewatchable moment, such as a surprising fact or a call to action, to encourage viewers to rewatch and share the video.
+- Open your video by stating the payoff, such as 'Here are the 3 signs most people miss when reading others' or 'Today, you'll learn the 5 supermarket mind tricks that make you spend more'.
+- Keep your pacing quick, with a steady stream of valuable information to maintain viewer engagement, aiming for a slide per minute of less than 50%.
+- Aim for a video length of under 70 seconds to maximize engagement and minimize drop-off, as longer videos tend to have steeper slides per minute.
+- End your video with a thought-provoking question or a call to action to encourage re-watching and engagement, with an aim to have above 100% viewers still watching at the end.
 
 ## Topic tips
-- Choose topics that are closely related to psychology, social power, and body language, as these have proven to be highly engaging for the audience.
-- Select topics that can be presented in a list format, such as '5 Silent Secrets' or '7 Pricing Tricks', as these tend to perform well.
-- Focus on topics that offer practical advice or hacks, such as 'How to Read People' or 'How to Stay Calm', as these resonate with the audience's desire for self-improvement.
+- Choose topics that are specific, actionable, and relevant to the viewer's everyday life, such as 'How to Read People' or '5 Sneaky Supermarket Mind Tricks'.
+- Use titles that clearly convey the topic and payoff, avoiding generic or clickbait-style titles that may deter viewers, and instead opting for descriptive titles that set clear expectations.
+- Focus on topics that have a clear, tangible benefit to the viewer, such as 'How to Stay Calm When Family Pushes Your Buttons' or '7 Silent Psychology Tricks That Instantly Earn You Respect'.
 
 ## More like
 - How to Read People: 3 Signs Most Miss
-- The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to
-- 7 Silent Psychology Tricks That Instantly Earn You Respect
+- 5 Sneaky Supermarket Mind Tricks That Make You Spend More
+- How to Stay Calm When Family Pushes Your Buttons This Thanksgiving
 
 ## Less like
 - Why Some People Never Call Family: The Psychology Behind Social Silence
-- Never Look Down When You Break Eye Contact. Do This Instead
 - Discipline Trumps Motivation: The Secret to Success #Shorts
+- Never Look Down When You Break Eye Contact. Do This Instead
 
 ## Videos (best watch % first)
 
@@ -45,7 +45,7 @@ Videos that perform well have hooks that directly state the payoff, are concise,
 | [The 48 Laws of Power Explained (Part 4/48): Law 4: Always Say Less Than Necessary](https://youtu.be/JfD3ZLWRAtU) | series short | 24 | 80.7% (58s) | 118% / 73% / 45% | +2 |
 | [Rich vs Poor: Same Salary, Worlds Apart Life in 60 Seconds!](https://youtu.be/qjbvMOrB8t0) | explainer short | 292 | 74.3% (40s) | 119% / 75% / 35% | +0 |
 | [Psychology tricks to control any room (Part 2/5): Body language of power](https://youtu.be/CTGUZ1Den70) | series short | 162 | 74.3% (54s) | 99% / 75% / 39% | +3 |
-| [4 Timeless Money Secrets from The Richest Man in Babylon 🚀💰](https://youtu.be/GOck2koQh8A) | explainer short | 78 | 71.9% (44s) | 116% / 74% / 30% | +0 |
+| [4 Timeless Money Secrets from The Richest Man in Babylon 🚀💰](https://youtu.be/GOck2koQh8A) | explainer short | 79 | 71.4% (44s) | 116% / 73% / 30% | +0 |
 | [This Famous Socrates Quote Is Fake](https://youtu.be/ctHQxh_0aKY) | explainer short | 22 | 71.3% (64s) | 113% / 67% / 33% | +2 |
 | [How Socrates Won Every Argument Without Shouting](https://youtu.be/Zk14qKqgGvE) | explainer short | 68 | 70.6% (35s) | 113% / 67% / 33% | +0 |
 | [Billionaire for a Day: My Wild POV as Their Assistant in 60 Seconds!](https://youtu.be/wjPPclTm13Q) | explainer short | 37 | 69.4% (36s) | 125% / 75% / 50% | +0 |
@@ -59,14 +59,14 @@ Videos that perform well have hooks that directly state the payoff, are concise,
 | [4 Things the Ultra-Rich Never Waste Money On – Shocking Money Hacks!](https://youtu.be/A-pPM2WxEp4) | explainer short | 89 | 64.5% (41s) | 105% / 68% / 15% | +1 |
 | [4 Timeless Old-Money Rules the Rich Still Live By](https://youtu.be/WV2JgalzcrA) | explainer short | 161 | 64.0% (40s) | 113% / 61% / 26% | +2 |
 | [Socrates: Speak, So That I May See You](https://youtu.be/Eh3vT4xq9ug) | explainer short | 30 | 63.0% (39s) | -% / -% / -% | +0 |
-| [The 48 Laws of Power Explained (Part 10/48): Law 10: Infection: Avoid the Unhappy and Unlucky](https://youtu.be/FR0stu-ijLQ) | series short | 30 | 62.8% (50s) | 100% / 60% / 40% | +1 |
 | [Psychology tricks to control any room (Part 4/4): Eye contact, names and leading the conversation (t](https://youtu.be/to9YHOwUz5s) | series short | 57 | 62.4% (37s) | 103% / 58% / 22% | +0 |
 | [3 Body Language Signals That Read as Confidence](https://youtu.be/rnLVFVneqQ8) | explainer short | 61 | 62.1% (44s) | 103% / 58% / 24% | +0 |
+| [Most People Who Hurt You Weren't Plotting](https://youtu.be/BI_2gbHmt7c) | explainer short | 94 | 61.9% (43s) | 109% / 52% / 28% | +0 |
 | [4 Silent Secrets: 4 Ways to Instantly Boost Your Charisma!](https://youtu.be/2HmsHbn3Eok) | explainer short | 45 | 60.4% (40s) | 91% / 65% / 30% | +0 |
 | [How to Read People: Watch the Feet](https://youtu.be/MVXbxBV-es4) | explainer short | 28 | 60.2% (44s) | 100% / 60% / 25% | +0 |
-| [Most People Who Hurt You Weren't Plotting](https://youtu.be/BI_2gbHmt7c) | explainer short | 92 | 59.4% (42s) | 108% / 49% / 26% | +0 |
 | [Why Las Vegas Casinos Have No Clocks or Windows](https://youtu.be/UdJu7YiqOT4) | explainer short | 108 | 59.2% (31s) | 113% / 58% / 28% | +0 |
 | [Plutarch Said Cleopatra's Real Weapon Was Her Voice](https://youtu.be/vjUM9k_ut6w) | explainer short | 40 | 58.0% (31s) | 116% / 63% / 26% | +0 |
+| [The 48 Laws of Power Explained (Part 10/48): Law 10: Infection: Avoid the Unhappy and Unlucky](https://youtu.be/FR0stu-ijLQ) | series short | 46 | 57.5% (46s) | 96% / 58% / 33% | +2 |
 | [Middle Class vs Rich Mindset: 5 Key Differences That Shape Your Future](https://youtu.be/q_WFqEM-HS8) | explainer short | 100 | 57.4% (30s) | 109% / 49% / 28% | +0 |
 | [The $100 Million Mistake: How Panic Ruins Smart People](https://youtu.be/bTLVLt6rrTc) | explainer short | 30 | 57.3% (34s) | 105% / 57% / 29% | +0 |
 | [Stop Being Nice to Anyone Who Does These 5 Toxic Behaviors!](https://youtu.be/PRI0qSqb8Co) | explainer short | 293 | 57.1% (33s) | 100% / 52% / 25% | +0 |
@@ -80,17 +80,17 @@ Videos that perform well have hooks that directly state the payoff, are concise,
 | [3 Cheap Habits That Keep You Broke – Stop These Money Mistakes!](https://youtu.be/lYKxN-1yq_o) | explainer short | 103 | 52.0% (35s) | 87% / 48% / 13% | +1 |
 | [Speak like you own the room (Part 3/5): Kill "um", "like" and "you know"](https://youtu.be/436bSHXeNSY) | series short | 75 | 52% (28s) | 108% / 46% / 23% | +0 |
 | [3 Dark Psychology Tricks Salespeople Use to Close Any Deal](https://youtu.be/hx_kRZy5YWw) | explainer short | 32 | 52.0% (34s) | 87% / 47% / 13% | +1 |
+| [5 Casino Psychology Hacks That Secretly Drain Your Wallet](https://youtu.be/RMJJjaCRXtA) | explainer short | 803 | 51.4% (54s) | 81% / 48% / 26% | +0 |
 | [Do You Create Fake Scenarios in Your Head? Psychology Has a Name for It #shorts](https://youtu.be/6qTYPBFw2Og) | explainer short | 30 | 51.4% (34s) | 86% / 43% / 24% | +0 |
-| [5 Casino Psychology Hacks That Secretly Drain Your Wallet](https://youtu.be/RMJJjaCRXtA) | explainer short | 802 | 51.3% (54s) | 81% / 48% / 25% | +0 |
 | [Why the Smartest Person in the Room Often Speaks Last](https://youtu.be/RpqDjswrIps) | explainer short | 201 | 50.6% (32s) | 101% / 44% / 22% | +0 |
-| [5 Speaking Habits That Instantly Earn Respect – Never Say 'My Name Is'](https://youtu.be/DLV1WWFH4TE) | explainer short | 156 | 50.6% (42s) | 89% / 51% / 15% | +0 |
+| [5 Speaking Habits That Instantly Earn Respect – Never Say 'My Name Is'](https://youtu.be/DLV1WWFH4TE) | explainer short | 157 | 50.6% (42s) | 89% / 51% / 15% | +0 |
 | [4 Subtle Body Language Hacks That Instantly Earn Respect 🚀](https://youtu.be/BzIybwHXPJo) | explainer short | 841 | 50.5% (35s) | 89% / 49% / 18% | +3 |
-| [7 Silent Signals That Make People Respect You Before You Speak](https://youtu.be/qdBaGn91j_0) | explainer short | 285 | 50.1% (44s) | 88% / 46% / 24% | +0 |
+| [7 Silent Signals That Make People Respect You Before You Speak](https://youtu.be/qdBaGn91j_0) | explainer short | 286 | 50.1% (44s) | 88% / 46% / 24% | +0 |
 | [Speak like you own the room (Part 1/5): Never introduce yourself with "My name is"](https://youtu.be/Jd2weupA5WY) | series short | 263 | 50.1% (28s) | 103% / 44% / 18% | +4 |
 | [The Decoy Effect: Why Medium Sizes Exist to Trick You](https://youtu.be/-B3CkPfNtiE) | explainer short | 148 | 50.1% (44s) | 87% / 50% / 18% | +1 |
 | [How to Make People Respect You: 10 Silent Habits](https://youtu.be/wBEQduzzO-k) | long | 42 | 49.8% (139s) | 70% / 56% / 44% | +0 |
 | [6 Sneaky Money Habits Keeping You Broke](https://youtu.be/G8tYhGSZXsQ) | explainer short | 604 | 49.2% (72s) | 90% / 41% / 26% | +5 |
-| [7 Pricing Tricks Stores Use](https://youtu.be/nbn940uE_y8) | explainer short | 326 | 47.1% (80s) | 79% / 39% / 31% | +2 |
+| [7 Pricing Tricks Stores Use](https://youtu.be/nbn940uE_y8) | explainer short | 326 | 47.1% (80s) | -% / -% / -% | +2 |
 | [Never Explain Yourself to These 5 Types of People](https://youtu.be/BM-KUKN9avA) | explainer short | 1116 | 46.2% (61s) | 80% / 41% / 19% | +1 |
 | [How to Read People (Part 1/30): The Baseline Rule](https://youtu.be/74VCoHv0gqA) | series short | 52 | 45.9% (29s) | 96% / 35% / 19% | +0 |
 | [Silent Signals: 5 New Cues](https://youtu.be/rhzJ5Dmtxw0) | explainer short | 20 | 45.8% (32s) | 91% / 36% / 18% | +0 |
@@ -98,6 +98,7 @@ Videos that perform well have hooks that directly state the payoff, are concise,
 | [Psychology tricks to control any room (Part 1/5): First impressions](https://youtu.be/h-zS09wLJNI) | series short | 69 | 45.2% (32s) | 88% / 38% / 15% | +1 |
 | [The Placebo Effect, Explained in 60 Seconds](https://youtu.be/07H1UvFfzPQ) | explainer short | 131 | 42.0% (27s) | 83% / 35% / 18% | +1 |
 | [Socrates Said This Right Before They Sentenced Him to Death](https://youtu.be/nnPWcMySTPw) | explainer short | 1059 | 40.1% (24s) | 89% / 34% / 11% | +6 |
+| [How to Read People (Part 2/30): Clusters, Not Single Signs](https://youtu.be/f1RZbyDq3ec) | series short | 34 | 39.4% (25s) | 95% / 26% / 16% | +0 |
 | [4 Sneaky Subscription Hacks That Are Emptying Your Wallet Fast](https://youtu.be/A_eI8BsgjwI) | explainer short | 30 | 39.1% (25s) | 83% / 33% / 11% | +0 |
 | [Socrates Warned Us: The Best Speaker Beats the Smartest Person in the Room](https://youtu.be/o2hUAQj3HVg) | explainer short | 236 | 38.6% (30s) | 83% / 30% / 10% | +0 |
 | [6 Signs Someone Secretly Feels Intimidated by You](https://youtu.be/6TqJdnjg-bQ) | explainer short | 20 | 38.0% (30s) | -% / -% / -% | +0 |
@@ -108,13 +109,13 @@ Videos that perform well have hooks that directly state the payoff, are concise,
 | [4 Body Language Hacks That Instantly Earn Respect 🚀](https://youtu.be/lXFeWwou4Lc) | explainer short | 78 | 34.8% (27s) | 64% / 33% / 12% | +0 |
 | [Master the Art of Conversation: Keep Everyone Hooked on Your Words!](https://youtu.be/Vzx0CNlsccE) | long | 25 | 34.1% (102s) | -% / -% / -% | +0 |
 | [The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol](https://youtu.be/FRtJM_5pMBs) | explainer short | 1178 | 33.4% (23s) | 73% / 28% / 7% | +1 |
-| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 173 | 33.0% (180s) | 60% / 28% / 22% | +3 |
+| [The 8-Page Playbook of Control (The Psychology of How People Are Controlled)](https://youtu.be/52FS4tErEeM) | long | 178 | 33.1% (180s) | 61% / 28% / 21% | +3 |
 | [Psychology tricks to control any room (Part 3/5): Voice and silence](https://youtu.be/kddpwG303S8) | series short | 750 | 32.8% (25s) | 78% / 28% / 5% | +3 |
 | [Marshmallow Test: Self-Control Wins](https://youtu.be/YrcMB2zyuGw) | explainer short | 175 | 31.9% (23s) | 72% / 22% / 14% | +1 |
 | [Speak like you own the room (Part 4/5): Speak slower, sound richer](https://youtu.be/Q-vEGCwvlG0) | series short | 103 | 30.8% (19s) | 72% / 24% / 7% | +0 |
 | [A Stranger Texts You: "$800 Tonight or I Send Your Photos." Do This Instead #shorts](https://youtu.be/o8FaqU4rdtc) | explainer short | 49 | 30.3% (26s) | 61% / 25% / 4% | +0 |
-| [Charisma Can Be Learned](https://youtu.be/6ePB9G5TTK8) | explainer short | 622 | 27.9% (33s) | 53% / 23% / 9% | +4 |
+| [Charisma Can Be Learned](https://youtu.be/6ePB9G5TTK8) | explainer short | 848 | 27.7% (32s) | 54% / 23% / 9% | +4 |
+| [Never Look Down When You Break Eye Contact. Do This Instead](https://youtu.be/kiTtpcES2A8) | explainer short | 30 | 25.3% (16s) | 79% / 14% / 7% | +0 |
 | [Discipline Trumps Motivation: The Secret to Success #Shorts](https://youtu.be/s4BrPRcxadQ) | explainer short | 100 | 25.2% (21s) | 70% / 15% / 10% | +3 |
 | [Why Some People Never Call Family: The Psychology Behind Social Silence](https://youtu.be/UNsgrs38Tyk) | explainer short | 814 | 25.1% (14s) | 68% / 16% / 5% | +3 |
-| [Never Look Down When You Break Eye Contact. Do This Instead](https://youtu.be/kiTtpcES2A8) | explainer short | 29 | 22.4% (14s) | 77% / 8% / 8% | +0 |
 | [5 Illegal-Feeling Body Language Hacks That Make People Respect You](https://youtu.be/iKcbonsKOvM) | explainer short | 26 | 16.8% (12s) | -% / -% / -% | +0 |
