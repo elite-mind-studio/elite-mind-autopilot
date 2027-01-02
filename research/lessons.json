@@ -1,19 +1,19 @@
 {
-  "summary": "The most successful videos have hooks that directly state the payoff, such as '3 Signs Most Miss' or '5 Sneaky Supermarket Mind Tricks', and are concise, with lengths under 70 seconds, whereas videos with generic hooks like 'I bet you didn't know this' and longer lengths tend to perform poorly. The data suggests that viewers prefer content that gets straight to the point and delivers value quickly, with a significant drop-off in engagement for videos that fail to capture attention within the first 30 seconds or have slow-paced middles.",
+  "summary": "The most successful videos are those that have a clear and direct hook, such as stating the payoff of the video, and are concise in length, with an average watch percentage of over 130%. In contrast, videos with generic hooks and longer lengths tend to perform poorly, with a significant drop-off in viewership, indicating a need to revise the script and topic selection strategy.",
   "script_tips": [
-    "Open your video by stating the payoff, such as 'Here are the 3 signs most people miss when reading others' or 'Today, you'll learn the 5 supermarket mind tricks that make you spend more'.",
-    "Keep your pacing quick, with a steady stream of valuable information to maintain viewer engagement, aiming for a slide per minute of less than 50%.",
-    "Aim for a video length of under 70 seconds to maximize engagement and minimize drop-off, as longer videos tend to have steeper slides per minute.",
-    "End your video with a thought-provoking question or a call to action to encourage re-watching and engagement, with an aim to have above 100% viewers still watching at the end."
+    "Open the video by stating the payoff, such as 'Here are the 3 signs most people miss when reading others' or 'Learn how to stay calm when family pushes your buttons this Thanksgiving'",
+    "Keep the pacing of the video engaging, with a mix of interesting facts and concise explanations to maintain viewer attention",
+    "Aim for a video length of 60-90 seconds, as this seems to be the sweet spot for viewer engagement, with an average watch percentage of over 120%",
+    "End the video with a thought-provoking question or a call to action, to encourage viewers to rewatch and share the video"
   ],
   "topic_tips": [
-    "Choose topics that are specific, actionable, and relevant to the viewer's everyday life, such as 'How to Read People' or '5 Sneaky Supermarket Mind Tricks'.",
-    "Use titles that clearly convey the topic and payoff, avoiding generic or clickbait-style titles that may deter viewers, and instead opting for descriptive titles that set clear expectations.",
-    "Focus on topics that have a clear, tangible benefit to the viewer, such as 'How to Stay Calm When Family Pushes Your Buttons' or '7 Silent Psychology Tricks That Instantly Earn You Respect'."
+    "Choose topics that are relevant to social power psychology, such as body language, manipulation, and Stoicism, as these seem to resonate with viewers",
+    "Select topics that have a clear and tangible payoff, such as 'How to Read People' or 'How to Stay Calm', as these tend to perform better than more abstract topics",
+    "Use titles that are descriptive and attention-grabbing, such as 'How to Read Feet Signals: 4 Clues' or 'The 48 Laws of Power Explained', to entice viewers to click and watch"
   ],
   "more_like": [
     "How to Read People: 3 Signs Most Miss",
-    "5 Sneaky Supermarket Mind Tricks That Make You Spend More",
+    "The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to",
     "How to Stay Calm When Family Pushes Your Buttons This Thanksgiving"
   ],
   "less_like": [
@@ -21,11 +21,11 @@
     "Discipline Trumps Motivation: The Secret to Success #Shorts",
     "Never Look Down When You Break Eye Contact. Do This Instead"
   ],
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "avg_watch_pct_by_kind": {
-    "explainer short": 58.8,
-    "series short": 63.8,
-    "long": 39.0
+    "explainer short": 58.6,
+    "series short": 67.0,
+    "long": 38.9
   },
   "videos": [
     {
@@ -54,21 +54,21 @@
       "title": "The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to",
       "kind": "series short",
       "seconds": 75,
-      "views": 51,
-      "avg_watch_s": 142,
-      "avg_watch_pct": 190.3,
-      "likes_per_100": 7.8,
+      "views": 52,
+      "avg_watch_s": 138,
+      "avg_watch_pct": 184.4,
+      "likes_per_100": 7.7,
       "shares": 2,
       "subs_gained": 0,
       "hook": "I have a question for you.",
       "topic": "The 48 Laws of Power Explained (Part 2/48): Law 2: Never Put Too Much Trust in Friends, Learn How to Use Enemies | Next: Law 3: Conceal Your Intentions",
-      "kept_at_10pct": 220,
-      "kept_at_50pct": 193,
-      "kept_at_end": 150,
-      "hook_leak_30s": -93,
+      "kept_at_10pct": 213,
+      "kept_at_50pct": 187,
+      "kept_at_end": 145,
+      "hook_leak_30s": -87,
       "cliff_at_s": 45,
-      "cliff_pct": 6.7,
-      "slide_per_min": 48.9
+      "cliff_pct": 6.5,
+      "slide_per_min": 47.3
     },
     {
       "id": "ULj_1y4CHcQ",
@@ -111,6 +111,27 @@
       "cliff_at_s": 61,
       "cliff_pct": 4.4,
       "slide_per_min": 76.4
+    },
+    {
+      "id": "dAiPciLRxuk",
+      "title": "The 48 Laws of Power Explained (Part 11/48): Law 11: Learn to Keep People Dependent on You",
+      "kind": "series short",
+      "seconds": 66,
+      "views": 20,
+      "avg_watch_s": 72,
+      "avg_watch_pct": 110.4,
+      "likes_per_100": 5.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "Part 11 of 48 – Law 11: Learn to Keep People Dependent on You.",
+      "topic": "The 48 Laws of Power Explained (Part 11/48): Law 11: Learn to Keep People Dependent on You | Next: Law 12: Use Selective Honesty and Generosity to Disarm Your Victim",
+      "kept_at_10pct": 154,
+      "kept_at_50pct": 115,
+      "kept_at_end": 69,
+      "hook_leak_30s": -15,
+      "cliff_at_s": 63,
+      "cliff_pct": 7.7,
+      "slide_per_min": 58.3
     },
     {
       "id": "VcTQsR5HMZE",
@@ -176,9 +197,9 @@
       "title": "The 8-Page Playbook They Use to Control People #shorts",
       "kind": "explainer short",
       "seconds": 59,
-      "views": 1084,
+      "views": 1086,
       "avg_watch_s": 49,
-      "avg_watch_pct": 83.4,
+      "avg_watch_pct": 83.3,
       "likes_per_100": 3.4,
       "shares": 19,
       "subs_gained": 19,
@@ -360,10 +381,7 @@
       "shares": 0,
       "subs_gained": 0,
       "hook": "You receive a sleek black invitation, and the name on it reads: \"Assistant to the Billionaire—for 24 hours.\" The moment you step into the penthouse, the city lights flicker like a thousand applause.",
-      "topic": "POV: You're a billionaire's assistant for a day",
-      "kept_at_10pct": 125,
-      "kept_at_50pct": 75,
-      "kept_at_end": 50
+      "topic": "POV: You're a billionaire's assistant for a day"
     },
     {
       "id": "Hg8A9DnE80g",
@@ -429,7 +447,7 @@
       "title": "The 7 Levels of Manipulation (Most People Only Spot the First Two) #shorts",
       "kind": "explainer short",
       "seconds": 123,
-      "views": 120,
+      "views": 121,
       "avg_watch_s": 80,
       "avg_watch_pct": 65.3,
       "likes_per_100": 1.7,
@@ -679,6 +697,27 @@
       "kept_at_end": 28
     },
     {
+      "id": "FR0stu-ijLQ",
+      "title": "The 48 Laws of Power Explained (Part 10/48): Law 10: Infection: Avoid the Unhappy and Unlucky",
+      "kind": "series short",
+      "seconds": 81,
+      "views": 47,
+      "avg_watch_s": 47,
+      "avg_watch_pct": 58.6,
+      "likes_per_100": 6.4,
+      "shares": 0,
+      "subs_gained": 2,
+      "hook": "Part 10 of the 48 Laws of Power: Infection – Avoid the Unhappy and Unlucky.",
+      "topic": "The 48 Laws of Power Explained (Part 10/48): Law 10: Infection: Avoid the Unhappy and Unlucky | Next: Law 11: Learn to Keep People Dependent on You",
+      "kept_at_10pct": 96,
+      "kept_at_50pct": 60,
+      "kept_at_end": 32,
+      "hook_leak_30s": 40,
+      "cliff_at_s": 46,
+      "cliff_pct": 4.0,
+      "slide_per_min": 34.6
+    },
+    {
       "id": "vjUM9k_ut6w",
       "title": "Plutarch Said Cleopatra's Real Weapon Was Her Voice",
       "kind": "explainer short",
@@ -694,27 +733,6 @@
       "kept_at_10pct": 116,
       "kept_at_50pct": 63,
       "kept_at_end": 26
-    },
-    {
-      "id": "FR0stu-ijLQ",
-      "title": "The 48 Laws of Power Explained (Part 10/48): Law 10: Infection: Avoid the Unhappy and Unlucky",
-      "kind": "series short",
-      "seconds": 81,
-      "views": 46,
-      "avg_watch_s": 46,
-      "avg_watch_pct": 57.5,
-      "likes_per_100": 6.5,
-      "shares": 0,
-      "subs_gained": 2,
-      "hook": "Part 10 of the 48 Laws of Power: Infection – Avoid the Unhappy and Unlucky.",
-      "topic": "The 48 Laws of Power Explained (Part 10/48): Law 10: Infection: Avoid the Unhappy and Unlucky | Next: Law 11: Learn to Keep People Dependent on You",
-      "kept_at_10pct": 96,
-      "kept_at_50pct": 58,
-      "kept_at_end": 33,
-      "hook_leak_30s": 42,
-      "cliff_at_s": 46,
-      "cliff_pct": 4.2,
-      "slide_per_min": 36.0
     },
     {
       "id": "q_WFqEM-HS8",
@@ -766,10 +784,7 @@
       "shares": 1,
       "subs_gained": 0,
       "hook": "Why do you keep giving your time to people who drain it like a broken faucet?",
-      "topic": "Stop being nice to people who do these 5 things",
-      "kept_at_10pct": 100,
-      "kept_at_50pct": 52,
-      "kept_at_end": 25
+      "topic": "Stop being nice to people who do these 5 things"
     },
     {
       "id": "hkAWSkFHxog",
@@ -1179,7 +1194,12 @@
       "shares": 0,
       "subs_gained": 2,
       "hook": "",
-      "topic": ""
+      "topic": "",
+      "kept_at_10pct": 79,
+      "kept_at_50pct": 39,
+      "kept_at_end": 31,
+      "hook_leak_30s": 42,
+      "slide_per_min": 14.2
     },
     {
       "id": "BM-KUKN9avA",
@@ -1220,6 +1240,27 @@
       "cliff_at_s": 39,
       "cliff_pct": 3.8,
       "slide_per_min": 42.1
+    },
+    {
+      "id": "54Qqjblnap4",
+      "title": "Read People Fast: Thin-Slicing Study",
+      "kind": "explainer short",
+      "seconds": 75,
+      "views": 21,
+      "avg_watch_s": 34,
+      "avg_watch_pct": 45.9,
+      "likes_per_100": 0.0,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "Why does a single glance reveal a stranger's hidden agenda?",
+      "topic": "The single most surprising idea from our full video 'How to Read People Without Guessing': Chapter 1: thin-slicing with Nalini Ambady and Robert Rosenthal. Chapter 2: facial cues and deception limits from Paul Ekman. Chapter 3: baseline behavior and observation from Joe Navarro. Chapter 4: how context changes meaning, using FBI behavioral analysis caveats. Chapter 5: a practical framework for reading rooms without pretending to be psychic.. Tell just that one idea with its real study, person or story, and leave the rest for the full video",
+      "kept_at_10pct": 100,
+      "kept_at_50pct": 33,
+      "kept_at_end": 25,
+      "hook_leak_30s": 58,
+      "cliff_at_s": 33,
+      "cliff_pct": 8.3,
+      "slide_per_min": 66.7
     },
     {
       "id": "rhzJ5Dmtxw0",
@@ -1285,6 +1326,27 @@
       "slide_per_min": 59.9
     },
     {
+      "id": "f1RZbyDq3ec",
+      "title": "How to Read People (Part 2/30): Clusters, Not Single Signs",
+      "kind": "series short",
+      "seconds": 64,
+      "views": 36,
+      "avg_watch_s": 28,
+      "avg_watch_pct": 44.5,
+      "likes_per_100": 5.6,
+      "shares": 0,
+      "subs_gained": 0,
+      "hook": "Part 2 of 30: Clusters, Not Single Signs.",
+      "topic": "How to Read People (Part 2/30): Clusters, Not Single Signs: one gesture means nothing, three together mean something | Next: The Feet Never Lie || Title: How to Read People (Part 2/30): Clusters, Not Single Signs",
+      "kept_at_10pct": 95,
+      "kept_at_50pct": 33,
+      "kept_at_end": 14,
+      "hook_leak_30s": 67,
+      "cliff_at_s": 56,
+      "cliff_pct": 4.8,
+      "slide_per_min": 67.0
+    },
+    {
       "id": "07H1UvFfzPQ",
       "title": "The Placebo Effect, Explained in 60 Seconds",
       "kind": "explainer short",
@@ -1321,27 +1383,6 @@
       "kept_at_end": 11,
       "hook_leak_30s": 66,
       "slide_per_min": 49.3
-    },
-    {
-      "id": "f1RZbyDq3ec",
-      "title": "How to Read People (Part 2/30): Clusters, Not Single Signs",
-      "kind": "series short",
-      "seconds": 64,
-      "views": 34,
-      "avg_watch_s": 25,
-      "avg_watch_pct": 39.4,
-      "likes_per_100": 5.9,
-      "shares": 0,
-      "subs_gained": 0,
-      "hook": "Part 2 of 30: Clusters, Not Single Signs.",
-      "topic": "How to Read People (Part 2/30): Clusters, Not Single Signs: one gesture means nothing, three together mean something | Next: The Feet Never Lie || Title: How to Read People (Part 2/30): Clusters, Not Single Signs",
-      "kept_at_10pct": 95,
-      "kept_at_50pct": 26,
-      "kept_at_end": 16,
-      "hook_leak_30s": 74,
-      "cliff_at_s": 40,
-      "cliff_pct": 5.3,
-      "slide_per_min": 74.0
     },
     {
       "id": "A_eI8BsgjwI",
@@ -1519,9 +1560,9 @@
       "title": "The Placebo Effect: They Got Drunk on Drinks With Zero Alcohol",
       "kind": "explainer short",
       "seconds": 71,
-      "views": 1178,
+      "views": 1182,
       "avg_watch_s": 23,
-      "avg_watch_pct": 33.4,
+      "avg_watch_pct": 33.6,
       "likes_per_100": 2.1,
       "shares": 0,
       "subs_gained": 1,
@@ -1531,28 +1572,7 @@
       "kept_at_50pct": 28,
       "kept_at_end": 7,
       "hook_leak_30s": 67,
-      "slide_per_min": 41.2
-    },
-    {
-      "id": "52FS4tErEeM",
-      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
-      "kind": "long",
-      "seconds": 546,
-      "views": 178,
-      "avg_watch_s": 180,
-      "avg_watch_pct": 33.1,
-      "likes_per_100": 3.9,
-      "shares": 19,
-      "subs_gained": 3,
-      "hook": "",
-      "topic": "",
-      "kept_at_10pct": 61,
-      "kept_at_50pct": 28,
-      "kept_at_end": 21,
-      "hook_leak_30s": 28,
-      "cliff_at_s": 38,
-      "cliff_pct": 4.3,
-      "slide_per_min": 3.8
+      "slide_per_min": 41.3
     },
     {
       "id": "kddpwG303S8",
@@ -1572,6 +1592,27 @@
       "kept_at_end": 5,
       "hook_leak_30s": 62,
       "slide_per_min": 59.4
+    },
+    {
+      "id": "52FS4tErEeM",
+      "title": "The 8-Page Playbook of Control (The Psychology of How People Are Controlled)",
+      "kind": "long",
+      "seconds": 546,
+      "views": 179,
+      "avg_watch_s": 179,
+      "avg_watch_pct": 32.8,
+      "likes_per_100": 3.9,
+      "shares": 19,
+      "subs_gained": 3,
+      "hook": "",
+      "topic": "",
+      "kept_at_10pct": 60,
+      "kept_at_50pct": 28,
+      "kept_at_end": 21,
+      "hook_leak_30s": 29,
+      "cliff_at_s": 38,
+      "cliff_pct": 4.2,
+      "slide_per_min": 3.7
     },
     {
       "id": "YrcMB2zyuGw",
@@ -1618,7 +1659,7 @@
       "title": "A Stranger Texts You: \"$800 Tonight or I Send Your Photos.\" Do This Instead #shorts",
       "kind": "explainer short",
       "seconds": 88,
-      "views": 49,
+      "views": 50,
       "avg_watch_s": 26,
       "avg_watch_pct": 30.3,
       "likes_per_100": 0.0,
@@ -1639,19 +1680,19 @@
       "title": "Charisma Can Be Learned",
       "kind": "explainer short",
       "seconds": 119,
-      "views": 848,
+      "views": 885,
       "avg_watch_s": 32,
-      "avg_watch_pct": 27.7,
-      "likes_per_100": 2.1,
+      "avg_watch_pct": 27.3,
+      "likes_per_100": 2.0,
       "shares": 2,
       "subs_gained": 4,
       "hook": "Why does a single habit make anyone instantly magnetic?",
       "topic": "The single most surprising idea from our full video 'Charisma Can Be Learned: The Tactics Science Proved': Charisma can be learned, in chapters: Olivia Fox Cabane's presence, power and warmth (The Charisma Myth); John Antonakis's research where managers trained in 12 charismatic leadership tactics were rated more charismatic; Klofstad's voice pitch study; with one habit to practice from each. Tell just that one idea with its real study, person or story, and leave the rest for the full video",
-      "kept_at_10pct": 54,
-      "kept_at_50pct": 23,
+      "kept_at_10pct": 53,
+      "kept_at_50pct": 22,
       "kept_at_end": 9,
       "hook_leak_30s": 66,
-      "slide_per_min": 19.5
+      "slide_per_min": 19.2
     },
     {
       "id": "kiTtpcES2A8",
