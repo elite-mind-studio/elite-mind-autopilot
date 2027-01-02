@@ -2,7 +2,6 @@
 # (timeless mysteries, heists, cons and escapes did far better than daily news).
 # One per line: <subject> || wiki: <Wikipedia article title>
 # Used lines move to cases_used.txt. Avoid graphic violence, mass deaths and child harm.
-The escape from Libby Prison, when Union officers dug their way out of a Confederate prison and turned a brutal captivity into one of the Civil War’s most famous breakouts || wiki: Libby Prison escape
 China Eastern Airlines Flight 5735, when a routine flight suddenly plunged from cruising altitude and became one of aviation’s most shocking modern mysteries || wiki: China Eastern Airlines Flight 5735
 Josef Mengele, the fugitive Nazi doctor whose false identities, forged papers, and secret life let him evade capture for years after World War II || wiki: Josef Mengele
 The 1952 Washington, D.C. UFO incident, when radar sightings and pilot reports sparked a famous mystery that people still debate decades later || wiki: 1952 Washington, D.C. UFO incident
